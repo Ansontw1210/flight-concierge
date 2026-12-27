@@ -1,0 +1,56 @@
+name: Deploy Web Dashboard to GitHub Pages
+
+on:
+  push:
+    branches: ["main", "master"]
+    paths:
+      - "docs/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      deploy_pages: ${{ steps.pages_check.outputs.build_type == 'workflow' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check GitHub Pages mode
+        id: pages_check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BUILD_TYPE="$(gh api "repos/${GITHUB_REPOSITORY}/pages" --jq '.build_type' 2>/dev/null || echo 'none')"
+          echo "GitHub Pages build_type=${BUILD_TYPE}"
+          echo "build_type=${BUILD_TYPE}" >> "$GITHUB_OUTPUT"
+          if [ "${BUILD_TYPE}" != "workflow" ]; then
+            echo "Skipping Actions Pages deployment (enable Settings -> Pages -> Source: GitHub Actions to auto-deploy without a PAT)."
+          fi
+
+      - name: Upload Pages artifact (docs/)
+        if: steps.pages_check.outputs.build_type == 'workflow'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.deploy_pages == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

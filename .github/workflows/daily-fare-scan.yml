@@ -1,0 +1,105 @@
+name: Daily Full-Horizon Fare Scan & Dashboard Deploy
+
+on:
+  schedule:
+    # 01:00 UTC = 09:00 Asia/Taipei (daily)
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+    inputs:
+      skip_serpapi:
+        description: "Skip SerpAPI calls (0 quota dry scan)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: flight-concierge-state
+  cancel-in-progress: false
+
+jobs:
+  daily-scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      deploy_pages: ${{ steps.pages_check.outputs.build_type == 'workflow' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GH_PAT || github.token }}
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Daily Fare Scan (2027-03+ Window A & B)
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          SERPAPI_MONTHLY_LIMIT: "250"
+          SERPAPI_DAILY_LIMIT: "8"
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_BUG_WEBHOOK_URL: ${{ secrets.DISCORD_BUG_WEBHOOK_URL }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST || 'smtp.gmail.com' }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT || '465' }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          DASHBOARD_PUBLIC_URL: ${{ secrets.DASHBOARD_PUBLIC_URL }}
+          MIN_DEPART_DATE: "2027-03-01"
+          FLIGHT_DB_PATH: "data/flights.db"
+          DASHBOARD_OUT_DIR: "docs"
+        run: |
+          if [ "${{ github.event.inputs.skip_serpapi }}" = "true" ]; then
+            python -m flight_concierge daily --no-serpapi
+          else
+            python -m flight_concierge daily
+          fi
+
+      - name: Commit updated SQLite history & static Web Dashboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/flights.db docs/index.html docs/data.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(scan): daily fare scan & dashboard update"
+            if ! git push; then
+              git pull --rebase origin "${GITHUB_REF_NAME}" || { git rebase --abort; exit 1; }
+              git push
+            fi
+          fi
+
+      - name: Check GitHub Pages mode
+        id: pages_check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BUILD_TYPE="$(gh api "repos/${GITHUB_REPOSITORY}/pages" --jq '.build_type' 2>/dev/null || echo 'none')"
+          echo "GitHub Pages build_type=${BUILD_TYPE}"
+          echo "build_type=${BUILD_TYPE}" >> "$GITHUB_OUTPUT"
+
+      - name: Upload Pages artifact (docs/)
+        if: steps.pages_check.outputs.build_type == 'workflow'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy-pages:
+    needs: daily-scan
+    if: needs.daily-scan.outputs.deploy_pages == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy updated dashboard to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

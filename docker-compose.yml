@@ -1,0 +1,38 @@
+services:
+  dashboard:
+    build: .
+    container_name: flight-concierge-dashboard
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - ./docs:/app/docs
+
+  scheduler:
+    build: .
+    container_name: flight-concierge-scheduler
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      - TZ=Asia/Taipei
+    volumes:
+      - ./data:/app/data
+      - ./docs:/app/docs
+    entrypoint: ["python", "-c"]
+    command:
+      - |
+        import time, datetime, subprocess
+        tz = datetime.timezone(datetime.timedelta(hours=8))
+        last_daily = None
+        while True:
+            subprocess.run(["python", "-m", "flight_concierge", "bug-radar"], check=False)
+            now = datetime.datetime.now(tz)
+            today = now.date().isoformat()
+            if last_daily != today and now.hour >= 9:
+                subprocess.run(["python", "-m", "flight_concierge", "daily"], check=False)
+                last_daily = today
+            time.sleep(900)
