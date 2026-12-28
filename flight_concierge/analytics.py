@@ -5,7 +5,7 @@ from __future__ import annotations
 import statistics
 from typing import List, Optional, Sequence, Tuple
 
-from .config import PRICE_THRESHOLDS_TWD
+from .config import PRICE_THRESHOLDS_TWD, bug_threshold
 from .db import FlightDatabase
 from .models import BugAlert, CABIN_LABELS_ZH, FareOffer, utc_now_iso
 from .bug_radar import make_alert_id
@@ -51,7 +51,7 @@ def evaluate_offers_and_detect_anomalies(
             PRICE_THRESHOLDS_TWD[("other", "economy")],
         )
         deal_limit = thresh["deal"]
-        bug_limit = thresh["bug"]
+        bug_limit = bug_threshold(offer.region, offer.cabin, offer.destination, bool(offer.return_date))
 
         reasons: List[str] = []
 
@@ -66,12 +66,7 @@ def evaluate_offers_and_detect_anomalies(
 
         # 2. Historical SQLite P10 / Median statistical anomaly check
         if db is not None:
-            hist = db.get_historical_prices(
-                origin=offer.origin,
-                destination=offer.destination,
-                cabin=offer.cabin,
-                region=offer.region,
-            )
+            hist = db.get_comparable_prices(offer)
             if len(hist) >= min_samples_for_stats:
                 p10, median = compute_p10_and_median(hist)
                 if median and price <= int(median * 0.65):
@@ -119,7 +114,7 @@ def evaluate_offers_and_detect_anomalies(
                     price_hint=f"NT${price:,}",
                     price_twd_estimate=price,
                     relevance_score=98,
-                    summary=offer.anomaly_reason or offer.notes,
+                    summary="；".join([offer.anomaly_reason or offer.notes, *offer.warnings]),
                     published_at=offer.checked_at,
                 )
             )

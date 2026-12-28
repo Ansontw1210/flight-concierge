@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import logging
+from pathlib import Path
 from datetime import date
 from typing import Any, Dict, List, Optional
 
@@ -43,16 +44,18 @@ def run_bug_radar_cycle(
         daily_limit=settings.serpapi_daily_limit,
     )
 
-    fetched: List[BugAlert] = radar_fn()
+    health = []
+    fetched: List[BugAlert] = radar_fn(health=health) if radar_fn is run_external_bug_radar else radar_fn()
     new_alerts = db.upsert_bug_alerts(fetched)
 
     discord_sent = 0
-    if notify and new_alerts:
+    pending = db.get_recent_bug_alerts(limit=100, pending_discord=True)
+    if notify and pending:
         discord = DiscordNotifier(settings.effective_bug_webhook_url)
         if discord.enabled:
             sent_ids: List[str] = []
             discord_sent = discord.send_bug_alerts(
-                new_alerts,
+                pending,
                 dashboard_url=settings.dashboard_public_url,
                 sent_alert_ids_out=sent_ids,
             )
@@ -66,7 +69,7 @@ def run_bug_radar_cycle(
                 )
 
     dash_path = None
-    if export_dashboard:
+    if export_dashboard and (new_alerts or not (Path(settings.dashboard_out_dir) / "index.html").exists()):
         dash_path = str(
             export_static_dashboard(
                 db=db,
@@ -77,6 +80,9 @@ def run_bug_radar_cycle(
         )
 
     return {
+        "qc_status": ("FAILED" if health and all(x["status"] != "ok" for x in health) and any(x["status"] == "failed" for x in health) else "DEGRADED" if any(x["status"] == "failed" for x in health) else "SUCCESS" if fetched else "NO_NEW_DATA"),
+        "source_health": health,
+        "pending_discord": len(db.get_recent_bug_alerts(limit=100, pending_discord=True)),
         "fetched_alerts": len(fetched),
         "new_alerts": len(new_alerts),
         "discord_sent": discord_sent,
@@ -110,34 +116,46 @@ def run_daily_fare_scan(
 
     collected: List[FareOffer] = []
     tasks_executed = 0
+    health = []
 
     # 1. Zero-quota airline airTRFX scrape
     if use_airtrfx:
         try:
-            airtrfx_offers = airtrfx_fn(min_depart_date=settings.min_depart_date)
+            airtrfx_offers = airtrfx_fn(min_depart_date=settings.min_depart_date, health=health) if airtrfx_fn is scrape_airtrfx_targets else airtrfx_fn(min_depart_date=settings.min_depart_date)
             collected.extend(airtrfx_offers)
         except Exception as exc:
-            logger.warning("airTRFX scrape error: %s", exc)
+            health.append({"source": "airtrfx", "status": "failed"})
+            logger.warning("airTRFX scrape error: %s", type(exc).__name__)
 
+    if use_serpapi and not settings.serpapi_key:
+        health.append({"source": "serpapi", "status": "failed", "error": "MissingKey"})
     # 2. Quota-budgeted SerpAPI dual-window scan
     if use_serpapi and settings.serpapi_key and q_before.effective_run_budget > 0:
-        client = serpapi_client or SerpApiClient(settings.serpapi_key, quota=quota)
+        client = serpapi_client or SerpApiClient(settings.serpapi_key, quota=quota, enforce_account_budget=True, verify_candidates=True)
         plan = build_daily_search_plan(
             today=today,
             min_depart_date=settings.min_depart_date,
             max_horizon_days=settings.max_horizon_days,
-            max_tasks=q_before.effective_run_budget,
+            max_tasks=q_before.effective_run_budget if serpapi_client is not None else min(6, q_before.effective_run_budget),
         )
+        if serpapi_client is None:
+            full_plan = build_daily_search_plan(today=today, min_depart_date=settings.min_depart_date, max_horizon_days=settings.max_horizon_days, max_tasks=8)
+            if full_plan:
+                offset = (today.toordinal() * 3) % len(full_plan)
+                plan = (full_plan[offset:] + full_plan[:offset])[:min(6, q_before.effective_run_budget)]
         for task in plan:
             try:
                 offers = client.execute_task(task)
                 collected.extend(offers)
                 tasks_executed += 1
+                health.append({"source": task.task_id, "status": "ok" if offers else "empty", "items": len(offers)})
             except SerpApiQuotaError as exc:
-                logger.warning("Stopping SerpAPI loop cleanly: %s", exc)
+                health.append({"source": task.task_id, "status": "failed", "error": type(exc).__name__})
+                logger.warning("Stopping SerpAPI loop cleanly: %s", type(exc).__name__)
                 break
             except Exception as exc:
-                logger.warning("Task %s failed: %s", task.task_id, exc)
+                health.append({"source": task.task_id, "status": "failed", "error": type(exc).__name__})
+                logger.warning("Task %s failed: %s", task.task_id, type(exc).__name__)
 
     # 3. Strategy enrichment (Ex-Hub positioning & vs-TPE DB benchmark + EUR->TPE whitelist notes)
     db_tpe_benchmarks = db.get_tpe_benchmarks(min_depart_date=settings.min_depart_date.isoformat())
@@ -177,12 +195,13 @@ def run_daily_fare_scan(
     discord_bug_sent = 0
     discord_digest_sent = 0
     if notify_discord:
-        if new_internal_bugs:
+        pending = db.get_recent_bug_alerts(limit=100, pending_discord=True)
+        if pending:
             bug_notifier = DiscordNotifier(settings.effective_bug_webhook_url)
             if bug_notifier.enabled:
                 sent_bug_ids: List[str] = []
                 discord_bug_sent = bug_notifier.send_bug_alerts(
-                    new_internal_bugs,
+                    pending,
                     dashboard_url=settings.dashboard_public_url,
                     sent_alert_ids_out=sent_bug_ids,
                 )
@@ -191,7 +210,7 @@ def run_daily_fare_scan(
 
         daily_notifier = DiscordNotifier(settings.discord_webhook_url)
         if daily_notifier.enabled:
-            report_offers = collected if collected else latest_offers[:10]
+            report_offers = collected
             discord_digest_sent = daily_notifier.send_daily_digest(
                 report_offers,
                 quota_summary=q_after.to_dict(),
@@ -215,7 +234,7 @@ def run_daily_fare_scan(
             recipients=settings.email_to,
         )
         try:
-            report_offers = collected if collected else latest_offers[:30]
+            report_offers = collected
             emailed_bugs = recent_bugs[:12]
             email_sent = emailer.send_digest(
                 offers=report_offers,
@@ -232,16 +251,18 @@ def run_daily_fare_scan(
                 success=email_sent,
             )
         except Exception as exc:
-            logger.error("Email digest failed: %s", exc)
+            logger.error("Email digest failed: %s", type(exc).__name__)
             db.record_notification(
                 channel="email",
                 kind="daily_digest",
                 item_count=0,
                 success=False,
-                detail=str(exc),
+                detail=type(exc).__name__,
             )
 
     return {
+        "qc_status": "DEGRADED" if any(x["status"] == "failed" for x in health) and collected else "FAILED" if not collected and any(x["status"] == "failed" for x in health) else "SUCCESS" if collected else "NO_NEW_DATA",
+        "source_health": health,
         "imported_romewatch_rows": imported_legacy,
         "serpapi_tasks_executed": tasks_executed,
         "offers_collected": len(collected),

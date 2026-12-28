@@ -56,12 +56,12 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             notify_email=not args.no_notify,
         )
         print(json.dumps(res, ensure_ascii=False, indent=2))
-        return 0
+        return 2 if res.get("qc_status") == "FAILED" else 0
 
     if args.command == "bug-radar":
         res = run_bug_radar_cycle(settings, notify=not args.no_notify)
         print(json.dumps(res, ensure_ascii=False, indent=2))
-        return 0
+        return 2 if res.get("qc_status") == "FAILED" else 0
 
     if args.command == "export-dashboard":
         db = FlightDatabase(settings.db_path)

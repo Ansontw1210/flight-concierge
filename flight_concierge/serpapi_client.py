@@ -41,11 +41,82 @@ class SerpApiClient:
         quota: Optional[QuotaManager] = None,
         session: Optional[requests.Session] = None,
         timeout: int = 60,
+        enforce_account_budget: bool = False,
+        verify_candidates: bool = False,
     ) -> None:
         self.api_key = api_key.strip()
         self.quota = quota
         self.session = session or requests.Session()
         self.timeout = timeout
+        self.enforce_account_budget = enforce_account_budget
+        self.verify_candidates = verify_candidates
+        self.verification_calls = 0
+
+    def _check_account_budget(self):
+        """Account endpoint is free; fail closed if quota cannot be established."""
+        if not self.enforce_account_budget:
+            return
+        try:
+            response = self.session.get("https://serpapi.com/account.json",
+                                        params={"api_key": self.api_key}, timeout=15)
+            if response.status_code != 200:
+                raise ValueError("account status")
+            account = response.json()
+            remaining = int(account["plan_searches_left"])
+            limit = int(account["searches_per_month"])
+            if limit > 250 or remaining <= 6 or float(account["plan_monthly_price"]) != 0:
+                raise ValueError("free-budget guard")
+        except (requests.RequestException, ValueError, KeyError, TypeError):
+            raise SerpApiQuotaError("Account quota unavailable or outside free budget") from None
+
+    def _request(self, task, params, bypass_reserve=False):
+        if self.quota is not None and not self.quota.can_spend(1, bypass_reserve=bypass_reserve):
+            raise SerpApiQuotaError("Local quota exhausted")
+        self._check_account_budget()
+        try:
+            response = self.session.get(SERPAPI_ENDPOINT, params=params, timeout=self.timeout)
+        except requests.RequestException:
+            if self.quota is not None:
+                self.quota.record(engine=task.engine, task_id=task.task_id, status_code=0, success=False)
+            raise RuntimeError("SerpAPI transport failure") from None
+        if self.quota is not None:
+            self.quota.record(engine=task.engine, task_id=task.task_id,
+                              status_code=response.status_code, success=response.status_code == 200)
+        return response
+
+    def _verify_round_trip(self, task, params, payload, offers):
+        """Best-effort evidence; never claim actual checkout/availability."""
+        from .config import bug_threshold
+        if task.params.get("type", 1) != 1 or not offers or self.verification_calls >= 2:
+            return
+        threshold = bug_threshold(task.region, task.cabin, task.destination, bool(task.return_date))
+        candidate = min(offers, key=lambda x: x.effective_price_twd)
+        if candidate.effective_price_twd > threshold:
+            return
+        choices = list(payload.get("best_flights") or []) + list(payload.get("other_flights") or [])
+        outbound = next((x for x in choices if x.get("price") == candidate.price_twd and x.get("departure_token") and parse_flights_response({"best_flights": [x]}, task) and parse_flights_response({"best_flights": [x]}, task)[0].track == candidate.track), None)
+        if not outbound:
+            return
+        try:
+            self.verification_calls += 1
+            r = self._request(task, {**params, "departure_token": outbound["departure_token"]})
+            if r.status_code != 200:
+                return
+            data = r.json()
+            returns = list(data.get("best_flights") or []) + list(data.get("other_flights") or [])
+            valid = [x for x in returns if isinstance(x.get("price"), (int, float)) and x["price"] > 0 and x.get("booking_token")]
+            if not valid:
+                return
+            selected = min(valid, key=lambda x: x["price"])
+            candidate.warnings.append(f"回程候選選項已取得：API 報價 NT$ {selected['price']:.0f}；尚未核對完整航程及必要費用")
+            if self.verification_calls >= 2:
+                return
+            self.verification_calls += 1
+            booked = self._request(task, {**params, "booking_token": selected["booking_token"]})
+            if booked.status_code == 200 and booked.json().get("booking_options"):
+                candidate.warnings.append("訂票選項已取得；未驗證實際結帳或庫存，仍屬候選票價")
+        except (SerpApiQuotaError, RuntimeError, ValueError, TypeError):
+            return
 
     def execute_task(self, task: SearchTask, *, bypass_reserve: bool = False) -> List[FareOffer]:
         if not self.api_key:
@@ -67,34 +138,28 @@ class SerpApiClient:
             cleaned_legs = [{k: v for k, v in leg.items() if k != "stops"} for leg in legs]
             params["multi_city_json"] = json.dumps(cleaned_legs)
 
-        resp = self.session.get(SERPAPI_ENDPOINT, params=params, timeout=self.timeout)
+        resp = self._request(task, params, bypass_reserve=bypass_reserve)
         status = resp.status_code
-
-        if self.quota is not None:
-            self.quota.record(
-                engine=task.engine,
-                task_id=task.task_id,
-                status_code=status,
-                success=(status == 200),
-            )
 
         if status in (401, 403, 429):
             raise SerpApiQuotaError(f"SerpAPI returned HTTP {status} for {task.task_id}")
         if status != 200:
-            logger.warning("SerpAPI HTTP %s for task %s", status, task.task_id)
-            return []
+            raise RuntimeError(f"SerpAPI HTTP {status}")
 
         payload = resp.json()
         if isinstance(payload, dict) and payload.get("error"):
             err_msg = str(payload["error"])
             low_err = err_msg.lower()
             if any(k in low_err for k in ("run out of searches", "invalid api key", "account has run out", "rate limit")):
-                raise SerpApiQuotaError(f"SerpAPI error for {task.task_id}: {err_msg}")
-            logger.warning("SerpAPI returned error for %s: %s", task.task_id, err_msg)
+                raise SerpApiQuotaError("SerpAPI quota or authentication error")
+            logger.warning("SerpAPI returned payload error for %s", task.task_id)
             return []
         if task.engine == "google_travel_explore":
             return parse_explore_response(payload, task)
-        return parse_flights_response(payload, task)
+        offers = parse_flights_response(payload, task)
+        if self.verify_candidates:
+            self._verify_round_trip(task, params, payload, offers)
+        return offers
 
 
 def _compute_trip_days(depart: str, ret: str) -> int:
@@ -171,7 +236,7 @@ def parse_flights_response(payload: Dict[str, Any], task: SearchTask) -> List[Fa
         )
 
         effective_price = price_int + cls.baggage_estimate_twd
-        warnings: List[str] = []
+        warnings: List[str] = ["L1 搜尋候選價格：未核實完整去回程或結帳價"]
         if cls.cn_notice:
             warnings.append(cls.cn_notice)
         if cls.is_lcc and cls.baggage_estimate_twd > 0:

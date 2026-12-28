@@ -118,7 +118,7 @@ def format_bug_alert_embed(alert: BugAlert) -> Dict[str, Any]:
         desc += f"\n\n{alert.summary[:350]}"
 
     embed: Dict[str, Any] = {
-        "title": f"[{prefix}] {alert.title}"[:250],
+        "title": f"[未核實｜{prefix}] {alert.title}"[:250],
         "description": desc[:4000],
         "color": color,
         "fields": fields,
@@ -219,7 +219,12 @@ class DiscordNotifier:
             return False
 
         for attempt in range(1, self.max_retries + 1):
-            resp = self.session.post(self.webhook_url, json=payload, timeout=self.timeout)
+            try:
+                resp = self.session.post(self.webhook_url, json={**payload, "allowed_mentions": {"parse": []}}, timeout=self.timeout)
+            except requests.RequestException as exc:
+                logger.warning("Discord transport failed: %s", type(exc).__name__)
+                self.sleep_fn(min(10, attempt * 2))
+                continue
             if resp.status_code in (200, 204):
                 # Proactive rate-limit pacing if bucket is empty
                 remaining = resp.headers.get("X-RateLimit-Remaining")
@@ -253,7 +258,7 @@ class DiscordNotifier:
                 self.sleep_fn(wait_s)
                 continue
 
-            logger.error("Discord webhook failed HTTP %s: %s", resp.status_code, resp.text[:200])
+            logger.error("Discord webhook failed HTTP %s", resp.status_code)
             return False
 
         logger.error("Discord webhook exhausted %d retries due to 429", self.max_retries)

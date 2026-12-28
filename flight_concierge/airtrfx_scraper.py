@@ -167,7 +167,7 @@ def parse_airtrfx_html(
         except ValueError:
             continue
 
-        if d1 < min_depart_date or d2 < d1:
+        if d1 < max(min_depart_date, today) or d2 < d1 or d2 > today + timedelta(days=330):
             continue
         trip_days = (d2 - d1).days + 1
         if not (3 <= trip_days <= 45):
@@ -228,6 +228,7 @@ def scrape_airtrfx_targets(
     session: Optional[requests.Session] = None,
     timeout: int = 15,
     max_per_target: int = 5,
+    health: Optional[list] = None,
 ) -> List[FareOffer]:
     """Fetch and parse multiple airTRFX airline pages safely."""
     sess = session or requests.Session()
@@ -251,6 +252,8 @@ def scrape_airtrfx_targets(
                 url=target["url"],
                 min_depart_date=min_depart_date,
             )
+            if health is not None:
+                health.append({"source": target["url"], "status": "ok" if parsed else "empty", "items": len(parsed)})
             # Keep up to max_per_target PER CABIN so cheap Economy rows never slice off PE/Business!
             per_cabin_counts: Dict[str, int] = {}
             for offer in parsed:
@@ -260,5 +263,7 @@ def scrape_airtrfx_targets(
                     all_offers.append(offer)
                     per_cabin_counts[c] = cnt + 1
         except Exception as exc:
-            logger.warning("airTRFX fetch failed for %s: %s", target["url"], exc)
+            if health is not None:
+                health.append({"source": target["url"], "status": "failed", "error": type(exc).__name__})
+            logger.warning("airTRFX fetch failed for %s: %s", target["url"], type(exc).__name__)
     return all_offers

@@ -9,6 +9,7 @@ Works in two modes seamlessly:
 from __future__ import annotations
 
 import json
+from urllib.parse import urlsplit
 from pathlib import Path
 from typing import Any, Dict, Optional
 
@@ -22,6 +23,14 @@ from .models import (
 )
 from .quota import QuotaStatus
 from .strategies import BR_CI_JX_4LEG_RULES
+
+
+def _public_url(value: str) -> str:
+    try:
+        u = urlsplit(value)
+        return value if u.scheme in ("http", "https") and u.hostname and not u.username and not u.password else ""
+    except ValueError:
+        return ""
 
 
 def build_dashboard_payload(
@@ -41,6 +50,8 @@ def build_dashboard_payload(
 
     summary = {
         "generated_at": utc_now_iso(),
+        "latest_fare_checked_at": max((o.checked_at for o in offers), default=None),
+        "latest_nonlegacy_fare_checked_at": max((o.checked_at for o in offers if o.source != "romewatch_legacy"), default=None),
         "min_depart_date": min_depart_date,
         "total_offers": len(offers),
         "total_deals": sum(1 for o in offers if o.is_deal),
@@ -76,8 +87,8 @@ def build_dashboard_payload(
             "br_ci_jx_4leg_rules": BR_CI_JX_4LEG_RULES,
             "eur_reverse_origins": EUR_REVERSE_ORIGINS,
         },
-        "offers": [o.to_dict() for o in offers],
-        "bug_alerts": [a.to_dict() for a in bug_alerts],
+        "offers": [{**o.to_dict(), "booking_url": _public_url(o.booking_url), "extra_urls": [u for u in o.extra_urls if _public_url(u)]} for o in offers],
+        "bug_alerts": [{**a.to_dict(), "url": _public_url(a.url)} for a in bug_alerts],
         "history": history,
     }
 

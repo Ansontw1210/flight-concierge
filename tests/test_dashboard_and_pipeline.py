@@ -70,8 +70,8 @@ def test_end_to_end_daily_and_radar_pipeline_and_static_dashboard(tmp_path):
                 outbound_route="TPE-FCO",
                 inbound_route="FCO-TPE",
                 cabin="economy",
-                price_twd=14500,
-                effective_price_twd=14500,
+                price_twd=11500,
+                effective_price_twd=11500,
                 airlines=["China Eastern"],
                 airline_codes=["MU"],
                 layover_airports=["PVG"],
@@ -98,7 +98,7 @@ def test_end_to_end_daily_and_radar_pipeline_and_static_dashboard(tmp_path):
         airtrfx_fn=lambda min_depart_date: [],
     )
     assert d_res["offers_collected"] == 1
-    assert d_res["internal_bug_alerts"] == 1  # 14,500 <= 15,000 absolute EU economy BUG threshold!
+    assert d_res["internal_bug_alerts"] == 1  # 11,500 <= 12,000 absolute EU economy BUG threshold!
 
     # 3. Verify static Web Dashboard output & XSS safety
     index_html = (tmp_path / "docs" / "index.html").read_text(encoding="utf-8")
@@ -199,9 +199,10 @@ def test_github_workflows_pages_deploy_and_ci_paths_ignore():
         raw = workflows[wf_name]
         assert "actions/upload-pages-artifact@v3" in raw
         assert "actions/deploy-pages@v4" in raw
-        assert "secrets.GH_PAT || github.token" in raw
+        assert "secrets.GH_PAT" not in raw
         if yaml is not None:
             parsed = yaml.safe_load(raw)
-            assert parsed["permissions"]["pages"] == "write"
-            assert parsed["permissions"]["id-token"] == "write"
+            assert parsed["permissions"]["contents"] == "read"
+            assert parsed["jobs"]["deploy-pages"]["permissions"]["pages"] == "write"
+            assert parsed["jobs"]["deploy-pages"]["permissions"]["id-token"] == "write"
             assert "deploy-pages" in parsed["jobs"]

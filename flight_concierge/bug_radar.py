@@ -17,8 +17,12 @@ Every parsed alert automatically detects:
 from __future__ import annotations
 
 import hashlib
+import json
+from pathlib import Path
+import os
 import logging
 import re
+from urllib.parse import urlsplit
 from typing import Dict, List, Optional, Sequence, Tuple
 
 import feedparser
@@ -221,6 +225,12 @@ def classify_external_item(
     summary = summary or ""
     if not title:
         return None
+    try:
+        parsed_url = urlsplit(url)
+        if parsed_url.scheme not in ("http", "https") or not parsed_url.hostname:
+            return None
+    except ValueError:
+        return None
     title_low = title.lower()
     if any(excl in title_low for excl in NON_FLIGHT_EXCLUDE_KEYWORDS):
         return None
@@ -405,8 +415,14 @@ def run_external_bug_radar(
     *,
     session: Optional[requests.Session] = None,
     timeout: int = 15,
+    health: Optional[list] = None,
 ) -> List[BugAlert]:
     """Poll all configured external BUG / Business / PE radar feeds safely."""
+    if sources is DEFAULT_RADAR_SOURCES and os.getenv("RADAR_SOURCES_FILE"):
+        extra = json.loads(Path(os.environ["RADAR_SOURCES_FILE"]).read_text(encoding="utf-8"))
+        if not isinstance(extra, list) or any(not isinstance(x, dict) or x.get("kind") != "rss" or not x.get("name") or urlsplit(x.get("url", "")).scheme != "https" or not urlsplit(x.get("url", "")).hostname for x in extra):
+            raise ValueError("Invalid configured RSS sources")
+        sources = [*sources, *extra]
     sess = session or requests.Session()
     headers = {
         "User-Agent": (
@@ -454,12 +470,16 @@ def run_external_bug_radar(
                     source_name=src["name"],
                     default_cabin=src.get("default_cabin", "economy"),
                 )
+            if health is not None:
+                health.append({"source": src["name"], "status": "ok" if items else "empty", "items": len(items)})
             for item in items:
                 if item.alert_id not in seen_ids:
                     seen_ids.add(item.alert_id)
                     all_alerts.append(item)
         except Exception as exc:
-            logger.warning("BUG radar source %s failed: %s", src["name"], exc)
+            if health is not None:
+                health.append({"source": src["name"], "status": "failed", "error": type(exc).__name__})
+            logger.warning("BUG radar source %s failed: %s", src["name"], type(exc).__name__)
 
     all_alerts.sort(key=lambda a: (a.is_bug, a.is_premium, a.relevance_score), reverse=True)
     return all_alerts
