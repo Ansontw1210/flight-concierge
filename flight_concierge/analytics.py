@@ -85,6 +85,12 @@ def evaluate_offers_and_detect_anomalies(
         offer.anomaly_reason = "；".join(reasons)
 
         if offer.is_bug_candidate:
+            matches = [x for x in offers if x.source != offer.source
+                       and (x.origin, x.destination, x.depart_date, x.return_date, x.cabin, x.airline_codes)
+                       == (offer.origin, offer.destination, offer.depart_date, offer.return_date, offer.cabin, offer.airline_codes)
+                       and offer.airline_codes and abs(x.effective_price_twd - price) <= price * 0.05]
+            offer.warnings.append("同日期、航司與艙等跨來源價差在 5% 內，仍需確認結帳價"
+                                  if matches else "尚無其他來源佐證，請確認結帳價")
             cabin_zh = CABIN_LABELS_ZH.get(offer.cabin, offer.cabin)
             airline_str = "/".join(offer.airlines[:2]) if offer.airlines else "多航司"
             title = (

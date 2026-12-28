@@ -107,7 +107,7 @@ jobs:
       pages: write
       id-token: write
     needs: daily-scan
-    if: needs.daily-scan.outputs.deploy_pages == 'true'
+    if: always() && !cancelled() && needs.daily-scan.outputs.deploy_pages == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

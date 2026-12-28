@@ -51,28 +51,38 @@ class SerpApiClient:
         self.enforce_account_budget = enforce_account_budget
         self.verify_candidates = verify_candidates
         self.verification_calls = 0
+        self.verification_limit = 2
+        self.last_balance = None
 
-    def _check_account_budget(self):
+    def check_account_budget(self):
         """Account endpoint is free; fail closed if quota cannot be established."""
         if not self.enforce_account_budget:
             return
         try:
             response = self.session.get("https://serpapi.com/account.json",
                                         params={"api_key": self.api_key}, timeout=15)
-            if response.status_code != 200:
-                raise ValueError("account status")
+        except requests.RequestException:
+            raise SerpApiQuotaError("AccountConnectionFailed") from None
+        if response.status_code != 200:
+            raise SerpApiQuotaError(f"AccountHTTP{response.status_code}")
+        try:
             account = response.json()
             remaining = int(account["plan_searches_left"])
             limit = int(account["searches_per_month"])
-            if limit > 250 or remaining <= 6 or float(account["plan_monthly_price"]) != 0:
-                raise ValueError("free-budget guard")
-        except (requests.RequestException, ValueError, KeyError, TypeError):
-            raise SerpApiQuotaError("Account quota unavailable or outside free budget") from None
+            price = float(account["plan_monthly_price"])
+        except (ValueError, KeyError, TypeError, OverflowError):
+            raise SerpApiQuotaError("InvalidAccountResponse") from None
+        if price != 0 or not 0 < limit <= 250:
+            raise SerpApiQuotaError("OutsideFreePlan")
+        if remaining <= 6:
+            raise SerpApiQuotaError("AccountReserveReached")
+        self.last_balance = remaining
+        return remaining
 
     def _request(self, task, params, bypass_reserve=False):
         if self.quota is not None and not self.quota.can_spend(1, bypass_reserve=bypass_reserve):
             raise SerpApiQuotaError("Local quota exhausted")
-        self._check_account_budget()
+        self.check_account_budget()
         try:
             response = self.session.get(SERPAPI_ENDPOINT, params=params, timeout=self.timeout)
         except requests.RequestException:
@@ -87,7 +97,7 @@ class SerpApiClient:
     def _verify_round_trip(self, task, params, payload, offers):
         """Best-effort evidence; never claim actual checkout/availability."""
         from .config import bug_threshold
-        if task.params.get("type", 1) != 1 or not offers or self.verification_calls >= 2:
+        if task.params.get("type", 1) != 1 or not offers or self.verification_calls >= self.verification_limit:
             return
         threshold = bug_threshold(task.region, task.cabin, task.destination, bool(task.return_date))
         candidate = min(offers, key=lambda x: x.effective_price_twd)
@@ -109,7 +119,7 @@ class SerpApiClient:
                 return
             selected = min(valid, key=lambda x: x["price"])
             candidate.warnings.append(f"回程候選選項已取得：API 報價 NT$ {selected['price']:.0f}；尚未核對完整航程及必要費用")
-            if self.verification_calls >= 2:
+            if self.verification_calls >= self.verification_limit:
                 return
             self.verification_calls += 1
             booked = self._request(task, {**params, "booking_token": selected["booking_token"]})
@@ -142,18 +152,17 @@ class SerpApiClient:
         status = resp.status_code
 
         if status in (401, 403, 429):
-            raise SerpApiQuotaError(f"SerpAPI returned HTTP {status} for {task.task_id}")
+            raise SerpApiQuotaError(f"SearchHTTP{status}")
         if status != 200:
-            raise RuntimeError(f"SerpAPI HTTP {status}")
+            raise SerpApiQuotaError(f"SearchHTTP{status}")
 
         payload = resp.json()
         if isinstance(payload, dict) and payload.get("error"):
             err_msg = str(payload["error"])
             low_err = err_msg.lower()
             if any(k in low_err for k in ("run out of searches", "invalid api key", "account has run out", "rate limit")):
-                raise SerpApiQuotaError("SerpAPI quota or authentication error")
-            logger.warning("SerpAPI returned payload error for %s", task.task_id)
-            return []
+                raise SerpApiQuotaError("InvalidKey" if "invalid api key" in low_err else "RateOrQuotaLimit")
+            raise SerpApiQuotaError("SearchRejected")
         if task.engine == "google_travel_explore":
             return parse_explore_response(payload, task)
         offers = parse_flights_response(payload, task)

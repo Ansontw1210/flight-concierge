@@ -228,7 +228,7 @@ class FlightDatabase:
                 """SELECT MIN(effective_price_twd) FROM fare_observations
                 WHERE origin=? AND destination=? AND cabin=? AND strategy=? AND source=?
                 AND (return_date != '') = ? AND effective_price_twd > 0
-                AND checked_at < ? AND julianday(checked_at) >= julianday(?) - 90
+                AND substr(checked_at,1,10) < substr(?,1,10) AND julianday(checked_at) >= julianday(?) - 90
                 GROUP BY substr(checked_at,1,10) ORDER BY substr(checked_at,1,10) DESC LIMIT 90""",
                 (offer.origin, offer.destination, offer.cabin, offer.strategy, offer.source, int(bool(offer.return_date)), offer.checked_at, offer.checked_at),
             ).fetchall()
@@ -287,6 +287,33 @@ class FlightDatabase:
         with self._connect() as conn:
             rows = conn.execute(sql, (min_depart_date, limit)).fetchall()
         return [self._row_to_offer(r) for r in rows]
+
+    def update_health(self, rows):
+        """Keep the last successful fetch through failures and skipped scans."""
+        if not rows:
+            return False
+        with self._connect() as conn:
+            conn.execute("""CREATE TABLE IF NOT EXISTS source_health(
+                source TEXT PRIMARY KEY, status TEXT, error TEXT, checked TEXT, last_ok TEXT)""")
+            changed = False
+            for row in rows:
+                name, status, error = row["source"], row["status"], row.get("error", "")
+                old = conn.execute("SELECT status,error FROM source_health WHERE source=?", (name,)).fetchone()
+                if old is None or tuple(old) != (status,error):
+                    changed = True
+                conn.execute("""INSERT INTO source_health VALUES(?,?,?,datetime('now'),
+                    CASE WHEN ? IN ('ok','empty') THEN datetime('now') END)
+                    ON CONFLICT(source) DO UPDATE SET status=excluded.status,error=excluded.error,
+                    checked=excluded.checked,last_ok=coalesce(excluded.last_ok,source_health.last_ok)
+                    WHERE status!=excluded.status OR error!=excluded.error OR
+                    checked<=datetime('now','-1 hour') OR source='SerpAPI'""", (name,status,error,status))
+        return changed
+
+    def health_snapshot(self):
+        with self._connect() as conn:
+            if not conn.execute("SELECT 1 FROM sqlite_master WHERE name='source_health'").fetchone():
+                return []
+            return [dict(r) for r in conn.execute("SELECT * FROM source_health ORDER BY status='failed' DESC,source")]
 
     def get_price_history_series(self, limit: int = 300) -> List[Dict[str, Any]]:
         """Return compact time-series points (most recent `limit`, ordered chronologically ASC)."""

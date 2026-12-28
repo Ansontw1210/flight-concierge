@@ -15,6 +15,7 @@ from .db import FlightDatabase
 from .pipeline import run_bug_radar_cycle, run_daily_fare_scan
 from .planner import build_daily_search_plan
 from .quota import QuotaManager
+from .serpapi_client import SerpApiClient, SerpApiQuotaError
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
@@ -38,6 +39,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     sub.add_parser("plan", help="預覽今日雙視窗搜尋計畫（不呼叫 API）")
     sub.add_parser("import-romewatch", help="唯讀匯入 RomeWatch/history.csv 作為歷史基準")
 
+    sub.add_parser("check-serpapi", help="檢查 SerpApi 帳戶，不搜尋機票")
     args = parser.parse_args(argv)
 
     logging.basicConfig(
@@ -46,6 +48,18 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     )
 
     settings = load_settings()
+
+    if args.command == "check-serpapi":
+        if not settings.serpapi_key:
+            print("MissingKey")
+            return 2
+        try:
+            client = SerpApiClient(settings.serpapi_key, enforce_account_budget=True)
+            print("AccountOK remaining:", client.check_account_budget())
+            return 0
+        except SerpApiQuotaError as exc:
+            print(str(exc))
+            return 2
 
     if args.command == "daily":
         res = run_daily_fare_scan(
@@ -56,7 +70,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             notify_email=not args.no_notify,
         )
         print(json.dumps(res, ensure_ascii=False, indent=2))
-        return 2 if res.get("qc_status") == "FAILED" else 0
+        return 2 if res.get("serpapi_failed") or res.get("qc_status") == "FAILED" else 0
 
     if args.command == "bug-radar":
         res = run_bug_radar_cycle(settings, notify=not args.no_notify)

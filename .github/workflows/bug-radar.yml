@@ -87,7 +87,7 @@ jobs:
       pages: write
       id-token: write
     needs: bug-radar
-    if: needs.bug-radar.outputs.deploy_pages == 'true'
+    if: always() && !cancelled() && needs.bug-radar.outputs.deploy_pages == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

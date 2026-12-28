@@ -111,6 +111,7 @@ def build_dashboard_payload(
         "offers": [
             {
                 **o.to_dict(),
+                "comparable_prices": db.get_comparable_prices(o),
                 "booking_url": _public_url(o.booking_url),
                 "extra_urls": [u for u in o.extra_urls if _public_url(u)],
             }
@@ -121,6 +122,7 @@ def build_dashboard_payload(
             for a in bug_alerts
         ],
         "history": history,
+        "health": db.health_snapshot(),
     }
 
 
@@ -1328,7 +1330,7 @@ _DASHBOARD_HTML_TEMPLATE = """<!DOCTYPE html>
       </nav>
 
       <div class="topbar-actions">
-        <button class="quota-chip" id="quota-trigger" title="檢視 SerpAPI 配額詳情">
+        <button class="quota-chip" id="quota-trigger" title="檢視 SerpAPI 本機預算">
           <span class="quota-text-long">配額</span>
           <strong class="mono" id="quota-short">-/-</strong>
           <span class="quota-mini-bar"><span class="quota-mini-fill" id="quota-bar-fill" style="width:0%"></span></span>
@@ -1370,6 +1372,10 @@ _DASHBOARD_HTML_TEMPLATE = """<!DOCTYPE html>
     <section class="kpi-grid" id="kpi-grid" aria-label="關鍵票價指標"></section>
 
     <!-- TAB 1: DEALS EXPLORER -->
+    <details class="filter-card" style="margin:14px 0">
+      <summary id="health-title" style="cursor:pointer;font-weight:700">資料來源</summary>
+      <div id="health-list" style="line-height:1.9;overflow-wrap:anywhere;font-size:13px"></div>
+    </details>
     <section id="tab-deals" class="tab-panel active">
       <div id="spotlight-wrap" class="spotlight-wrap"></div>
 
@@ -1424,6 +1430,10 @@ _DASHBOARD_HTML_TEMPLATE = """<!DOCTYPE html>
             </select>
           </div>
           <div class="field">
+            <label for="f-route">航線</label>
+            <select id="f-route"><option value="">全部航線</option></select>
+          </div>
+          <div class="field">
             <label for="f-month">出發月份（2027-03 起）</label>
             <select id="f-month"><option value="">全部月份</option></select>
           </div>
@@ -1443,6 +1453,10 @@ _DASHBOARD_HTML_TEMPLATE = """<!DOCTYPE html>
         </div>
       </div>
 
+      <details class="filter-card" style="margin-top:12px">
+        <summary style="cursor:pointer;font-weight:700">出發日最低價月曆 · TWD</summary>
+        <div id="fare-calendar" style="overflow:auto;max-height:420px"></div>
+      </details>
       <div class="results-toolbar">
         <div class="results-count" id="deals-count">載入中...</div>
         <div class="toolbar-right">
@@ -1835,7 +1849,7 @@ _DASHBOARD_HTML_TEMPLATE = """<!DOCTYPE html>
 
     function updateSavedBadge() {
       const offers = DATA.offers || [];
-      const existing = offers.filter(o => STATE.savedKeys.has(offerKey(o)));
+      const existing = offers.filter(o => savedMatch(offerKey(o)));
       const badge = document.getElementById('saved-count-badge');
       badge.textContent = existing.length;
       badge.classList.toggle('show', existing.length > 0);
@@ -1929,6 +1943,11 @@ _DASHBOARD_HTML_TEMPLATE = """<!DOCTYPE html>
       stratSel.innerHTML = '<option value="">全部策略</option>' + strategies.map(([k, v]) => `<option value="${esc(k)}">${esc(v)}</option>`).join('');
       stratSel.value = curS;
 
+      const routes = document.getElementById('f-route');
+      const selected = routes.value;
+      const values = [...new Set(DATA.offers.map(o => o.origin+'-'+o.destination))].sort();
+      routes.replaceChildren(new Option('全部航線',''), ...values.map(r => new Option(r,r)));
+      routes.value = selected;
       const monthSel = document.getElementById('f-month');
       const curM = monthSel.value;
       const months = Array.from(new Set((DATA.offers || []).map(o => (o.depart_date || '').slice(0, 7)).filter(Boolean))).sort();
@@ -2025,6 +2044,7 @@ _DASHBOARD_HTML_TEMPLATE = """<!DOCTYPE html>
       const cabin = document.getElementById('f-cabin').value;
       const cnMode = document.getElementById('f-cn').value;
       const region = document.getElementById('f-region').value;
+      const routeFilter = document.getElementById('f-route').value;
       const month = document.getElementById('f-month').value;
       const maxP = Number(document.getElementById('f-maxprice').value || 0);
       const q = (document.getElementById('f-query').value || '').trim().toLowerCase();
@@ -2038,13 +2058,14 @@ _DASHBOARD_HTML_TEMPLATE = """<!DOCTYPE html>
         if (STATE.preset === 'exhub' && !(o.strategy || '').startsWith('ex_hub')) return false;
         if (STATE.preset === 'premium' && !['business', 'premium_economy', 'first'].includes(o.cabin)) return false;
         if (STATE.preset === 'no_cn' && isCn) return false;
-        if (STATE.preset === 'saved' && !STATE.savedKeys.has(offerKey(o))) return false;
+        if (STATE.preset === 'saved' && !savedMatch(offerKey(o))) return false;
 
         if (strat && o.strategy !== strat) return false;
         if (cabin && o.cabin !== cabin) return false;
         if (cnMode === 'exclude' && isCn) return false;
         if (cnMode === 'only' && !isCn) return false;
         if (region && o.region !== region) return false;
+        if (routeFilter && o.origin+'-'+o.destination !== routeFilter) return false;
         if (month && !(o.depart_date || '').startsWith(month)) return false;
         if (maxP > 0 && o.effective_price_twd > maxP) return false;
         if (q) {
@@ -2086,11 +2107,54 @@ _DASHBOARD_HTML_TEMPLATE = """<!DOCTYPE html>
       if (o.vs_baseline_savings_twd && o.vs_baseline_savings_twd > 0) {
         badges.push(`<span class="badge b-save">省 ${fmt(o.vs_baseline_savings_twd)}</span>`);
       }
+      const prices = o.comparable_prices || [];
+      if (prices.length) {
+        const rank = Math.round(100 * prices.filter(p => p < o.effective_price_twd).length / prices.length);
+        const advice = prices.length < 7 ? '樣本不足' : 'P'+rank+' · '+(rank <= 20 ? '可優先確認' : rank >= 75 ? '建議追蹤' : '一般價位');
+        badges.push(`<span class="badge">近 90 天 · ${prices.length} 日樣本低點 ${fmt(Math.min(...prices))} · ${advice}</span>`);
+      }
+      const original = savedMatch(offerKey(o));
+      const delta = original ? Number(original.split('|').pop()) - o.effective_price_twd : 0;
+      if (delta) badges.push(`<span class="badge">較收藏時${delta>0?'降':'漲'} ${fmt(Math.abs(delta))}</span>`);
       return badges.join('');
+    }
+
+    function renderMonitor(rows) {
+      const health = DATA.health || [];
+      const names = {ok:'正常', failed:'失敗', empty:'查無結果', skipped:'略過'};
+      const api = health.find(x => x.source === 'SerpAPI');
+      document.getElementById('health-title').textContent =
+        '資料來源 · SerpAPI ' + (api ? names[api.status]+' '+api.error : '待檢查') +
+        ' · ' + health.filter(x => x.status === 'failed').length + ' 個來源失敗';
+      document.getElementById('health-list').innerHTML = health.map(x =>
+        `<div><b>${esc(x.source)}</b> · ${esc(names[x.status])} ${esc(x.error)} · 最後成功 ${esc(x.last_ok || '尚無紀錄')} ${x.last_ok?'UTC':''}</div>`
+      ).join('') || '等待首次掃描。略過查票的排程會保留上次狀態。';
+
+      const months = new Map();
+      for (const o of rows) {
+        const date = o.depart_date || '';
+        if (!/^20[0-9]{2}-[01][0-9]-[0-3][0-9]$/.test(date) || !(o.effective_price_twd > 0)) continue;
+        const m = date.slice(0,7), d = Number(date.slice(-2));
+        if (!months.has(m)) months.set(m, {});
+        const days = months.get(m);
+        if (!days[d] || days[d].effective_price_twd > o.effective_price_twd) days[d] = o;
+      }
+      document.getElementById('fare-calendar').innerHTML = [...months.keys()].sort().map(m => {
+        const start = new Date(m+'-01T00:00:00Z');
+        const count = new Date(Date.UTC(start.getUTCFullYear(),start.getUTCMonth()+1,0)).getUTCDate();
+        const cells = [...'日一二三四五六'].map(x=>'<b>'+x+'</b>');
+        cells.push(...Array(start.getUTCDay()).fill('<span></span>'));
+        for (let d=1; d<=count; d++) {
+          const o = months.get(m)[d];
+          cells.push(o ? `<button class="btn-ghost" style="display:block;padding:5px 0" data-detail-key="${esc(offerKey(o))}">${d}<br><b style="color:var(--accent)">${Number(o.effective_price_twd).toLocaleString()}</b><br>${esc(o.destination)}</button>` : '<span>'+d+'</span>');
+        }
+        return `<h4>${m}</h4><div style="display:grid;grid-template-columns:repeat(7,minmax(64px,1fr));gap:4px;text-align:center;font-size:12px">${cells.join('')}</div>`;
+      }).join('') || '此篩選範圍沒有報價';
     }
 
     function renderDeals() {
       const rows = getFilteredOffers();
+      renderMonitor(rows);
       const total = (DATA.offers || []).length;
       document.getElementById('deals-count').innerHTML = `顯示 <strong>${rows.length}</strong> 筆符合條件的票價（共 ${total} 筆）`;
 
@@ -2118,7 +2182,7 @@ _DASHBOARD_HTML_TEMPLATE = """<!DOCTYPE html>
       if (STATE.viewMode === 'cards') {
         container.innerHTML = `<div class="deals-grid">${shown.map(o => {
           const key = offerKey(o);
-          const isSaved = STATE.savedKeys.has(key);
+          const isSaved = savedMatch(key);
           const isCn = Boolean(o.is_chinese_carrier || o.transits_mainland_china);
           const [o1, d1] = parseLeg(o.outbound_route, o.origin, o.destination);
           const hasMultiOutbound = Boolean(o.outbound_route && o.outbound_route.includes('/'));
@@ -2215,7 +2279,7 @@ _DASHBOARD_HTML_TEMPLATE = """<!DOCTYPE html>
               <tbody>
                 ${shown.map(o => {
                   const key = offerKey(o);
-                  const isSaved = STATE.savedKeys.has(key);
+                  const isSaved = savedMatch(key);
                   const url = safeUrl(o.booking_url);
                   const stopTxt = o.stops === 0 ? '直飛' : (o.stops != null ? `${o.stops} 轉` : '待確認');
                   const priceColor = o.is_bug_candidate ? 'var(--rose-text)' : (o.is_deal ? 'var(--emerald-text)' : 'var(--text)');
@@ -2689,7 +2753,7 @@ _DASHBOARD_HTML_TEMPLATE = """<!DOCTYPE html>
       if (!o) return;
       const [o1, d1] = parseLeg(o.outbound_route, o.origin, o.destination);
       const url = safeUrl(o.booking_url);
-      const isSaved = STATE.savedKeys.has(key);
+      const isSaved = savedMatch(key);
 
       const priceBreakdownParts = [`主票 ${fmt(o.price_twd)}`];
       if (o.positioning_cost_twd > 0) priceBreakdownParts.push(`接駁 ${fmt(o.positioning_cost_twd)}`);
@@ -2760,24 +2824,29 @@ _DASHBOARD_HTML_TEMPLATE = """<!DOCTYPE html>
         </div>
         <div style="margin-bottom:14px;">
           <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:6px;">
-            <span>本月額度消耗進度</span><strong class="mono">${pct}%</strong>
+            <span>本月本機預算使用率</span><strong class="mono">${pct}%</strong>
           </div>
           <div style="height:10px;border-radius:99px;background:var(--surface-elev);overflow:hidden;border:1px solid var(--border);">
             <div style="width:${pct}%;height:100%;background:linear-gradient(90deg,var(--emerald),var(--accent));"></div>
           </div>
         </div>
         <div style="font-size:12.5px;color:var(--muted);line-height:1.6;">
-          • <strong>外部 BUG / 商務艙雷達</strong>（每 15 分鐘）與 <strong>航司 airTRFX</strong> 皆為 0 配額消耗。<br>
+          • <strong>外部 BUG / 商務艙雷達</strong>（每 5 分鐘排程）與 <strong>航司 airTRFX</strong> 皆為 0 配額消耗。<br>
           • <strong>Discord Webhook</strong> 無月配額上限，僅受短時間速率控管保護。<br>
-          • <strong>SerpAPI</strong> 每日依雙視窗（0–6 個月 &amp; 6–11 個月）精準分配，確保整月不斷炊。
+          • <strong>SerpAPI</strong> 依剩餘天數分配查詢，保留 6 次緩衝。此處為本機紀錄，帳戶餘額請以 SerpApi 為準。
         </div>
       `;
       document.getElementById('modal-backdrop').classList.add('open');
     }
 
+    function savedMatch(key) {
+      const prefix = key.slice(0,key.lastIndexOf('|')+1);
+      return [...STATE.savedKeys].find(k => typeof k === 'string' && k.startsWith(prefix));
+    }
+
     function renderSavedDrawer() {
       const box = document.getElementById('saved-drawer-list');
-      const items = (DATA.offers || []).filter(o => STATE.savedKeys.has(offerKey(o)));
+      const items = (DATA.offers || []).filter(o => savedMatch(offerKey(o)));
       if (!items.length) {
         box.innerHTML = '<div class="empty-state" style="padding:36px 14px;"><div class="empty-title">尚未收藏任何行程</div><div style="font-size:12.5px;">點擊任一票價卡片右上角的 ☆ 即可加入比較。</div></div>';
         return;
@@ -2810,7 +2879,7 @@ _DASHBOARD_HTML_TEMPLATE = """<!DOCTYPE html>
     function resetAllFilters() {
       STATE.preset = 'all';
       STATE.visibleLimit = 24;
-      ['f-strategy', 'f-cabin', 'f-region', 'f-month', 'f-maxprice', 'f-query'].forEach(id => {
+      ['f-strategy', 'f-cabin', 'f-region', 'f-month', 'f-route', 'f-maxprice', 'f-query'].forEach(id => {
         document.getElementById(id).value = '';
       });
       document.getElementById('f-cn').value = 'all';
@@ -2954,7 +3023,7 @@ _DASHBOARD_HTML_TEMPLATE = """<!DOCTYPE html>
       renderDeals();
     });
 
-    ['f-strategy', 'f-cabin', 'f-cn', 'f-region', 'f-month', 'f-maxprice', 'f-query', 'f-sort'].forEach(id => {
+    ['f-strategy', 'f-cabin', 'f-cn', 'f-region', 'f-month', 'f-route', 'f-maxprice', 'f-query', 'f-sort'].forEach(id => {
       const el = document.getElementById(id);
       const handler = () => { STATE.visibleLimit = 24; renderDeals(); };
       el.addEventListener('input', handler);
@@ -2980,8 +3049,8 @@ _DASHBOARD_HTML_TEMPLATE = """<!DOCTYPE html>
       const saveBtn = e.target.closest('[data-save-key]');
       if (saveBtn) {
         const key = saveBtn.dataset.saveKey;
-        if (STATE.savedKeys.has(key)) {
-          STATE.savedKeys.delete(key);
+        if (savedMatch(key)) {
+          STATE.savedKeys.delete(savedMatch(key));
           showToast('已從收藏清單移除');
         } else {
           STATE.savedKeys.add(key);
