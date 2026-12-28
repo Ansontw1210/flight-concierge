@@ -1,8 +1,8 @@
 {
   "summary": {
-    "generated_at": "2026-12-28T06:24:35+00:00",
-    "latest_fare_checked_at": "2026-12-28T06:24:34+00:00",
-    "latest_nonlegacy_fare_checked_at": "2026-12-28T06:24:34+00:00",
+    "generated_at": "2026-12-28T06:28:23+00:00",
+    "latest_fare_checked_at": "2026-12-28T06:28:22+00:00",
+    "latest_nonlegacy_fare_checked_at": "2026-12-28T06:28:22+00:00",
     "min_depart_date": "2027-03-01",
     "total_offers": 143,
     "total_deals": 0,
@@ -13,7 +13,7 @@
     "cheapest_eu_economy_twd": 26465,
     "cheapest_eu_premium_twd": null,
     "cheapest_asia_economy_twd": 10479,
-    "total_db_observations": 191
+    "total_db_observations": 241
   },
   "quota": {
     "monthly_limit": 250,
@@ -159,7 +159,7 @@
   },
   "offers": [
     {
-      "checked_at": "2026-12-28T06:24:34+00:00",
+      "checked_at": "2026-12-28T06:28:22+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -202,7 +202,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:34+00:00",
+      "checked_at": "2026-12-28T06:28:22+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -245,7 +245,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:34+00:00",
+      "checked_at": "2026-12-28T06:28:22+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -288,7 +288,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:34+00:00",
+      "checked_at": "2026-12-28T06:28:22+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -331,7 +331,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:34+00:00",
+      "checked_at": "2026-12-28T06:28:22+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -374,7 +374,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:33+00:00",
+      "checked_at": "2026-12-28T06:28:20+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -417,7 +417,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:33+00:00",
+      "checked_at": "2026-12-28T06:28:20+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -460,7 +460,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:33+00:00",
+      "checked_at": "2026-12-28T06:28:20+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -503,7 +503,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:33+00:00",
+      "checked_at": "2026-12-28T06:28:20+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -546,7 +546,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:33+00:00",
+      "checked_at": "2026-12-28T06:28:20+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -589,7 +589,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:28+00:00",
+      "checked_at": "2026-12-28T06:28:16+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -632,7 +632,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:28+00:00",
+      "checked_at": "2026-12-28T06:28:16+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -675,7 +675,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:28+00:00",
+      "checked_at": "2026-12-28T06:28:16+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -718,7 +718,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:28+00:00",
+      "checked_at": "2026-12-28T06:28:16+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -761,7 +761,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:28+00:00",
+      "checked_at": "2026-12-28T06:28:16+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -804,7 +804,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:31+00:00",
+      "checked_at": "2026-12-28T06:28:19+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -847,7 +847,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:31+00:00",
+      "checked_at": "2026-12-28T06:28:19+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -890,7 +890,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:31+00:00",
+      "checked_at": "2026-12-28T06:28:19+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -933,7 +933,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:31+00:00",
+      "checked_at": "2026-12-28T06:28:19+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -976,7 +976,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:31+00:00",
+      "checked_at": "2026-12-28T06:28:19+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -2100,7 +2100,7 @@
       "horizon_window": "window_a_0_6m"
     },
     {
-      "checked_at": "2026-12-28T06:24:23+00:00",
+      "checked_at": "2026-12-28T06:28:11+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -2143,7 +2143,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:23+00:00",
+      "checked_at": "2026-12-28T06:28:11+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -2186,7 +2186,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:23+00:00",
+      "checked_at": "2026-12-28T06:28:11+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -2229,7 +2229,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:23+00:00",
+      "checked_at": "2026-12-28T06:28:11+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -2272,7 +2272,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:23+00:00",
+      "checked_at": "2026-12-28T06:28:11+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -2315,7 +2315,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:21+00:00",
+      "checked_at": "2026-12-28T06:28:10+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -2358,7 +2358,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:21+00:00",
+      "checked_at": "2026-12-28T06:28:10+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -2401,7 +2401,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:21+00:00",
+      "checked_at": "2026-12-28T06:28:10+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -2444,7 +2444,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:21+00:00",
+      "checked_at": "2026-12-28T06:28:10+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -2487,7 +2487,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:21+00:00",
+      "checked_at": "2026-12-28T06:28:10+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -2530,7 +2530,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:17+00:00",
+      "checked_at": "2026-12-28T06:28:06+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -2737,7 +2737,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:19+00:00",
+      "checked_at": "2026-12-28T06:28:08+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -2780,7 +2780,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:19+00:00",
+      "checked_at": "2026-12-28T06:28:08+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -2823,7 +2823,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:19+00:00",
+      "checked_at": "2026-12-28T06:28:08+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -2866,7 +2866,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:19+00:00",
+      "checked_at": "2026-12-28T06:28:08+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -2909,7 +2909,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:19+00:00",
+      "checked_at": "2026-12-28T06:28:08+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -2952,7 +2952,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:17+00:00",
+      "checked_at": "2026-12-28T06:28:06+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -2995,7 +2995,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:17+00:00",
+      "checked_at": "2026-12-28T06:28:06+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -3038,7 +3038,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:17+00:00",
+      "checked_at": "2026-12-28T06:28:06+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -3081,7 +3081,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:17+00:00",
+      "checked_at": "2026-12-28T06:28:06+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -3757,7 +3757,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:24+00:00",
+      "checked_at": "2026-12-28T06:28:13+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -3800,7 +3800,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:24+00:00",
+      "checked_at": "2026-12-28T06:28:13+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -3843,7 +3843,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:24+00:00",
+      "checked_at": "2026-12-28T06:28:13+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -3886,7 +3886,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:24+00:00",
+      "checked_at": "2026-12-28T06:28:13+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -3929,7 +3929,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:24+00:00",
+      "checked_at": "2026-12-28T06:28:13+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -4230,7 +4230,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:26+00:00",
+      "checked_at": "2026-12-28T06:28:15+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -4273,7 +4273,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:26+00:00",
+      "checked_at": "2026-12-28T06:28:15+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -4316,7 +4316,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:26+00:00",
+      "checked_at": "2026-12-28T06:28:15+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -4359,7 +4359,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:26+00:00",
+      "checked_at": "2026-12-28T06:28:15+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -4402,7 +4402,7 @@
       "horizon_window": "window_b_6_11m"
     },
     {
-      "checked_at": "2026-12-28T06:24:26+00:00",
+      "checked_at": "2026-12-28T06:28:15+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -8367,7 +8367,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 35828,
       "avg_price_twd": 35828.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2026-12-28",
@@ -8377,7 +8377,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 10479,
       "avg_price_twd": 10479.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2026-12-28",
@@ -8387,7 +8387,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 35243,
       "avg_price_twd": 36049.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2026-12-28",
@@ -8397,7 +8397,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 38287,
       "avg_price_twd": 38288.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2026-12-28",
@@ -8407,7 +8407,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 11113,
       "avg_price_twd": 11113.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2026-12-28",
@@ -8417,7 +8417,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 16385,
       "avg_price_twd": 16385.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2026-12-28",
@@ -8427,7 +8427,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 38955,
       "avg_price_twd": 38956.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2026-12-28",
@@ -8437,7 +8437,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 16096,
       "avg_price_twd": 16096.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2026-12-28",
@@ -8447,7 +8447,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 35177,
       "avg_price_twd": 35177.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2026-12-28",
@@ -8457,7 +8457,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 35242,
       "avg_price_twd": 35243.0,
-      "sample_count": 5
+      "sample_count": 10
     }
   ]
 }
