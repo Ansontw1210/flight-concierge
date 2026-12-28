@@ -221,6 +221,19 @@ class FlightDatabase:
             horizon_window=row["horizon_window"],
         )
 
+    def get_comparable_prices(self, offer: FareOffer) -> List[int]:
+        """One minimum per observation day, same route, cabin, strategy, source and trip type."""
+        with self._connect() as conn:
+            rows = conn.execute(
+                """SELECT MIN(effective_price_twd) FROM fare_observations
+                WHERE origin=? AND destination=? AND cabin=? AND strategy=? AND source=?
+                AND (return_date != '') = ? AND effective_price_twd > 0
+                AND checked_at < ? AND julianday(checked_at) >= julianday(?) - 90
+                GROUP BY substr(checked_at,1,10) ORDER BY substr(checked_at,1,10) DESC LIMIT 90""",
+                (offer.origin, offer.destination, offer.cabin, offer.strategy, offer.source, int(bool(offer.return_date)), offer.checked_at, offer.checked_at),
+            ).fetchall()
+        return [int(row[0]) for row in rows]
+
     def get_historical_prices(
         self,
         *,
@@ -362,10 +375,11 @@ class FlightDatabase:
         with self._connect() as conn:
             conn.execute(f"UPDATE bug_alerts SET {col} = 1 WHERE alert_id IN ({placeholders})", list(alert_ids))
 
-    def get_recent_bug_alerts(self, limit: int = 100) -> List[BugAlert]:
+    def get_recent_bug_alerts(self, limit: int = 100, *, pending_discord: bool = False) -> List[BugAlert]:
         with self._connect() as conn:
+            where = "WHERE notified_discord = 0 AND julianday(discovered_at) >= julianday('now', '-2 days')" if pending_discord else ""
             rows = conn.execute(
-                "SELECT * FROM bug_alerts ORDER BY discovered_at DESC, relevance_score DESC LIMIT ?",
+                f"SELECT * FROM bug_alerts {where} ORDER BY discovered_at DESC, relevance_score DESC LIMIT ?",
                 (limit,),
             ).fetchall()
         return [

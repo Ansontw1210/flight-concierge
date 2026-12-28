@@ -34,6 +34,27 @@ PRICE_THRESHOLDS_TWD: Dict[Tuple[str, str], Dict[str, int]] = {
     ("other", "first"): {"deal": 120000, "bug": 78000},
 }
 
+# User-configured adult round-trip economy BUG thresholds, TWD.
+DESTINATION_BUG_TWD = {
+    "OKA": 1500, "HKG": 1500, "MFM": 1500,
+    "KIX": 2000, "FUK": 2000, "NGO": 2000, "ICN": 2000, "GMP": 2000, "PUS": 2000,
+    "NRT": 3000, "HND": 3000, "CTS": 3000,
+    "BKK": 3000, "DMK": 3000, "SGN": 3000, "HAN": 3000, "DAD": 3000, "MNL": 3000,
+    "SIN": 3500, "KUL": 3500, "PEN": 3500,
+    "SYD": 8000, "MEL": 8000, "BNE": 8000, "PER": 8000, "AKL": 8000,
+    "LAX": 15000, "SFO": 15000, "JFK": 15000, "SEA": 15000, "YVR": 15000, "YYZ": 15000,
+}
+
+
+def bug_threshold(region: str, cabin: str, destination: str, round_trip: bool) -> int:
+    default = PRICE_THRESHOLDS_TWD.get((region, cabin), PRICE_THRESHOLDS_TWD[("other", "economy")])["bug"]
+    if cabin == "economy":
+        if not round_trip:
+            return 0  # Never compare a one-way price against a round-trip threshold.
+        return DESTINATION_BUG_TWD.get(destination.upper(), 12000 if region == "europe" else default)
+    return default if round_trip else 0
+
+
 # Target destination lists
 EUROPE_DESTINATIONS: List[str] = [
     "FCO", "MXP", "VCE", "CDG", "AMS", "FRA", "VIE", "PRG",

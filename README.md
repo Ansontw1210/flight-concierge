@@ -85,11 +85,11 @@ python -m flight_concierge export-dashboard
    - `SMTP_USER`、`SMTP_PASSWORD`（Gmail 16 碼應用程式密碼）、`EMAIL_TO`
    - `DASHBOARD_PUBLIC_URL`（你的 GitHub Pages 網址，例如 `https://<你的帳號>.github.io/<repo名稱>/`）
 3. 前往 **Settings → Pages**：
-   - **推薦（免額外 PAT）**：將 **Source** 設為 **`GitHub Actions`**。每 15 分鐘 BUG 雷達、每日掃描與手動更新 `docs/` 後，工作流會直接使用內建 `GITHUB_TOKEN` 透過 `actions/deploy-pages` 自動發佈最新網頁看板。
+   - **推薦（免額外 PAT）**：將 **Source** 設為 **`GitHub Actions`**。每 5 分鐘 BUG 雷達、每日掃描與手動更新 `docs/` 後，工作流會直接使用內建 `GITHUB_TOKEN` 透過 `actions/deploy-pages` 自動發佈最新網頁看板。
    - **替代方案（Deploy from a branch `/docs`）**：因 GitHub 安全機制預設不會為 `GITHUB_TOKEN` 推送觸發 Branch Pages 建置，若選擇 Branch `main` + Folder `/docs`，請另新增具 `Contents: Read & Write` 權限的 Secret `GH_PAT`。
 4. 確認 **Actions** 頁籤啟用以下兩個排程：
-   - `24/7 BUG & Business/PE Radar (Every 15m)`：每 15 分鐘巡檢 FlyerTalk 372 & 740 / Secret Flying / Travel-Dealz / PTT（**0 SerpAPI 配額**）。
-   - `Daily Full-Horizon Fare Scan & Dashboard Deploy`：每日台灣時間 09:00 執行雙視窗全範圍掃描、發送 Discord 與 HTML Email 日報、更新網頁看板。
+   - `24/7 BUG & Business/PE Radar (Every 5m)`：每 5 分鐘巡檢 FlyerTalk 372 & 740 / Secret Flying / Travel-Dealz / PTT（**0 SerpAPI 配額**）。
+   - `Daily Full-Horizon Fare Scan & Dashboard Deploy`：每日台灣時間 09:07 執行雙視窗全範圍掃描、發送 Discord 與 HTML Email 日報、更新網頁看板。
 
 ### 自架 VPS / NAS（Docker 24/7）
 ```bash
@@ -104,3 +104,8 @@ docker compose up -d --build
 ```powershell
 pytest -v tests
 ```
+
+
+## V2 操作與風險控制
+
+詳見 [V2_OPERATIONS.md](V2_OPERATIONS.md)。每小時另有零 SerpAPI 航司掃描；所有價格仍須核對可訂性。
