@@ -1,12 +1,14 @@
 {
   "summary": {
-    "generated_at": "2026-12-28T00:48:52+00:00",
+    "generated_at": "2026-12-28T06:23:21+00:00",
+    "latest_fare_checked_at": "2026-12-27T13:00:00+00:00",
+    "latest_nonlegacy_fare_checked_at": null,
     "min_depart_date": "2027-03-01",
     "total_offers": 94,
     "total_deals": 0,
     "total_bug_candidates": 0,
-    "total_external_alerts": 66,
-    "total_premium_alerts": 30,
+    "total_external_alerts": 79,
+    "total_premium_alerts": 43,
     "total_cn_tagged": 0,
     "cheapest_eu_economy_twd": 26465,
     "cheapest_eu_premium_twd": null,
@@ -4068,6 +4070,307 @@
     }
   ],
   "bug_alerts": [
+    {
+      "alert_id": "89695435b923570747c0f25b",
+      "discovered_at": "2026-12-28T06:23:19+00:00",
+      "source": "flyertalk_740",
+      "title": "QR: BLR/MAA - DOH - ORD in J ~$1550",
+      "url": "https://www.flyertalk.com/forum/premium-fare-deals/2227307-qr-blr-maa-doh-ord-j-1550-a.html",
+      "cabin": "business",
+      "is_bug": true,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站"
+      ],
+      "price_hint": "$1550",
+      "price_twd_estimate": 50375,
+      "relevance_score": 75,
+      "summary": "* *Route:* BLR-DOH-ORD \n* *Cabin:* Business / QSuite \n* *Fare:* ~$1550 \n* *Airline:* Qatar \n* *Routing:* 1 stop via DOH \n* *Travel Dates:* Last month of the schedule, September/October 2027 \n \n \nThe fare is mixed cabin BLR-DOH in Indigo economy with...",
+      "published_at": "Sat, 05 Dec 2026 15:30:27 GMT"
+    },
+    {
+      "alert_id": "b427209167e17d061395f881",
+      "discovered_at": "2026-12-28T06:23:19+00:00",
+      "source": "flyertalk_740",
+      "title": "AA/BA: MTY - MAD in J One Way from $928",
+      "url": "https://www.flyertalk.com/forum/premium-fare-deals/2227310-aa-ba-mty-mad-j-one-way-928-a.html",
+      "cabin": "business",
+      "is_bug": true,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [
+        "MAD"
+      ],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "$928",
+      "price_twd_estimate": 30160,
+      "relevance_score": 70,
+      "summary": "Limited dates available in January.  \n \nAM also has fares around $1000 in January as well.",
+      "published_at": "Sat, 05 Dec 2026 18:44:51 GMT"
+    },
+    {
+      "alert_id": "7d42b8f25c33e5fdb5f78418",
+      "discovered_at": "2026-12-28T06:23:19+00:00",
+      "source": "flyertalk_740",
+      "title": "AM: GRU-YYZ in J O/W $1179 USD",
+      "url": "https://www.flyertalk.com/forum/premium-fare-deals/2227543-am-gru-yyz-j-o-w-1179-usd.html",
+      "cabin": "business",
+      "is_bug": true,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "$1179",
+      "price_twd_estimate": 38318,
+      "relevance_score": 70,
+      "summary": "Select dates available. I couldn't get it to book on Aeromexico's site, so just booked it thru Amex portal. \n \nSample date:...",
+      "published_at": "Thu, 10 Dec 2026 19:48:52 GMT"
+    },
+    {
+      "alert_id": "813c2ba16816d9b4dd0359b7",
+      "discovered_at": "2026-12-28T06:23:19+00:00",
+      "source": "flyertalk_740",
+      "title": "PR: YVR to CGK from CAD 2849 (~USD 2000) - Biz",
+      "url": "https://www.flyertalk.com/forum/premium-fare-deals/2227177-pr-yvr-cgk-cad-2849-usd-2000-biz.html",
+      "cabin": "business",
+      "is_bug": false,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [
+        "SIN"
+      ],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "CAD 2849",
+      "price_twd_estimate": 66952,
+      "relevance_score": 65,
+      "summary": "Seems like a pretty decent fare for travel to SE Asia from YVR. Other cities such as SIN are around 3900 CAD so this seems pretty good for the distance. \n \nI think ANA is the only good place to credit at 125% or 20736 miles, you can also credit to...",
+      "published_at": "Wed, 02 Dec 2026 19:57:41 GMT"
+    },
+    {
+      "alert_id": "f6b3ac5da6d3c2c3c22cb11c",
+      "discovered_at": "2026-12-28T06:23:19+00:00",
+      "source": "flyertalk_740",
+      "title": "CA Last minute? YVR-ICN via PEK $37xx (sub U$3000)",
+      "url": "https://www.flyertalk.com/forum/premium-fare-deals/2227248-ca-last-minute-yvr-icn-via-pek-37xx-sub-u-3000-a.html",
+      "cabin": "business",
+      "is_bug": false,
+      "is_premium": true,
+      "is_chinese_carrier": true,
+      "cn_badge": "🇨🇳 陸籍 (中國轉機 (PEK))",
+      "matched_airports": [
+        "ICN"
+      ],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "$37",
+      "price_twd_estimate": 1202,
+      "relevance_score": 65,
+      "summary": "Was messing around with a flight for wife to pay a surprise visit to her folks. \n \nGoogle flight can be had for as low as $3616.49CAD with 3rd party. Departure has to be next week (Dec 9 or 10th), return pretty much any date before Dec 30 but only...",
+      "published_at": "Fri, 04 Dec 2026 04:53:03 GMT"
+    },
+    {
+      "alert_id": "7ae85e53c225a91bddd65356",
+      "discovered_at": "2026-12-28T06:23:19+00:00",
+      "source": "flyertalk_740",
+      "title": "GF, MS from MXP to SIN,PVG sub 1700e rt",
+      "url": "https://www.flyertalk.com/forum/premium-fare-deals/2227341-gf-ms-mxp-sin-pvg-sub-1700e-rt.html",
+      "cabin": "business",
+      "is_bug": false,
+      "is_premium": true,
+      "is_chinese_carrier": true,
+      "cn_badge": "🇨🇳 陸籍 (中國轉機 (PVG))",
+      "matched_airports": [
+        "MXP",
+        "SIN"
+      ],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "",
+      "price_twd_estimate": null,
+      "relevance_score": 65,
+      "summary": "I dug some gems out of MXP. NAirobi has lots of availability, other two not so much. \nEDIT: Egypt Air flights work one way for half price. \nGulf Air \n29APR-5MAY MXP SIN 1649e...",
+      "published_at": "Sun, 06 Dec 2026 16:28:21 GMT"
+    },
+    {
+      "alert_id": "ce4a01462af68e7d7f90b02f",
+      "discovered_at": "2026-12-28T06:23:19+00:00",
+      "source": "flyertalk_740",
+      "title": "BCN�DOH � Air Alg�rie J � �1,298 RT over Xmas/NYE",
+      "url": "https://www.flyertalk.com/forum/premium-fare-deals/2227371-bcnodoh-o-air-alg-rie-j-o-c1-298-rt-over-xmas-nye.html",
+      "cabin": "business",
+      "is_bug": false,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [
+        "BCN"
+      ],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "",
+      "price_twd_estimate": null,
+      "relevance_score": 65,
+      "summary": "Found this earlier today while looking for some last-minute Xmas fares. \n \nBCN�ALG�DOH and back for �1,298 in Business on Trip.com - choose spanish language to get down to this price.  \n \n23 Dec � 4 Jan \n28 Dec � 4 Jan \n \nSame price on both dates. \n...",
+      "published_at": "Mon, 07 Dec 2026 12:08:50 GMT"
+    },
+    {
+      "alert_id": "f9e2ff65c5e13a65c0ee5ff0",
+      "discovered_at": "2026-12-28T06:23:19+00:00",
+      "source": "flyertalk_740",
+      "title": "AY: BRU-HEL-HKG r/t in J - �1500",
+      "url": "https://www.flyertalk.com/forum/premium-fare-deals/2227294-ay-bru-hel-hkg-r-t-j-c1500.html",
+      "cabin": "business",
+      "is_bug": false,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [
+        "HEL",
+        "HKG"
+      ],
+      "matched_regions": [
+        "亞洲/外站"
+      ],
+      "price_hint": "",
+      "price_twd_estimate": null,
+      "relevance_score": 45,
+      "summary": "Really good Business fare on Finnair for roundtrip BRU-HEL-HKG, scattered availability in May and June 2027. \n* Business Light (no baggage or lounge) \n* Fare class: I \n* RT directly booked via AY: as cheap as �1500 \n \nExample dates...",
+      "published_at": "Sat, 05 Dec 2026 08:14:05 GMT"
+    },
+    {
+      "alert_id": "f097d74e41b04b45e95103bd",
+      "discovered_at": "2026-12-28T06:23:19+00:00",
+      "source": "flyertalk_740",
+      "title": "Ua p hnl-tyo 1571 o/w",
+      "url": "https://www.flyertalk.com/forum/premium-fare-deals/2227508-ua-p-hnl-tyo-1571-o-w.html",
+      "cabin": "business",
+      "is_bug": false,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [
+        "HND",
+        "NRT"
+      ],
+      "matched_regions": [
+        "亞洲/外站"
+      ],
+      "price_hint": "",
+      "price_twd_estimate": null,
+      "relevance_score": 45,
+      "summary": "Decent price for the long way to Tokyo. HNL-SFO-HND/NRT. \nPolaris lie flat on evening flight from HNL. Select dates option to fly ANA from SFO. If you want to do business on the island hopper or route through GUM similar prices. A bit cheaper than...",
+      "published_at": "Thu, 10 Dec 2026 03:46:12 GMT"
+    },
+    {
+      "alert_id": "917d3af03f2bc76e98cf1c3d",
+      "discovered_at": "2026-12-28T06:23:19+00:00",
+      "source": "flyertalk_740",
+      "title": "QR Business Class � Seattle to Moscow from $2,754 RT, with optional extended Doha sto",
+      "url": "https://www.flyertalk.com/forum/premium-fare-deals/2227913-qr-business-class-o-seattle-moscow-2-754-rt-optional-extended-doha-sto.html",
+      "cabin": "business",
+      "is_bug": false,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站"
+      ],
+      "price_hint": "$2,754",
+      "price_twd_estimate": 89505,
+      "relevance_score": 45,
+      "summary": "I came across an interesting Qatar Airways Business Class fare from Seattle to Moscow while searching on Google Flights. On many other dates, I was seeing round-trip fares well above $4,000. \n \nObviously, Russia is not somewhere I would currently...",
+      "published_at": "Sat, 19 Dec 2026 08:14:01 GMT"
+    },
+    {
+      "alert_id": "cbde25c7a40c2fbef45c7387",
+      "discovered_at": "2026-12-28T06:23:19+00:00",
+      "source": "flyertalk_740",
+      "title": "GF J: LGW�BKK via BAH from �1,379 RT | Jan�May 2027",
+      "url": "https://www.flyertalk.com/forum/premium-fare-deals/2228043-gf-j-lgwobkk-via-bah-1-379-rt-janomay-2027-a.html",
+      "cabin": "business",
+      "is_bug": false,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [
+        "BKK"
+      ],
+      "matched_regions": [
+        "亞洲/外站"
+      ],
+      "price_hint": "",
+      "price_twd_estimate": null,
+      "relevance_score": 45,
+      "summary": "Who is interested? From January till May OTA�s are pricing this flight from 1380 to 1605.787-9 Apex Suites scheduled on all four reference sectors, with direct aisle access and 40 kg checked baggage. Airline pricing about 250 quid more expensive  \n...",
+      "published_at": "Tue, 22 Dec 2026 08:35:30 GMT"
+    },
+    {
+      "alert_id": "d5afa7e0d26909baf97fe149",
+      "discovered_at": "2026-12-28T06:23:19+00:00",
+      "source": "flyertalk_740",
+      "title": "EY: MXP�JNB r/t in F 2936� (B787 Suites all the way)",
+      "url": "https://www.flyertalk.com/forum/premium-fare-deals/2227051-ey-mxpojnb-r-t-f-2936c-b787-suites-all-way.html",
+      "cabin": "first",
+      "is_bug": false,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [
+        "MXP"
+      ],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "",
+      "price_twd_estimate": null,
+      "relevance_score": 40,
+      "summary": "All segments in F on the B787. \n \nTravel dates: December 2026 to March 2027. \n \nGoogle Flights example: MXP�JNB in First Class...",
+      "published_at": "Mon, 30 Nov 2026 08:11:37 GMT"
+    },
+    {
+      "alert_id": "e075237d39e1d66e959ee313",
+      "discovered_at": "2026-12-28T06:23:19+00:00",
+      "source": "flyertalk_740",
+      "title": "JNB-NYC / NYC-Europe $1844 Biz",
+      "url": "https://www.flyertalk.com/forum/premium-fare-deals/2227988-jnb-nyc-nyc-europe-1844-biz.html",
+      "cabin": "business",
+      "is_bug": false,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [
+        "FCO",
+        "LHR"
+      ],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "$1844",
+      "price_twd_estimate": 59930,
+      "relevance_score": 40,
+      "summary": "Interesting fare JNB - NYC via LHR, returning to Europe (FCO).  Pricing in the $1800s.  Great opportunity to interlock a spring SA trip with a summer Europe one.  Seems to be a on a mix of Oneworld carriers.   \n \nSample itinerary: \nJNB-LHR-JFK...",
+      "published_at": "Mon, 21 Dec 2026 05:02:31 GMT"
+    },
     {
       "alert_id": "1a1f3518aad09bfa638dc236",
       "discovered_at": "2026-12-27T16:33:28+00:00",
