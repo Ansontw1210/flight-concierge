@@ -206,3 +206,180 @@ def test_github_workflows_pages_deploy_and_ci_paths_ignore():
             assert parsed["jobs"]["deploy-pages"]["permissions"]["pages"] == "write"
             assert parsed["jobs"]["deploy-pages"]["permissions"]["id-token"] == "write"
             assert "deploy-pages" in parsed["jobs"]
+
+
+def test_static_dashboard_empty_db_and_unicode_xss_escaping(tmp_path):
+    from flight_concierge.dashboard_export import export_static_dashboard, render_dashboard_html
+    from flight_concierge.db import FlightDatabase
+
+    db = FlightDatabase(tmp_path / "empty.db")
+    index_path = export_static_dashboard(db=db, out_dir=tmp_path / "docs_empty")
+    html_text = index_path.read_text(encoding="utf-8")
+    data_json = json.loads((tmp_path / "docs_empty" / "data.json").read_text(encoding="utf-8"))
+
+    assert data_json["summary"]["total_offers"] == 0
+    assert "__EMBEDDED_JSON__" not in html_text
+    assert 'id="embedded-data"' in html_text
+    assert "theme-toggle" in html_text
+
+    # Verify Unicode line separators and closing script tags are safely escaped
+    tricky = {
+        "summary": {"generated_at": "2027-01-01T00:00:00+00:00", "note": "a\u2028b\u2029</script>"},
+        "quota": {},
+        "labels": {"cabin": {}, "strategy": {}, "track": {}},
+        "reference": {},
+        "offers": [],
+        "bug_alerts": [],
+        "history": [],
+    }
+    rendered = render_dashboard_html(tricky)
+    assert "</script>\"}" not in rendered
+    assert "\u2028" not in rendered
+    assert "\u2029" not in rendered
+
+
+def test_streamlit_dashboard_renders_empty_and_populated_db(monkeypatch, tmp_path):
+    from streamlit.testing.v1 import AppTest
+    from flight_concierge.db import FlightDatabase
+
+    dashboard_script = PROJECT_ROOT / "flight_concierge" / "dashboard_app.py"
+
+    # 1. Empty DB
+    empty_db_path = tmp_path / "empty_st.db"
+    FlightDatabase(empty_db_path)
+    monkeypatch.setenv("FLIGHT_DB_PATH", str(empty_db_path))
+    at_empty = AppTest.from_file(str(dashboard_script))
+    at_empty.run()
+    assert not at_empty.exception, list(at_empty.exception)
+
+    # 2. Populated DB with CN-tagged deal, BUG alert, and price history
+    pop_db_path = tmp_path / "pop_st.db"
+    db = FlightDatabase(pop_db_path)
+    db.insert_offers([
+        FareOffer(
+            checked_at="2026-12-27T10:00:00+00:00",
+            source="serpapi_flights",
+            strategy="tpe_europe_rt",
+            region="europe",
+            origin="TPE",
+            destination="FCO",
+            depart_date="2027-05-10",
+            return_date="2027-05-22",
+            trip_days=13,
+            outbound_route="TPE-FCO",
+            inbound_route="FCO-TPE",
+            cabin="economy",
+            price_twd=11500,
+            effective_price_twd=11500,
+            airlines=["Air China"],
+            airline_codes=["CA"],
+            layover_airports=["PEK"],
+            stops=1,
+            track="cn_carrier",
+            is_chinese_carrier=True,
+            transits_mainland_china=True,
+            cn_badge="🇨🇳 陸籍航空・中國轉機 (PEK)",
+            booking_url="https://www.google.com/travel/flights/search?tfs=abc",
+            is_deal=True,
+            is_bug_candidate=True,
+        )
+    ])
+    db.upsert_bug_alerts([
+        BugAlert(
+            alert_id="st_bug_1",
+            discovered_at="2026-12-27T11:00:00+00:00",
+            source="flyertalk_740",
+            title="TPE-CDG Business Error Fare $1,200",
+            url="https://example.com/biz-bug",
+            cabin="business",
+            is_bug=True,
+            is_premium=True,
+            price_hint="$1,200",
+            price_twd_estimate=39000,
+            relevance_score=95,
+        )
+    ])
+    monkeypatch.setenv("FLIGHT_DB_PATH", str(pop_db_path))
+    at_pop = AppTest.from_file(str(dashboard_script))
+    at_pop.run()
+    assert not at_pop.exception, list(at_pop.exception)
+
+
+def test_static_dashboard_js_syntax_and_spotlight_edge_cases(tmp_path):
+    import re
+    import shutil
+    from flight_concierge.dashboard_app import _safe_http_url, _select_spotlight_offers
+    from flight_concierge.dashboard_export import export_static_dashboard
+    from flight_concierge.db import FlightDatabase
+
+    # 1. URL sanitizer rejects javascript:/data: protocols
+    assert _safe_http_url("https://www.google.com/travel/flights") == "https://www.google.com/travel/flights"
+    assert _safe_http_url("javascript:alert(1)") == ""
+    assert _safe_http_url("data:text/html,<h1>x</h1>") == ""
+
+    # 2. Spotlight selector handles empty, zero-price, single offer, and duplicate routes
+    assert _select_spotlight_offers([]) == []
+    zero_only = FareOffer(
+        checked_at="2026-12-27T00:00:00+00:00",
+        source="serpapi_flights",
+        strategy="tpe_europe_rt",
+        region="europe",
+        origin="TPE",
+        destination="FCO",
+        depart_date="2027-05-01",
+        price_twd=0,
+        effective_price_twd=0,
+    )
+    assert _select_spotlight_offers([zero_only]) == []
+
+    single = FareOffer(
+        checked_at="2026-12-27T00:00:00+00:00",
+        source="serpapi_flights",
+        strategy="tpe_europe_rt",
+        region="europe",
+        origin="TPE",
+        destination="FCO",
+        depart_date="2027-05-01",
+        price_twd=25000,
+        effective_price_twd=25000,
+    )
+    picks = _select_spotlight_offers([single, single])
+    assert len(picks) == 1
+
+    # 3. Exported HTML embedded script passes `node --check` when Node.js is installed
+    db = FlightDatabase(tmp_path / "js_check.db")
+    db.insert_offers([single])
+    index_path = export_static_dashboard(db=db, out_dir=tmp_path / "docs_js")
+    html_text = index_path.read_text(encoding="utf-8")
+    scripts = re.findall(r"<script(?:\s+[^>]*)?>([\s\S]*?)</script>", html_text)
+    assert len(scripts) == 2
+    assert json.loads(scripts[0])["summary"]["total_offers"] == 1
+
+    node_bin = shutil.which("node")
+    if node_bin:
+        js_file = tmp_path / "dashboard_inline.js"
+        js_file.write_text(scripts[1], encoding="utf-8")
+        proc = subprocess.run([node_bin, "--check", str(js_file)], capture_output=True, text=True, timeout=15)
+        assert proc.returncode == 0, f"JS syntax error:\n{proc.stderr}"
+
+        # 4. Behavioral checks on exported JS helpers (4-leg parseLeg, NaN guard, CN fallback, z-index)
+        parse_leg_match = re.search(r"function parseLeg\(routeStr, fallbackOrigin, fallbackDest\)\s*\{[\s\S]*?\n    \}", scripts[1])
+        assert parse_leg_match is not None
+        check_js = (
+            parse_leg_match.group(0)
+            + "\n"
+            + "const assert = require('assert');\n"
+            + "assert.deepStrictEqual(parseLeg('HKG-TPE / TPE-MXP', 'HKG', 'MXP'), ['HKG', 'MXP']);\n"
+            + "assert.deepStrictEqual(parseLeg('TPE-FCO', 'TPE', 'FCO'), ['TPE', 'FCO']);\n"
+            + "assert.deepStrictEqual(parseLeg('', 'TPE', 'NRT'), ['TPE', 'NRT']);\n"
+        )
+        proc2 = subprocess.run([node_bin, "-e", check_js], capture_output=True, text=True, timeout=15)
+        assert proc2.returncode == 0, f"JS parseLeg behavior error:\n{proc2.stderr}"
+
+    # 5. Structural assertions: modal overlays drawer, CN fallbacks exist in radar & reverse
+    modal_z = re.search(r"\.backdrop\s*\{[^}]*z-index:\s*(\d+);", html_text)
+    drawer_z = re.search(r"\.drawer-backdrop\s*\{[^}]*z-index:\s*(\d+);", html_text)
+    assert modal_z and drawer_z and int(modal_z.group(1)) > int(drawer_z.group(1))
+    assert "a.is_chinese_carrier || a.cn_badge" in html_text
+    assert "o.is_chinese_carrier || o.transits_mainland_china || o.cn_badge" in html_text
+    assert "Number.isFinite(n)" in html_text
