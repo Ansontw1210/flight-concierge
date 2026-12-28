@@ -1,14 +1,14 @@
 {
   "summary": {
-    "generated_at": "2026-12-28T14:07:03+00:00",
+    "generated_at": "2026-12-28T16:58:54+00:00",
     "latest_fare_checked_at": "2026-12-28T06:28:22+00:00",
     "latest_nonlegacy_fare_checked_at": "2026-12-28T06:28:22+00:00",
     "min_depart_date": "2027-03-01",
     "total_offers": 143,
     "total_deals": 0,
     "total_bug_candidates": 0,
-    "total_external_alerts": 79,
-    "total_premium_alerts": 43,
+    "total_external_alerts": 85,
+    "total_premium_alerts": 46,
     "total_cn_tagged": 0,
     "cheapest_eu_economy_twd": 26465,
     "cheapest_eu_premium_twd": null,
@@ -6690,6 +6690,135 @@
   ],
   "bug_alerts": [
     {
+      "alert_id": "479748bba65dd62074055cf0",
+      "discovered_at": "2026-12-28T16:58:52+00:00",
+      "source": "fly4free",
+      "title": "Business Class bargain! 🔥 Gulf Air flights from Athens to Shanghai with fully flat beds from €1,307 return",
+      "url": "https://www.fly4free.com/flight-deals/europe/business-class-flights-from-athens-to-shanghai/",
+      "cabin": "business",
+      "is_bug": true,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€1,307",
+      "price_twd_estimate": 45745,
+      "relevance_score": 95,
+      "summary": "An excellent opportunity to experience premium long-haul travel without the usual Business Class price tag! Gulf Air is offering discounted return flights from Athens to Shanghai via Bahrain from €1307. Availability extends from April to August 2027, including the summer holidays. The fare includes ",
+      "published_at": "Mon, 28 Dec 2026 15:30:34 +0000"
+    },
+    {
+      "alert_id": "1d1a9f60c763d330870a822c",
+      "discovered_at": "2026-12-28T16:58:52+00:00",
+      "source": "fly4free",
+      "title": "Cheap non-stop flights from many UK cities to Enfidha – Hammamet, Tunisia 🏖️ from £41",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-enfidha-hammamet-p41/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "£41",
+      "price_twd_estimate": 1681,
+      "relevance_score": 50,
+      "summary": "Sunshine, sandy beaches and Mediterranean charm are just a flight away! Discover Hammamet and Tunisia's beautiful coastline with discounted Easyjet flights to Enfidha-Hammamet Airport. With fares starting at just £41 return , you can enjoy an affordable seaside escape, explore traditional Tunisian m",
+      "published_at": "Mon, 28 Dec 2026 09:00:28 +0000"
+    },
+    {
+      "alert_id": "48fca7ab78862c0788bbf382",
+      "discovered_at": "2026-12-28T16:58:52+00:00",
+      "source": "fly4free",
+      "title": "GREAT SALE 🤩 Cheap full-service flights from many European cities to South East Asia from €455",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-european-cities-to-south-east-asia-e455/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€455",
+      "price_twd_estimate": 15925,
+      "relevance_score": 45,
+      "summary": "A fantastic opportunity to explore the wonders of  without breaking the bank! Take advantage of this Saudia sale, with cheap full-service flights starting at just €455 return. Whether you're planning to visit Indonesia, Malaysia, or Thailand these affordable fares make your next Asian adventure even",
+      "published_at": "Mon, 28 Dec 2026 10:00:30 +0000"
+    },
+    {
+      "alert_id": "6c9e1ec2190840c6fc3772a5",
+      "discovered_at": "2026-12-28T16:58:51+00:00",
+      "source": "travel_dealz_pe",
+      "title": "January & February 2027 - Toronto: €690 Condor Premium Economy Flights from Germany, Milan, Prague, Zurich & Vienna in January & February 2027",
+      "url": "https://travel-dealz.com/ticker/132708/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
+      "cabin": "premium_economy",
+      "is_bug": true,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€690",
+      "price_twd_estimate": 24150,
+      "relevance_score": 65,
+      "summary": "On selected dates in January and February 2027, Condor is offering premium economy flights to Toronto and back starting at €690. This is not a true premium economy, as the seats are the same as in economy class. However, you get at least 89 cm (35 inches) of seat pitch, a higher luggage allowance of",
+      "published_at": "Mon, 28 Dec 2026 15:47:00 +0000"
+    },
+    {
+      "alert_id": "90bfe25bf7cba69f3f38be22",
+      "discovered_at": "2026-12-28T16:58:51+00:00",
+      "source": "secretflying_euro",
+      "title": "Milan, Italy to Seoul, South Korea for only €461 roundtrip",
+      "url": "https://www.secretflying.com/posts/milan-italy-seoul-south-korea-e368-roundtrip/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€461",
+      "price_twd_estimate": 16135,
+      "relevance_score": 45,
+      "summary": "",
+      "published_at": ""
+    },
+    {
+      "alert_id": "b3db69abcfbc10660a317351",
+      "discovered_at": "2026-12-28T16:58:50+00:00",
+      "source": "travel_dealz_business",
+      "title": "Miles&More: Lufthansa / Swiss Business Class Bangkok → Munich from 38,410 Miles + €515 One-Way",
+      "url": "https://travel-dealz.com/deal/miles-more-bangkok-business/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
+      "cabin": "business",
+      "is_bug": true,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站"
+      ],
+      "price_hint": "€515",
+      "price_twd_estimate": 18025,
+      "relevance_score": 75,
+      "summary": "Lufthansa has just raised its surcharges for the fifth time this year, but there are still a few interesting ways to redeem Miles&More miles. One-way business class award tickets from Bangkok to Munich start at 38,410 miles plus THB 18,760 (~€515) in surcharges. You can fly nonstop on the Airbus A35",
+      "published_at": "Mon, 28 Dec 2026 15:14:16 +0000"
+    },
+    {
       "alert_id": "89695435b923570747c0f25b",
       "discovered_at": "2026-12-28T06:23:19+00:00",
       "source": "flyertalk_740",
@@ -8972,5 +9101,69 @@
       "sample_count": 10
     }
   ],
-  "health": []
+  "health": [
+    {
+      "source": "flyertalk_372",
+      "status": "failed",
+      "error": "HTTPError",
+      "checked": "2026-12-28 16:58:54",
+      "last_ok": null
+    },
+    {
+      "source": "flyertalk_740",
+      "status": "failed",
+      "error": "HTTPError",
+      "checked": "2026-12-28 16:58:54",
+      "last_ok": null
+    },
+    {
+      "source": "fly4free",
+      "status": "ok",
+      "error": "",
+      "checked": "2026-12-28 16:58:54",
+      "last_ok": "2026-12-28 16:58:54"
+    },
+    {
+      "source": "ptt_aviation",
+      "status": "empty",
+      "error": "",
+      "checked": "2026-12-28 16:58:54",
+      "last_ok": "2026-12-28 16:58:54"
+    },
+    {
+      "source": "ptt_points",
+      "status": "ok",
+      "error": "",
+      "checked": "2026-12-28 16:58:54",
+      "last_ok": "2026-12-28 16:58:54"
+    },
+    {
+      "source": "secretflying_error_fares",
+      "status": "ok",
+      "error": "",
+      "checked": "2026-12-28 16:58:54",
+      "last_ok": "2026-12-28 16:58:54"
+    },
+    {
+      "source": "secretflying_euro",
+      "status": "ok",
+      "error": "",
+      "checked": "2026-12-28 16:58:54",
+      "last_ok": "2026-12-28 16:58:54"
+    },
+    {
+      "source": "travel_dealz_business",
+      "status": "ok",
+      "error": "",
+      "checked": "2026-12-28 16:58:54",
+      "last_ok": "2026-12-28 16:58:54"
+    },
+    {
+      "source": "travel_dealz_pe",
+      "status": "ok",
+      "error": "",
+      "checked": "2026-12-28 16:58:54",
+      "last_ok": "2026-12-28 16:58:54"
+    }
+  ]
 }
