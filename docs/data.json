@@ -1,8 +1,8 @@
 {
   "summary": {
-    "generated_at": "2026-12-29T16:00:50+00:00",
-    "latest_fare_checked_at": "2026-12-29T08:46:00+00:00",
-    "latest_nonlegacy_fare_checked_at": "2026-12-29T08:46:00+00:00",
+    "generated_at": "2026-12-29T17:29:31+00:00",
+    "latest_fare_checked_at": "2026-12-29T17:29:31+00:00",
+    "latest_nonlegacy_fare_checked_at": "2026-12-29T17:29:31+00:00",
     "min_depart_date": "2027-03-01",
     "total_offers": 199,
     "total_deals": 0,
@@ -13,7 +13,7 @@
     "cheapest_eu_economy_twd": 26465,
     "cheapest_eu_premium_twd": null,
     "cheapest_asia_economy_twd": 10089,
-    "total_db_observations": 441
+    "total_db_observations": 491
   },
   "quota": {
     "monthly_limit": 250,
@@ -205,7 +205,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:46:00+00:00",
+      "checked_at": "2026-12-29T17:29:31+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -251,7 +251,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:46:00+00:00",
+      "checked_at": "2026-12-29T17:29:31+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -389,7 +389,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:46:00+00:00",
+      "checked_at": "2026-12-29T17:29:31+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -435,7 +435,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:46:00+00:00",
+      "checked_at": "2026-12-29T17:29:31+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -481,7 +481,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:46:00+00:00",
+      "checked_at": "2026-12-29T17:29:31+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -527,7 +527,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:46:00+00:00",
+      "checked_at": "2026-12-29T17:29:31+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -705,7 +705,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2026-12-29T08:46:00+00:00",
+      "checked_at": "2026-12-29T17:29:31+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -751,7 +751,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:46:00+00:00",
+      "checked_at": "2026-12-29T17:29:31+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -797,7 +797,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:46:00+00:00",
+      "checked_at": "2026-12-29T17:29:31+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:46:00+00:00",
+      "checked_at": "2026-12-29T17:29:31+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -1207,7 +1207,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2026-12-29T08:45:59+00:00",
+      "checked_at": "2026-12-29T17:29:30+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -1253,7 +1253,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:59+00:00",
+      "checked_at": "2026-12-29T17:29:30+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -1483,7 +1483,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:59+00:00",
+      "checked_at": "2026-12-29T17:29:30+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -1529,7 +1529,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:59+00:00",
+      "checked_at": "2026-12-29T17:29:30+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -1575,7 +1575,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:59+00:00",
+      "checked_at": "2026-12-29T17:29:30+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -1887,53 +1887,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2026-12-29T08:45:59+00:00",
-      "source": "airtrfx",
-      "strategy": "airline_airtrfx",
-      "region": "asia",
-      "origin": "TPE",
-      "destination": "KIX",
-      "depart_date": "2027-07-21",
-      "return_date": "2027-07-26",
-      "trip_days": 6,
-      "outbound_route": "TPE-KIX",
-      "inbound_route": "KIX-TPE",
-      "cabin": "economy",
-      "price_twd": 16379,
-      "baggage_estimate_twd": 0,
-      "positioning_cost_twd": 0,
-      "effective_price_twd": 16379,
-      "stops": null,
-      "layover_airports": [],
-      "max_layover_minutes": 0,
-      "total_duration_minutes": 0,
-      "airlines": [
-        "China Airlines (中華航空)"
-      ],
-      "airline_codes": [
-        "CI"
-      ],
-      "track": "unknown",
-      "is_chinese_carrier": false,
-      "transits_mainland_china": false,
-      "is_lcc": false,
-      "cn_badge": "",
-      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-osaka",
-      "extra_urls": [],
-      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
-      "warnings": [],
-      "is_deal": false,
-      "is_bug_candidate": false,
-      "anomaly_reason": "",
-      "vs_baseline_savings_twd": null,
-      "route_key": "TPE-KIX:economy:airline_airtrfx",
-      "horizon_window": "window_b_6_11m",
-      "comparable_prices": [
-        16385
-      ]
-    },
-    {
-      "checked_at": "2026-12-29T08:45:59+00:00",
+      "checked_at": "2026-12-29T17:29:31+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -1979,7 +1933,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:59+00:00",
+      "checked_at": "2026-12-29T17:29:31+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -2025,7 +1979,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:59+00:00",
+      "checked_at": "2026-12-29T17:29:31+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -2077,9 +2031,101 @@
       "region": "asia",
       "origin": "TPE",
       "destination": "KIX",
+      "depart_date": "2027-07-21",
+      "return_date": "2027-07-26",
+      "trip_days": 6,
+      "outbound_route": "TPE-KIX",
+      "inbound_route": "KIX-TPE",
+      "cabin": "economy",
+      "price_twd": 16379,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 16379,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-osaka",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-KIX:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        16385
+      ]
+    },
+    {
+      "checked_at": "2026-12-29T17:29:31+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "asia",
+      "origin": "TPE",
+      "destination": "KIX",
       "depart_date": "2027-07-27",
       "return_date": "2027-08-02",
       "trip_days": 7,
+      "outbound_route": "TPE-KIX",
+      "inbound_route": "KIX-TPE",
+      "cabin": "economy",
+      "price_twd": 16385,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 16385,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-osaka",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-KIX:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        16385
+      ]
+    },
+    {
+      "checked_at": "2026-12-29T17:29:31+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "asia",
+      "origin": "TPE",
+      "destination": "KIX",
+      "depart_date": "2027-09-25",
+      "return_date": "2027-09-29",
+      "trip_days": 5,
       "outbound_route": "TPE-KIX",
       "inbound_route": "KIX-TPE",
       "cabin": "economy",
@@ -2126,52 +2172,6 @@
       "depart_date": "2027-07-13",
       "return_date": "2027-07-20",
       "trip_days": 8,
-      "outbound_route": "TPE-KIX",
-      "inbound_route": "KIX-TPE",
-      "cabin": "economy",
-      "price_twd": 16385,
-      "baggage_estimate_twd": 0,
-      "positioning_cost_twd": 0,
-      "effective_price_twd": 16385,
-      "stops": null,
-      "layover_airports": [],
-      "max_layover_minutes": 0,
-      "total_duration_minutes": 0,
-      "airlines": [
-        "China Airlines (中華航空)"
-      ],
-      "airline_codes": [
-        "CI"
-      ],
-      "track": "unknown",
-      "is_chinese_carrier": false,
-      "transits_mainland_china": false,
-      "is_lcc": false,
-      "cn_badge": "",
-      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-osaka",
-      "extra_urls": [],
-      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
-      "warnings": [],
-      "is_deal": false,
-      "is_bug_candidate": false,
-      "anomaly_reason": "",
-      "vs_baseline_savings_twd": null,
-      "route_key": "TPE-KIX:economy:airline_airtrfx",
-      "horizon_window": "window_b_6_11m",
-      "comparable_prices": [
-        16385
-      ]
-    },
-    {
-      "checked_at": "2026-12-29T01:14:02+00:00",
-      "source": "airtrfx",
-      "strategy": "airline_airtrfx",
-      "region": "asia",
-      "origin": "TPE",
-      "destination": "KIX",
-      "depart_date": "2027-09-25",
-      "return_date": "2027-09-29",
-      "trip_days": 5,
       "outbound_route": "TPE-KIX",
       "inbound_route": "KIX-TPE",
       "cabin": "economy",
@@ -3663,7 +3663,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -3709,7 +3709,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -3755,7 +3755,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -3801,7 +3801,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -3847,7 +3847,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -4071,7 +4071,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -4117,7 +4117,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -4163,7 +4163,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -4209,7 +4209,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -4255,7 +4255,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -4301,7 +4301,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -4802,7 +4802,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -4848,7 +4848,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -4894,7 +4894,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -5072,7 +5072,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -5118,7 +5118,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -5164,7 +5164,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -5210,7 +5210,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -5640,7 +5640,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -5686,7 +5686,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -6339,7 +6339,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -6385,7 +6385,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -6431,7 +6431,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -6477,7 +6477,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -6523,7 +6523,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:58+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -7033,7 +7033,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:59+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -7123,7 +7123,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2026-12-29T08:45:59+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -7169,7 +7169,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:59+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -7215,7 +7215,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:59+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -7261,7 +7261,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T08:45:59+00:00",
+      "checked_at": "2026-12-29T17:29:29+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -12000,7 +12000,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 35827,
       "avg_price_twd": 36308.0,
-      "sample_count": 15
+      "sample_count": 20
     },
     {
       "checked_day": "2026-12-29",
@@ -12010,7 +12010,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 10474,
       "avg_price_twd": 10477.0,
-      "sample_count": 15
+      "sample_count": 20
     },
     {
       "checked_day": "2026-12-29",
@@ -12019,8 +12019,8 @@
       "cabin": "economy",
       "strategy": "airline_airtrfx",
       "min_price_twd": 35238,
-      "avg_price_twd": 35914.0,
-      "sample_count": 15
+      "avg_price_twd": 35948.0,
+      "sample_count": 20
     },
     {
       "checked_day": "2026-12-29",
@@ -12029,8 +12029,8 @@
       "cabin": "economy",
       "strategy": "airline_airtrfx",
       "min_price_twd": 38284,
-      "avg_price_twd": 38286.0,
-      "sample_count": 15
+      "avg_price_twd": 38287.0,
+      "sample_count": 20
     },
     {
       "checked_day": "2026-12-29",
@@ -12039,8 +12039,8 @@
       "cabin": "economy",
       "strategy": "airline_airtrfx",
       "min_price_twd": 10089,
-      "avg_price_twd": 10948.0,
-      "sample_count": 15
+      "avg_price_twd": 10953.0,
+      "sample_count": 20
     },
     {
       "checked_day": "2026-12-29",
@@ -12050,7 +12050,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 16379,
       "avg_price_twd": 16381.0,
-      "sample_count": 15
+      "sample_count": 20
     },
     {
       "checked_day": "2026-12-29",
@@ -12060,7 +12060,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 38955,
       "avg_price_twd": 38956.0,
-      "sample_count": 15
+      "sample_count": 20
     },
     {
       "checked_day": "2026-12-29",
@@ -12069,8 +12069,8 @@
       "cabin": "economy",
       "strategy": "airline_airtrfx",
       "min_price_twd": 16091,
-      "avg_price_twd": 16093.0,
-      "sample_count": 15
+      "avg_price_twd": 16094.0,
+      "sample_count": 20
     },
     {
       "checked_day": "2026-12-29",
@@ -12080,7 +12080,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 35174,
       "avg_price_twd": 35176.0,
-      "sample_count": 15
+      "sample_count": 20
     },
     {
       "checked_day": "2026-12-29",
@@ -12090,7 +12090,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 35242,
       "avg_price_twd": 35243.0,
-      "sample_count": 15
+      "sample_count": 20
     }
   ],
   "health": [
@@ -12119,21 +12119,21 @@
       "source": "https://flights.evaair.com/zh-tw/flights-from-taipei-to-milan",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-29 08:03:18",
+      "checked": "2026-12-29 17:29:31",
       "last_ok": null
     },
     {
       "source": "https://flights.evaair.com/zh-tw/flights-from-taipei-to-paris",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-29 08:03:18",
+      "checked": "2026-12-29 17:29:31",
       "last_ok": null
     },
     {
       "source": "https://flights.evaair.com/zh-tw/flights-from-taipei-to-vienna",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-29 08:03:18",
+      "checked": "2026-12-29 17:29:31",
       "last_ok": null
     },
     {
@@ -12147,71 +12147,71 @@
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-amsterdam",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 08:03:18",
-      "last_ok": "2026-12-29 08:03:18"
+      "checked": "2026-12-29 17:29:31",
+      "last_ok": "2026-12-29 17:29:31"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-bangkok",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 08:03:18",
-      "last_ok": "2026-12-29 08:03:18"
+      "checked": "2026-12-29 17:29:31",
+      "last_ok": "2026-12-29 17:29:31"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-frankfurt",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 08:03:18",
-      "last_ok": "2026-12-29 08:03:18"
+      "checked": "2026-12-29 17:29:31",
+      "last_ok": "2026-12-29 17:29:31"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-london",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 08:03:18",
-      "last_ok": "2026-12-29 08:03:18"
+      "checked": "2026-12-29 17:29:31",
+      "last_ok": "2026-12-29 17:29:31"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-osaka",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 08:03:18",
-      "last_ok": "2026-12-29 08:03:18"
+      "checked": "2026-12-29 17:29:31",
+      "last_ok": "2026-12-29 17:29:31"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-prague",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 08:03:18",
-      "last_ok": "2026-12-29 08:03:18"
+      "checked": "2026-12-29 17:29:31",
+      "last_ok": "2026-12-29 17:29:31"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-rome",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 08:03:18",
-      "last_ok": "2026-12-29 08:03:18"
+      "checked": "2026-12-29 17:29:31",
+      "last_ok": "2026-12-29 17:29:31"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-seoul",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 08:03:18",
-      "last_ok": "2026-12-29 08:03:18"
+      "checked": "2026-12-29 17:29:31",
+      "last_ok": "2026-12-29 17:29:31"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-tokyo",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 08:03:18",
-      "last_ok": "2026-12-29 08:03:18"
+      "checked": "2026-12-29 17:29:31",
+      "last_ok": "2026-12-29 17:29:31"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-vienna",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 08:03:18",
-      "last_ok": "2026-12-29 08:03:18"
+      "checked": "2026-12-29 17:29:31",
+      "last_ok": "2026-12-29 17:29:31"
     },
     {
       "source": "ptt_aviation",
