@@ -1,14 +1,14 @@
 {
   "summary": {
-    "generated_at": "2026-12-29T17:29:31+00:00",
+    "generated_at": "2026-12-29T22:08:11+00:00",
     "latest_fare_checked_at": "2026-12-29T17:29:31+00:00",
     "latest_nonlegacy_fare_checked_at": "2026-12-29T17:29:31+00:00",
     "min_depart_date": "2027-03-01",
     "total_offers": 199,
     "total_deals": 0,
     "total_bug_candidates": 0,
-    "total_external_alerts": 98,
-    "total_premium_alerts": 47,
+    "total_external_alerts": 105,
+    "total_premium_alerts": 48,
     "total_cn_tagged": 0,
     "cheapest_eu_economy_twd": 26465,
     "cheapest_eu_premium_twd": null,
@@ -9303,6 +9303,157 @@
   ],
   "bug_alerts": [
     {
+      "alert_id": "914767835f98fa8365465aa3",
+      "discovered_at": "2026-12-29T22:08:10+00:00",
+      "source": "fly4free",
+      "title": "Top-rated 4🌟 Carlton Hotel Buda Castle in Budapest for €50/double",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-budapest-e50-3/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€50",
+      "price_twd_estimate": 1750,
+      "relevance_score": 50,
+      "summary": "Visit the beautiful capital of Hungary! Take advantage of this good deal and book a double room at 4* hotel for only €50 per night.",
+      "published_at": "Tue, 29 Dec 2026 18:00:28 +0000"
+    },
+    {
+      "alert_id": "d5543062db167e4432fdba06",
+      "discovered_at": "2026-12-29T22:08:10+00:00",
+      "source": "fly4free",
+      "title": "Cheap! High-season full-service flights from Italy to Zanzibar 🌴 🥥  from €414",
+      "url": "https://www.fly4free.com/flight-deals/europe/cheap-flights-to-zanzibar-5/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€414",
+      "price_twd_estimate": 14490,
+      "relevance_score": 50,
+      "summary": "Check out this excellent deal and fly from Rome to exotic Zanzibar from only €414 for a round trip with Ethiopian!",
+      "published_at": "Tue, 29 Dec 2026 18:40:08 +0000"
+    },
+    {
+      "alert_id": "3a0e88da2274f9bb267ecec8",
+      "discovered_at": "2026-12-29T22:08:10+00:00",
+      "source": "secretflying_euro",
+      "title": "Dusseldorf, Germany to Seattle, USA for only €366 roundtrip",
+      "url": "https://www.secretflying.com/posts/dusseldorf-germany-to-seattle-usa-for-only-e366-roundtrip/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€366",
+      "price_twd_estimate": 12810,
+      "relevance_score": 50,
+      "summary": "",
+      "published_at": ""
+    },
+    {
+      "alert_id": "e90d1d90d1792f1137c4a97d",
+      "discovered_at": "2026-12-29T22:08:10+00:00",
+      "source": "fly4free",
+      "title": "Cheap full-service flights from many European cities to South Korea from €449",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-south-korea-e449/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": true,
+      "cn_badge": "🇨🇳 陸籍 (中國國際航空 (Air China))",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€449",
+      "price_twd_estimate": 15715,
+      "relevance_score": 45,
+      "summary": "South Korea is one of Asia’s most exciting destinations — combining modern energy, ancient history, incredible food, and some of the most beautiful landscapes. With this great Air China flight deal, it’s the perfect time to explore a country where every day brings something completely different.",
+      "published_at": "Tue, 29 Dec 2026 17:00:42 +0000"
+    },
+    {
+      "alert_id": "02a6ced8e6fd605200dfa1e5",
+      "discovered_at": "2026-12-29T22:08:10+00:00",
+      "source": "fly4free",
+      "title": "Emirates deal 😏 🥂 Full-service flights from many European cities to numerous destinations in Asia and Africa from €547",
+      "url": "https://www.fly4free.com/flight-deals/europe/emirates-flights-from-europe-to-asia-e547/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€547",
+      "price_twd_estimate": 19145,
+      "relevance_score": 45,
+      "summary": "Great deal for those who'd like to enjoy premium comfort on long-haul routes! The flights to Dubai are operated by Flydubai, while the leg from Dubai to all destinations is operated by Emirates, with their impeccable service on board, tasty meals, and comfortable seas.",
+      "published_at": "Tue, 29 Dec 2026 19:30:23 +0000"
+    },
+    {
+      "alert_id": "02efc16ffd8a07dfafe85c68",
+      "discovered_at": "2026-12-29T22:08:10+00:00",
+      "source": "fly4free",
+      "title": "Is Syria back on the tourist map? Visitor numbers have more than doubled",
+      "url": "https://www.fly4free.com/news/is-syria-back-on-the-tourist-map-visitor-numbers-have-more-than-doubled/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "",
+      "price_twd_estimate": null,
+      "relevance_score": 45,
+      "summary": "International airlines are returning to Damascus, while the number of visitors from outside the Arab world has increased more than fivefold. Now, the Syrian authorities want to take the next step by making it easier to book local hotels through international online booking platforms.",
+      "published_at": "Tue, 29 Dec 2026 20:11:29 +0000"
+    },
+    {
+      "alert_id": "33fdc2e078d99c5ad23cf8ae",
+      "discovered_at": "2026-12-29T22:08:07+00:00",
+      "source": "travel_dealz_business",
+      "title": "Rome from €1,982 - Maldives: €1,738 Etihad Airways Business Class from Paris",
+      "url": "https://travel-dealz.com/deal/etihad-business-scandinavia-maldives/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
+      "cabin": "business",
+      "is_bug": false,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€1,982",
+      "price_twd_estimate": 69370,
+      "relevance_score": 65,
+      "summary": "Gulf carrier Etihad Airways is offering business class from Paris and Rome to the Maldives. Round-trip fares start at €1,738 from Paris and €1,982 from Rome, with checked luggage included. Our availability calendar highlights possible flight dates at the lowest price for trips up to 28 days. It will",
+      "published_at": "Tue, 29 Dec 2026 17:52:49 +0000"
+    },
+    {
       "alert_id": "a3fd49c65db47e66e9b98d35",
       "discovered_at": "2026-12-29T16:00:48+00:00",
       "source": "fly4free",
@@ -12105,14 +12256,14 @@
       "source": "flyertalk_372",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-29 16:00:50",
+      "checked": "2026-12-29 22:08:11",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
       "source": "flyertalk_740",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-29 16:00:50",
+      "checked": "2026-12-29 22:08:11",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
@@ -12140,8 +12291,8 @@
       "source": "fly4free",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 16:00:50",
-      "last_ok": "2026-12-29 16:00:50"
+      "checked": "2026-12-29 22:08:11",
+      "last_ok": "2026-12-29 22:08:11"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-amsterdam",
@@ -12217,43 +12368,43 @@
       "source": "ptt_aviation",
       "status": "empty",
       "error": "",
-      "checked": "2026-12-29 16:00:50",
-      "last_ok": "2026-12-29 16:00:50"
+      "checked": "2026-12-29 22:08:11",
+      "last_ok": "2026-12-29 22:08:11"
     },
     {
       "source": "ptt_points",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 16:00:50",
-      "last_ok": "2026-12-29 16:00:50"
+      "checked": "2026-12-29 22:08:11",
+      "last_ok": "2026-12-29 22:08:11"
     },
     {
       "source": "secretflying_error_fares",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 16:00:50",
-      "last_ok": "2026-12-29 16:00:50"
+      "checked": "2026-12-29 22:08:11",
+      "last_ok": "2026-12-29 22:08:11"
     },
     {
       "source": "secretflying_euro",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 16:00:50",
-      "last_ok": "2026-12-29 16:00:50"
+      "checked": "2026-12-29 22:08:11",
+      "last_ok": "2026-12-29 22:08:11"
     },
     {
       "source": "travel_dealz_business",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 16:00:50",
-      "last_ok": "2026-12-29 16:00:50"
+      "checked": "2026-12-29 22:08:11",
+      "last_ok": "2026-12-29 22:08:11"
     },
     {
       "source": "travel_dealz_pe",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 16:00:50",
-      "last_ok": "2026-12-29 16:00:50"
+      "checked": "2026-12-29 22:08:11",
+      "last_ok": "2026-12-29 22:08:11"
     }
   ]
 }
