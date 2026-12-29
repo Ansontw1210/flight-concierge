@@ -1,13 +1,13 @@
 {
   "summary": {
-    "generated_at": "2026-12-29T08:46:00+00:00",
+    "generated_at": "2026-12-29T16:00:50+00:00",
     "latest_fare_checked_at": "2026-12-29T08:46:00+00:00",
     "latest_nonlegacy_fare_checked_at": "2026-12-29T08:46:00+00:00",
     "min_depart_date": "2027-03-01",
     "total_offers": 199,
     "total_deals": 0,
     "total_bug_candidates": 0,
-    "total_external_alerts": 90,
+    "total_external_alerts": 98,
     "total_premium_alerts": 47,
     "total_cn_tagged": 0,
     "cheapest_eu_economy_twd": 26465,
@@ -9303,6 +9303,178 @@
   ],
   "bug_alerts": [
     {
+      "alert_id": "a3fd49c65db47e66e9b98d35",
+      "discovered_at": "2026-12-29T16:00:48+00:00",
+      "source": "fly4free",
+      "title": "SUMMER ☀️ Cheap flights from Germany to Seattle from €348",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-seattle-e348/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€348",
+      "price_twd_estimate": 12180,
+      "relevance_score": 50,
+      "summary": "Quick escape or epic adventure? Your Seattle story starts now! Explore the vibrant streets of Pike Place, get lost in the rhythm of the Emerald City, and sip coffee where it all began!",
+      "published_at": "Tue, 29 Dec 2026 08:00:44 +0000"
+    },
+    {
+      "alert_id": "3f4e0dbd064a02d9229078af",
+      "discovered_at": "2026-12-29T16:00:48+00:00",
+      "source": "fly4free",
+      "title": "PRICE DROP 💥 Cheap flights from many European cities to New York 🏙️ & Toronto 🍁 from €284",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-toronto-e284/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€284",
+      "price_twd_estimate": 9940,
+      "relevance_score": 50,
+      "summary": "Your next American or Canadian adventure doesn't have to break the bank! Book discounted Condor flights starting at only €284 for a round trip. From the bright lights of Times Square and Central Park to Toronto's waterfront and multicultural food scene, these two exciting destinations offer endless ",
+      "published_at": "Tue, 29 Dec 2026 14:00:02 +0000"
+    },
+    {
+      "alert_id": "941fde772bff83fcbee8a643",
+      "discovered_at": "2026-12-29T16:00:48+00:00",
+      "source": "fly4free",
+      "title": "HIGH SEASON 😎  Cheap full-service flights from Budapest to Vietnam from €475",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-vietnam-e475/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": true,
+      "cn_badge": "🇨🇳 陸籍 (中國東方航空 (China Eastern), 中國南方航空 (China Southern))",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€475",
+      "price_twd_estimate": 16625,
+      "relevance_score": 45,
+      "summary": "Whether you dream of exploring the bustling streets of Hanoi, drifting along Halong Bay’s limestone cliffs, or relaxing on the golden shores of Da Nang, now is the time to book these discounted China Southern and China Eastern Airlines flights to Hanoi or Ho Chi Minh starting at €475 for a round tri",
+      "published_at": "Tue, 29 Dec 2026 10:00:12 +0000"
+    },
+    {
+      "alert_id": "accb742a64a5a37c70f4dd9a",
+      "discovered_at": "2026-12-29T16:00:48+00:00",
+      "source": "fly4free",
+      "title": "Sale to South East Asia 😎 🌴Cheap full-service flights from Budapest to many destinations from €475",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-east-asia-e475/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€475",
+      "price_twd_estimate": 16625,
+      "relevance_score": 45,
+      "summary": "Discover some of Asia’s most fascinating countries with discounted China Southrn Airlines flights from just €475 return. This incredible travel deal gives you the opportunity to experience vibrant cities, tropical beaches, rich cultural heritage, and world-famous cuisine, all while enjoying the comf",
+      "published_at": "Tue, 29 Dec 2026 13:00:56 +0000"
+    },
+    {
+      "alert_id": "f403797feeecd114b43777d3",
+      "discovered_at": "2026-12-29T16:00:48+00:00",
+      "source": "fly4free",
+      "title": "Prague to Shanghai non-stop: Chinese airline could return in 2027",
+      "url": "https://www.fly4free.com/flight-deals/europe/prague-to-shanghai-non-stop-chinese-airline-could-return-in-2027/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": true,
+      "cn_badge": "🇨🇳 陸籍 (中國東方航空 (China Eastern))",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "",
+      "price_twd_estimate": null,
+      "relevance_score": 45,
+      "summary": "Prague Airport is in talks with China Eastern Airlines over the resumption of direct flights to Shanghai. Services between the two cities could return as early as September 2027, following a seven-year absence.",
+      "published_at": "Tue, 29 Dec 2026 13:19:19 +0000"
+    },
+    {
+      "alert_id": "7a0dfbf51e40470884583c44",
+      "discovered_at": "2026-12-29T16:00:47+00:00",
+      "source": "secretflying_euro",
+      "title": "Paris, France to Montreal, Canada for only €350 roundtrip",
+      "url": "https://www.secretflying.com/posts/paris-france-montreal-canada-e375-roundtrip/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€350",
+      "price_twd_estimate": 12250,
+      "relevance_score": 50,
+      "summary": "",
+      "published_at": ""
+    },
+    {
+      "alert_id": "483e240b25f4ded888b86032",
+      "discovered_at": "2026-12-29T16:00:47+00:00",
+      "source": "secretflying_euro",
+      "title": "Rome, Italy to Zanzibar, Tanzania for only €414 roundtrip",
+      "url": "https://www.secretflying.com/posts/rome-italy-to-zanzibar-tanzania-for-only-e368-roundtrip/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€414",
+      "price_twd_estimate": 14490,
+      "relevance_score": 50,
+      "summary": "",
+      "published_at": ""
+    },
+    {
+      "alert_id": "6a1942578f791e029b8898a3",
+      "discovered_at": "2026-12-29T16:00:47+00:00",
+      "source": "secretflying_euro",
+      "title": "Barcelona, Spain to Kuala Lumpur, Malaysia for only €457 roundtrip",
+      "url": "https://www.secretflying.com/posts/barcelona-spain-to-kuala-lumpur-malaysia-for-only-e493-roundtrip/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€457",
+      "price_twd_estimate": 15995,
+      "relevance_score": 45,
+      "summary": "",
+      "published_at": ""
+    },
+    {
       "alert_id": "5caa8231709d7d2d1c7deebf",
       "discovered_at": "2026-12-29T00:53:52+00:00",
       "source": "fly4free",
@@ -11933,14 +12105,14 @@
       "source": "flyertalk_372",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-29 07:50:20",
+      "checked": "2026-12-29 16:00:50",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
       "source": "flyertalk_740",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-29 07:50:20",
+      "checked": "2026-12-29 16:00:50",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
@@ -11968,8 +12140,8 @@
       "source": "fly4free",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 07:50:20",
-      "last_ok": "2026-12-29 07:50:20"
+      "checked": "2026-12-29 16:00:50",
+      "last_ok": "2026-12-29 16:00:50"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-amsterdam",
@@ -12045,43 +12217,43 @@
       "source": "ptt_aviation",
       "status": "empty",
       "error": "",
-      "checked": "2026-12-29 07:50:20",
-      "last_ok": "2026-12-29 07:50:20"
+      "checked": "2026-12-29 16:00:50",
+      "last_ok": "2026-12-29 16:00:50"
     },
     {
       "source": "ptt_points",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 07:50:20",
-      "last_ok": "2026-12-29 07:50:20"
+      "checked": "2026-12-29 16:00:50",
+      "last_ok": "2026-12-29 16:00:50"
     },
     {
       "source": "secretflying_error_fares",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 07:50:20",
-      "last_ok": "2026-12-29 07:50:20"
+      "checked": "2026-12-29 16:00:50",
+      "last_ok": "2026-12-29 16:00:50"
     },
     {
       "source": "secretflying_euro",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 07:50:20",
-      "last_ok": "2026-12-29 07:50:20"
+      "checked": "2026-12-29 16:00:50",
+      "last_ok": "2026-12-29 16:00:50"
     },
     {
       "source": "travel_dealz_business",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 07:50:20",
-      "last_ok": "2026-12-29 07:50:20"
+      "checked": "2026-12-29 16:00:50",
+      "last_ok": "2026-12-29 16:00:50"
     },
     {
       "source": "travel_dealz_pe",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-29 07:50:20",
-      "last_ok": "2026-12-29 07:50:20"
+      "checked": "2026-12-29 16:00:50",
+      "last_ok": "2026-12-29 16:00:50"
     }
   ]
 }
