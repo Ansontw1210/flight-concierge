@@ -1,13 +1,13 @@
 {
   "summary": {
-    "generated_at": "2026-12-30T07:48:06+00:00",
+    "generated_at": "2026-12-30T09:54:30+00:00",
     "latest_fare_checked_at": "2026-12-30T07:48:05+00:00",
     "latest_nonlegacy_fare_checked_at": "2026-12-30T07:48:05+00:00",
     "min_depart_date": "2027-03-01",
     "total_offers": 225,
     "total_deals": 0,
     "total_bug_candidates": 0,
-    "total_external_alerts": 105,
+    "total_external_alerts": 107,
     "total_premium_alerts": 48,
     "total_cn_tagged": 0,
     "cheapest_eu_economy_twd": 26465,
@@ -10552,6 +10552,50 @@
   ],
   "bug_alerts": [
     {
+      "alert_id": "2c1bf6976a5b376d42b473a4",
+      "discovered_at": "2026-12-30T09:54:29+00:00",
+      "source": "fly4free",
+      "title": "Bargain fares! 😎  Cheap non-stop flights from Paris to Montreal, Canada for €343",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-montreal-e343/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€343",
+      "price_twd_estimate": 12005,
+      "relevance_score": 75,
+      "summary": "Looking for an incredible escape to Canada? This limited-time flight deal makes it easier than ever! Frenchbee is offering discounted direct flights to Montreal from just €343 return, offering one of the most affordable ways to experience one of North America’s most vibrant cities.",
+      "published_at": "Wed, 30 Dec 2026 07:10:32 +0000"
+    },
+    {
+      "alert_id": "d3f95e5b2f0e6191476bf652",
+      "discovered_at": "2026-12-30T09:54:28+00:00",
+      "source": "secretflying_euro",
+      "title": "Venice, Italy to Seoul, South Korea for only €464 roundtrip",
+      "url": "https://www.secretflying.com/posts/venice-italy-to-seoul-south-korea-for-only-e457-roundtrip/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€464",
+      "price_twd_estimate": 16240,
+      "relevance_score": 45,
+      "summary": "",
+      "published_at": ""
+    },
+    {
       "alert_id": "914767835f98fa8365465aa3",
       "discovered_at": "2026-12-29T22:08:10+00:00",
       "source": "fly4free",
@@ -13605,14 +13649,14 @@
       "source": "flyertalk_372",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-30 02:40:37",
+      "checked": "2026-12-30 09:54:30",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
       "source": "flyertalk_740",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-30 02:40:37",
+      "checked": "2026-12-30 09:54:30",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
@@ -13640,8 +13684,8 @@
       "source": "fly4free",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 02:40:37",
-      "last_ok": "2026-12-30 02:40:37"
+      "checked": "2026-12-30 09:54:30",
+      "last_ok": "2026-12-30 09:54:30"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-amsterdam",
@@ -13717,43 +13761,43 @@
       "source": "ptt_aviation",
       "status": "empty",
       "error": "",
-      "checked": "2026-12-30 02:40:37",
-      "last_ok": "2026-12-30 02:40:37"
+      "checked": "2026-12-30 09:54:30",
+      "last_ok": "2026-12-30 09:54:30"
     },
     {
       "source": "ptt_points",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 02:40:37",
-      "last_ok": "2026-12-30 02:40:37"
+      "checked": "2026-12-30 09:54:30",
+      "last_ok": "2026-12-30 09:54:30"
     },
     {
       "source": "secretflying_error_fares",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 02:40:37",
-      "last_ok": "2026-12-30 02:40:37"
+      "checked": "2026-12-30 09:54:30",
+      "last_ok": "2026-12-30 09:54:30"
     },
     {
       "source": "secretflying_euro",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 02:40:37",
-      "last_ok": "2026-12-30 02:40:37"
+      "checked": "2026-12-30 09:54:30",
+      "last_ok": "2026-12-30 09:54:30"
     },
     {
       "source": "travel_dealz_business",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 02:40:37",
-      "last_ok": "2026-12-30 02:40:37"
+      "checked": "2026-12-30 09:54:30",
+      "last_ok": "2026-12-30 09:54:30"
     },
     {
       "source": "travel_dealz_pe",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 02:40:37",
-      "last_ok": "2026-12-30 02:40:37"
+      "checked": "2026-12-30 09:54:30",
+      "last_ok": "2026-12-30 09:54:30"
     }
   ]
 }
