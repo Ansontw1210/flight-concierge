@@ -1,14 +1,14 @@
 {
   "summary": {
-    "generated_at": "2026-12-30T12:10:35+00:00",
+    "generated_at": "2026-12-30T17:25:36+00:00",
     "latest_fare_checked_at": "2026-12-30T12:10:34+00:00",
     "latest_nonlegacy_fare_checked_at": "2026-12-30T12:10:34+00:00",
     "min_depart_date": "2027-03-01",
     "total_offers": 229,
     "total_deals": 0,
     "total_bug_candidates": 0,
-    "total_external_alerts": 107,
-    "total_premium_alerts": 48,
+    "total_external_alerts": 112,
+    "total_premium_alerts": 49,
     "total_cn_tagged": 0,
     "cheapest_eu_economy_twd": 26465,
     "cheapest_eu_premium_twd": null,
@@ -10744,6 +10744,113 @@
   ],
   "bug_alerts": [
     {
+      "alert_id": "6fd0d403e6c60b0f7772e618",
+      "discovered_at": "2026-12-30T17:25:33+00:00",
+      "source": "fly4free",
+      "title": "Fantastic Business Class bargain! 🔥 Gulf Air flights from Athens to Manila, the Philippines, with fully flat beds from €1,199 return",
+      "url": "https://www.fly4free.com/flight-deals/europe/business-class-flights-from-athens-to-manila/",
+      "cabin": "business",
+      "is_bug": true,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€1,199",
+      "price_twd_estimate": 41965,
+      "relevance_score": 95,
+      "summary": "An exceptionally attractive fare for a premium long-haul journey to Southeast Asia! Gulf Air is offering Business Class return flights from Athens to Manila via Bahrain for just €1,199. Enjoy fully flat beds on the long-haul Dreamliner flights, premium onboard dining, airport lounge access and the c",
+      "published_at": "Wed, 30 Dec 2026 17:00:24 +0000"
+    },
+    {
+      "alert_id": "056e93486b963a0aa389320c",
+      "discovered_at": "2026-12-30T17:25:33+00:00",
+      "source": "fly4free",
+      "title": "Deal alert! 💥 Cheap full-service flights from London to Beijing, China for £360",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-beijing-p360/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "£360",
+      "price_twd_estimate": 14760,
+      "relevance_score": 75,
+      "summary": "Looking for an affordable way to visit one of Asia’s most fascinating capitals? Royal Jordanian is offering return flights from London to Beijing from just £360, with checked baggage included.",
+      "published_at": "Wed, 30 Dec 2026 10:00:19 +0000"
+    },
+    {
+      "alert_id": "3db1c9cd8652de9185ef7da5",
+      "discovered_at": "2026-12-30T17:25:33+00:00",
+      "source": "fly4free",
+      "title": "💥 Cheap flights from many European cities to Cape Town, South Africa 🦒 from €427",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-cape-town-e427-2/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€427",
+      "price_twd_estimate": 14945,
+      "relevance_score": 50,
+      "summary": "Escape to one of the world’s most spectacular destinations with discounted Condor flights to Cape Town from just €427 return. Framed by the iconic Table Mountain and surrounded by the Atlantic Ocean, Cape Town is a city where breathtaking landscapes, vibrant culture, and unforgettable wildlife exper",
+      "published_at": "Wed, 30 Dec 2026 15:30:59 +0000"
+    },
+    {
+      "alert_id": "1d57aaaf8ca03c8125cf8adc",
+      "discovered_at": "2026-12-30T17:25:33+00:00",
+      "source": "secretflying_euro",
+      "title": "Prague, Czech Republic to Cape Town, South Africa for only €414 roundtrip",
+      "url": "https://www.secretflying.com/posts/prague-czech-republic-to-cape-town-south-africa-for-only-e342-roundtrip/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€414",
+      "price_twd_estimate": 14490,
+      "relevance_score": 50,
+      "summary": "",
+      "published_at": ""
+    },
+    {
+      "alert_id": "c397f04fe77c21139c2cb5c6",
+      "discovered_at": "2026-12-30T17:25:33+00:00",
+      "source": "secretflying_euro",
+      "title": "SUMMER: Vienna, Austria to Boston, USA for only €353 roundtrip",
+      "url": "https://www.secretflying.com/posts/vienna-austria-boston-usa-e315-roundtrip/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€353",
+      "price_twd_estimate": 12355,
+      "relevance_score": 50,
+      "summary": "",
+      "published_at": ""
+    },
+    {
       "alert_id": "2c1bf6976a5b376d42b473a4",
       "discovered_at": "2026-12-30T09:54:29+00:00",
       "source": "fly4free",
@@ -13841,14 +13948,14 @@
       "source": "flyertalk_372",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-30 09:54:30",
+      "checked": "2026-12-30 17:25:36",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
       "source": "flyertalk_740",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-30 09:54:30",
+      "checked": "2026-12-30 17:25:36",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
@@ -13876,8 +13983,8 @@
       "source": "fly4free",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 09:54:30",
-      "last_ok": "2026-12-30 09:54:30"
+      "checked": "2026-12-30 17:25:36",
+      "last_ok": "2026-12-30 17:25:36"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-amsterdam",
@@ -13953,43 +14060,43 @@
       "source": "ptt_aviation",
       "status": "empty",
       "error": "",
-      "checked": "2026-12-30 09:54:30",
-      "last_ok": "2026-12-30 09:54:30"
+      "checked": "2026-12-30 17:25:36",
+      "last_ok": "2026-12-30 17:25:36"
     },
     {
       "source": "ptt_points",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 09:54:30",
-      "last_ok": "2026-12-30 09:54:30"
+      "checked": "2026-12-30 17:25:36",
+      "last_ok": "2026-12-30 17:25:36"
     },
     {
       "source": "secretflying_error_fares",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 09:54:30",
-      "last_ok": "2026-12-30 09:54:30"
+      "checked": "2026-12-30 17:25:36",
+      "last_ok": "2026-12-30 17:25:36"
     },
     {
       "source": "secretflying_euro",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 09:54:30",
-      "last_ok": "2026-12-30 09:54:30"
+      "checked": "2026-12-30 17:25:36",
+      "last_ok": "2026-12-30 17:25:36"
     },
     {
       "source": "travel_dealz_business",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 09:54:30",
-      "last_ok": "2026-12-30 09:54:30"
+      "checked": "2026-12-30 17:25:36",
+      "last_ok": "2026-12-30 17:25:36"
     },
     {
       "source": "travel_dealz_pe",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 09:54:30",
-      "last_ok": "2026-12-30 09:54:30"
+      "checked": "2026-12-30 17:25:36",
+      "last_ok": "2026-12-30 17:25:36"
     }
   ]
 }
