@@ -1,13 +1,13 @@
 {
   "summary": {
-    "generated_at": "2026-12-31T16:40:41+00:00",
+    "generated_at": "2026-12-31T18:49:40+00:00",
     "latest_fare_checked_at": "2026-12-31T16:40:40+00:00",
     "latest_nonlegacy_fare_checked_at": "2026-12-31T16:40:40+00:00",
     "min_depart_date": "2027-03-01",
     "total_offers": 295,
     "total_deals": 0,
     "total_bug_candidates": 0,
-    "total_external_alerts": 114,
+    "total_external_alerts": 120,
     "total_premium_alerts": 49,
     "total_cn_tagged": 0,
     "cheapest_eu_economy_twd": 26465,
@@ -13960,6 +13960,135 @@
   ],
   "bug_alerts": [
     {
+      "alert_id": "41b89fcbb2d029bb7f5e0da2",
+      "discovered_at": "2026-12-31T18:49:37+00:00",
+      "source": "fly4free",
+      "title": "Well-rated 4* ABC Hotel – Boavista in Porto 🍷 for €60/double",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-e60-2/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€60",
+      "price_twd_estimate": 2100,
+      "relevance_score": 50,
+      "summary": "Discover Porto with a comfortable stay at the well-rated 4-star hotel located in one of the city's most convenient areas, this hotel makes a great base for exploring Porto's historic streets, riverside attractions and vibrant food scene. Even better, you can enjoy a double room for just €60 per nigh",
+      "published_at": "Thu, 31 Dec 2026 12:00:23 +0000"
+    },
+    {
+      "alert_id": "e39ad76a894ad7c2e0cfe393",
+      "discovered_at": "2026-12-31T18:49:37+00:00",
+      "source": "fly4free",
+      "title": "Amsterdam city break 🌷 Well-rated 4✨ Mercure Amsterdam Sloterdijk Station for €69/double",
+      "url": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-amsterdam-e69-2/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€69",
+      "price_twd_estimate": 2415,
+      "relevance_score": 50,
+      "summary": "Discover Amsterdam from just €69 per night for two! Stay at the well-rated 4-star hotel and enjoy an affordable city break in the Dutch capital. This modern hotel offers comfortable accommodation, air-conditioned rooms, free Wi-Fi and convenient amenities for a relaxing stay.",
+      "published_at": "Thu, 31 Dec 2026 17:00:12 +0000"
+    },
+    {
+      "alert_id": "118ec5b0e7015ef764c5723b",
+      "discovered_at": "2026-12-31T18:49:37+00:00",
+      "source": "secretflying_euro",
+      "title": "Barcelona, Spain to Cape Town, South Africa for only €428 roundtrip",
+      "url": "https://www.secretflying.com/posts/barcelona-spain-to-cape-town-south-africa-for-only-e364-roundtrip/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€428",
+      "price_twd_estimate": 14980,
+      "relevance_score": 50,
+      "summary": "",
+      "published_at": ""
+    },
+    {
+      "alert_id": "7e7f0f8591085fbf026f468b",
+      "discovered_at": "2026-12-31T18:49:37+00:00",
+      "source": "fly4free",
+      "title": "Cheap full-service flights from Madrid to many destinations in South East Asia 🌴 from €478",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-south-east-asia-e478/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": true,
+      "cn_badge": "🇨🇳 陸籍 (中國南方航空 (China Southern))",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€478",
+      "price_twd_estimate": 16730,
+      "relevance_score": 45,
+      "summary": "Discover some of Asia’s most fascinating countries with discounted China Southern Airlines flights from just €478 return. This incredible travel deal gives you the opportunity to experience vibrant cities, tropical beaches, rich cultural heritage, and world-famous cuisine, all while enjoying the com",
+      "published_at": "Thu, 31 Dec 2026 14:00:56 +0000"
+    },
+    {
+      "alert_id": "6aeb6720c454fa5b37f5080a",
+      "discovered_at": "2026-12-31T18:49:37+00:00",
+      "source": "fly4free",
+      "title": "Excellent High Season deal ☀️ 🌴 Direct flights from Milan to the island of Cozumel, Mexico for €549",
+      "url": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-milan-to-the-island-of-cozumel-e549/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€549",
+      "price_twd_estimate": 19215,
+      "relevance_score": 45,
+      "summary": "A Caribbean holiday for less than you might expect! Neos is offering discounted direct flights to Cozumel for just €549 return, making this an excellent high-season bargain. Spend your days relaxing on palm-fringed beaches, swimming in unbelievably clear waters or exploring the island's colourful un",
+      "published_at": "Thu, 31 Dec 2026 18:00:11 +0000"
+    },
+    {
+      "alert_id": "49c11232fcd7073d593c5b47",
+      "discovered_at": "2026-12-31T18:49:37+00:00",
+      "source": "secretflying_euro",
+      "title": "Madrid, Spain to Bangkok, Thailand for only €482 roundtrip",
+      "url": "https://www.secretflying.com/posts/madrid-spain-to-bangkok-thailand-for-only-e440-roundtrip/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€482",
+      "price_twd_estimate": 16870,
+      "relevance_score": 45,
+      "summary": "",
+      "published_at": ""
+    },
+    {
       "alert_id": "dd08fef6b4916c3598b82b68",
       "discovered_at": "2026-12-31T11:13:09+00:00",
       "source": "fly4free",
@@ -17307,14 +17436,14 @@
       "source": "flyertalk_372",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-31 11:13:10",
+      "checked": "2026-12-31 18:49:40",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
       "source": "flyertalk_740",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-31 11:13:10",
+      "checked": "2026-12-31 18:49:40",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
@@ -17342,8 +17471,8 @@
       "source": "fly4free",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 11:13:10",
-      "last_ok": "2026-12-31 11:13:10"
+      "checked": "2026-12-31 18:49:40",
+      "last_ok": "2026-12-31 18:49:40"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-amsterdam",
@@ -17419,43 +17548,43 @@
       "source": "ptt_aviation",
       "status": "empty",
       "error": "",
-      "checked": "2026-12-31 11:13:10",
-      "last_ok": "2026-12-31 11:13:10"
+      "checked": "2026-12-31 18:49:40",
+      "last_ok": "2026-12-31 18:49:40"
     },
     {
       "source": "ptt_points",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 11:13:10",
-      "last_ok": "2026-12-31 11:13:10"
+      "checked": "2026-12-31 18:49:40",
+      "last_ok": "2026-12-31 18:49:40"
     },
     {
       "source": "secretflying_error_fares",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 11:13:10",
-      "last_ok": "2026-12-31 11:13:10"
+      "checked": "2026-12-31 18:49:40",
+      "last_ok": "2026-12-31 18:49:40"
     },
     {
       "source": "secretflying_euro",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 11:13:10",
-      "last_ok": "2026-12-31 11:13:10"
+      "checked": "2026-12-31 18:49:40",
+      "last_ok": "2026-12-31 18:49:40"
     },
     {
       "source": "travel_dealz_business",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 11:13:10",
-      "last_ok": "2026-12-31 11:13:10"
+      "checked": "2026-12-31 18:49:40",
+      "last_ok": "2026-12-31 18:49:40"
     },
     {
       "source": "travel_dealz_pe",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 11:13:10",
-      "last_ok": "2026-12-31 11:13:10"
+      "checked": "2026-12-31 18:49:40",
+      "last_ok": "2026-12-31 18:49:40"
     }
   ]
 }
