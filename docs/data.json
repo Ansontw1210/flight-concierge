@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-31T22:48:31+00:00",
+    "generated_at": "2026-12-31T23:55:41+00:00",
     "latest_fare_checked_at": "2026-12-31T22:48:30+00:00",
     "latest_nonlegacy_fare_checked_at": "2026-12-31T22:48:30+00:00",
     "min_depart_date": "2027-03-01",
@@ -14056,6 +14056,28 @@
   ],
   "bug_alerts": [
     {
+      "alert_id": "7142d0f46a9204a248ad9b8b",
+      "discovered_at": "2026-12-31T23:55:37+00:00",
+      "source": "travel_dealz_business",
+      "title": "The Best Business Class? We Compared 84 Airlines",
+      "url": "https://travel-dealz.com/blog/business-class-comparison/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
+      "cabin": "business",
+      "is_bug": false,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "",
+      "price_twd_estimate": null,
+      "relevance_score": 65,
+      "summary": "At Travel-Dealz, we don’t only offer you flights to a wide variety of destinations, but we also offer a diverse selection of airlines that you could fly with. Nevertheless, many of these airlines are rather unknown to many readers, and one would actually like to know what to expect. After all, it’s ",
+      "published_at": "Sun, 19 May 2024 11:08:00 +0000"
+    },
+    {
       "alert_id": "41b89fcbb2d029bb7f5e0da2",
       "discovered_at": "2026-12-31T18:49:37+00:00",
       "source": "fly4free",
@@ -16645,27 +16667,6 @@
       "relevance_score": 45,
       "summary": "Both Star Alliance member Avianca and Oneworld stalwart British Airways announced changes to their business class in the past days. The Colombian airline reversed course on its two-year-old decision to stop selling short-haul business class tickets. While this is a positive development, there is wor",
       "published_at": "Tue, 22 Oct 2024 16:41:58 +0000"
-    },
-    {
-      "alert_id": "257c9039805b02a5245fd7c5",
-      "discovered_at": "2026-12-27T16:33:24+00:00",
-      "source": "travel_dealz_business",
-      "title": "Curaçao: €1,592 Corendon Business Class Non-Stop from Düsseldorf (With 30 Kg Luggage)",
-      "url": "https://travel-dealz.com/deal/corendon-business-class-curacao/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-      "cabin": "business",
-      "is_bug": false,
-      "is_premium": true,
-      "is_chinese_carrier": false,
-      "cn_badge": "",
-      "matched_airports": [],
-      "matched_regions": [
-        "亞洲/外站"
-      ],
-      "price_hint": "€1,592",
-      "price_twd_estimate": 55720,
-      "relevance_score": 45,
-      "summary": "Corendon Airlines has recently started flying from Düsseldorf to Curaçao in the Caribbean. Business class tickets are currently available from €1,592 round trip, including 30 kg of checked baggage. You can find availability at reasonable prices for travel until March 2027. Both the outbound and retu",
-      "published_at": "Tue, 15 Dec 2026 18:24:12 +0000"
     }
   ],
   "history": [
@@ -17532,14 +17533,14 @@
       "source": "flyertalk_372",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-31 18:49:40",
+      "checked": "2026-12-31 23:55:41",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
       "source": "flyertalk_740",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-31 18:49:40",
+      "checked": "2026-12-31 23:55:41",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
@@ -17567,8 +17568,8 @@
       "source": "fly4free",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 18:49:40",
-      "last_ok": "2026-12-31 18:49:40"
+      "checked": "2026-12-31 23:55:41",
+      "last_ok": "2026-12-31 23:55:41"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-amsterdam",
@@ -17644,43 +17645,43 @@
       "source": "ptt_aviation",
       "status": "empty",
       "error": "",
-      "checked": "2026-12-31 18:49:40",
-      "last_ok": "2026-12-31 18:49:40"
+      "checked": "2026-12-31 23:55:41",
+      "last_ok": "2026-12-31 23:55:41"
     },
     {
       "source": "ptt_points",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 18:49:40",
-      "last_ok": "2026-12-31 18:49:40"
+      "checked": "2026-12-31 23:55:41",
+      "last_ok": "2026-12-31 23:55:41"
     },
     {
       "source": "secretflying_error_fares",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 18:49:40",
-      "last_ok": "2026-12-31 18:49:40"
+      "checked": "2026-12-31 23:55:41",
+      "last_ok": "2026-12-31 23:55:41"
     },
     {
       "source": "secretflying_euro",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 18:49:40",
-      "last_ok": "2026-12-31 18:49:40"
+      "checked": "2026-12-31 23:55:41",
+      "last_ok": "2026-12-31 23:55:41"
     },
     {
       "source": "travel_dealz_business",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 18:49:40",
-      "last_ok": "2026-12-31 18:49:40"
+      "checked": "2026-12-31 23:55:41",
+      "last_ok": "2026-12-31 23:55:41"
     },
     {
       "source": "travel_dealz_pe",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 18:49:40",
-      "last_ok": "2026-12-31 18:49:40"
+      "checked": "2026-12-31 23:55:41",
+      "last_ok": "2026-12-31 23:55:41"
     }
   ]
 }
