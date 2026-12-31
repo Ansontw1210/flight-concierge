@@ -1,13 +1,13 @@
 {
   "summary": {
-    "generated_at": "2026-12-31T08:30:33+00:00",
+    "generated_at": "2026-12-31T11:13:10+00:00",
     "latest_fare_checked_at": "2026-12-31T08:30:32+00:00",
     "latest_nonlegacy_fare_checked_at": "2026-12-31T08:30:32+00:00",
     "min_depart_date": "2027-03-01",
     "total_offers": 279,
     "total_deals": 0,
     "total_bug_candidates": 0,
-    "total_external_alerts": 112,
+    "total_external_alerts": 114,
     "total_premium_alerts": 49,
     "total_cn_tagged": 0,
     "cheapest_eu_economy_twd": 26465,
@@ -13180,6 +13180,49 @@
   ],
   "bug_alerts": [
     {
+      "alert_id": "dd08fef6b4916c3598b82b68",
+      "discovered_at": "2026-12-31T11:13:09+00:00",
+      "source": "fly4free",
+      "title": "SUMMER ☀️ 🏄  Cheap flights from Germany to California from €376",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-california-e376/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€376",
+      "price_twd_estimate": 13160,
+      "relevance_score": 75,
+      "summary": "Dreaming of California? Now’s your chance to make it happen with this flight deal starting at only €376 return. This limited-time Aer Lingus offer opens the door to one of the most iconic destinations in the United States, known for its breathtaking scenery, vibrant culture, and world-famous landmar",
+      "published_at": "Thu, 31 Dec 2026 11:00:51 +0000"
+    },
+    {
+      "alert_id": "32e86f454e898a5f61e5a9b9",
+      "discovered_at": "2026-12-31T11:13:08+00:00",
+      "source": "secretflying_euro",
+      "title": "Frankfurt, Germany to New York, USA for only €371 roundtrip",
+      "url": "https://www.secretflying.com/posts/frankfurt-germany-to-new-york-usa-for-only-e296-roundtrip/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€371",
+      "price_twd_estimate": 12985,
+      "relevance_score": 50,
+      "summary": "",
+      "published_at": ""
+    },
+    {
       "alert_id": "6fd0d403e6c60b0f7772e618",
       "discovered_at": "2026-12-30T17:25:33+00:00",
       "source": "fly4free",
@@ -16484,14 +16527,14 @@
       "source": "flyertalk_372",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-31 03:15:33",
+      "checked": "2026-12-31 11:13:10",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
       "source": "flyertalk_740",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-31 03:15:33",
+      "checked": "2026-12-31 11:13:10",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
@@ -16519,8 +16562,8 @@
       "source": "fly4free",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 03:15:33",
-      "last_ok": "2026-12-31 03:15:33"
+      "checked": "2026-12-31 11:13:10",
+      "last_ok": "2026-12-31 11:13:10"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-amsterdam",
@@ -16596,43 +16639,43 @@
       "source": "ptt_aviation",
       "status": "empty",
       "error": "",
-      "checked": "2026-12-31 03:15:33",
-      "last_ok": "2026-12-31 03:15:33"
+      "checked": "2026-12-31 11:13:10",
+      "last_ok": "2026-12-31 11:13:10"
     },
     {
       "source": "ptt_points",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 03:15:33",
-      "last_ok": "2026-12-31 03:15:33"
+      "checked": "2026-12-31 11:13:10",
+      "last_ok": "2026-12-31 11:13:10"
     },
     {
       "source": "secretflying_error_fares",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 03:15:33",
-      "last_ok": "2026-12-31 03:15:33"
+      "checked": "2026-12-31 11:13:10",
+      "last_ok": "2026-12-31 11:13:10"
     },
     {
       "source": "secretflying_euro",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 03:15:33",
-      "last_ok": "2026-12-31 03:15:33"
+      "checked": "2026-12-31 11:13:10",
+      "last_ok": "2026-12-31 11:13:10"
     },
     {
       "source": "travel_dealz_business",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 03:15:33",
-      "last_ok": "2026-12-31 03:15:33"
+      "checked": "2026-12-31 11:13:10",
+      "last_ok": "2026-12-31 11:13:10"
     },
     {
       "source": "travel_dealz_pe",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 03:15:33",
-      "last_ok": "2026-12-31 03:15:33"
+      "checked": "2026-12-31 11:13:10",
+      "last_ok": "2026-12-31 11:13:10"
     }
   ]
 }
