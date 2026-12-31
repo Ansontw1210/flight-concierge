@@ -1,10 +1,10 @@
 {
   "summary": {
-    "generated_at": "2026-12-30T19:51:13+00:00",
-    "latest_fare_checked_at": "2026-12-30T19:51:12+00:00",
-    "latest_nonlegacy_fare_checked_at": "2026-12-30T19:51:12+00:00",
+    "generated_at": "2026-12-31T01:16:28+00:00",
+    "latest_fare_checked_at": "2026-12-31T01:16:27+00:00",
+    "latest_nonlegacy_fare_checked_at": "2026-12-31T01:16:27+00:00",
     "min_depart_date": "2027-03-01",
-    "total_offers": 245,
+    "total_offers": 257,
     "total_deals": 0,
     "total_bug_candidates": 0,
     "total_external_alerts": 112,
@@ -13,7 +13,7 @@
     "cheapest_eu_economy_twd": 26465,
     "cheapest_eu_premium_twd": null,
     "cheapest_asia_economy_twd": 10401,
-    "total_db_observations": 741
+    "total_db_observations": 791
   },
   "quota": {
     "monthly_limit": 250,
@@ -205,7 +205,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-30T19:51:10+00:00",
+      "checked_at": "2026-12-31T01:16:25+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -247,6 +247,7 @@
       "route_key": "TPE-ICN:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        10406,
         10089,
         11113
       ]
@@ -299,7 +300,55 @@
       ]
     },
     {
-      "checked_at": "2026-12-30T19:51:12+00:00",
+      "checked_at": "2026-12-31T01:16:27+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "asia",
+      "origin": "TPE",
+      "destination": "BKK",
+      "depart_date": "2027-08-16",
+      "return_date": "2027-08-23",
+      "trip_days": 8,
+      "outbound_route": "TPE-BKK",
+      "inbound_route": "BKK-TPE",
+      "cabin": "economy",
+      "price_twd": 10475,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 10475,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-bangkok",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-BKK:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        10474,
+        10474,
+        10479
+      ]
+    },
+    {
+      "checked_at": "2026-12-31T01:16:27+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -341,6 +390,7 @@
       "route_key": "TPE-BKK:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        10474,
         10474,
         10479
       ]
@@ -393,54 +443,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-30T12:10:34+00:00",
-      "source": "airtrfx",
-      "strategy": "airline_airtrfx",
-      "region": "asia",
-      "origin": "TPE",
-      "destination": "BKK",
-      "depart_date": "2027-08-16",
-      "return_date": "2027-08-23",
-      "trip_days": 8,
-      "outbound_route": "TPE-BKK",
-      "inbound_route": "BKK-TPE",
-      "cabin": "economy",
-      "price_twd": 10475,
-      "baggage_estimate_twd": 0,
-      "positioning_cost_twd": 0,
-      "effective_price_twd": 10475,
-      "stops": null,
-      "layover_airports": [],
-      "max_layover_minutes": 0,
-      "total_duration_minutes": 0,
-      "airlines": [
-        "China Airlines (中華航空)"
-      ],
-      "airline_codes": [
-        "CI"
-      ],
-      "track": "unknown",
-      "is_chinese_carrier": false,
-      "transits_mainland_china": false,
-      "is_lcc": false,
-      "cn_badge": "",
-      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-bangkok",
-      "extra_urls": [],
-      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
-      "warnings": [],
-      "is_deal": false,
-      "is_bug_candidate": false,
-      "anomaly_reason": "",
-      "vs_baseline_savings_twd": null,
-      "route_key": "TPE-BKK:economy:airline_airtrfx",
-      "horizon_window": "window_b_6_11m",
-      "comparable_prices": [
-        10474,
-        10479
-      ]
-    },
-    {
-      "checked_at": "2026-12-30T19:51:12+00:00",
+      "checked_at": "2026-12-31T01:16:27+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -483,11 +486,12 @@
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
         10474,
+        10474,
         10479
       ]
     },
     {
-      "checked_at": "2026-12-30T19:51:12+00:00",
+      "checked_at": "2026-12-31T01:16:27+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -530,18 +534,19 @@
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
         10474,
+        10474,
         10479
       ]
     },
     {
-      "checked_at": "2026-12-30T19:51:12+00:00",
+      "checked_at": "2026-12-31T01:16:27+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
       "origin": "TPE",
       "destination": "BKK",
-      "depart_date": "2027-08-13",
-      "return_date": "2027-08-16",
+      "depart_date": "2027-09-25",
+      "return_date": "2027-09-28",
       "trip_days": 4,
       "outbound_route": "TPE-BKK",
       "inbound_route": "BKK-TPE",
@@ -577,6 +582,7 @@
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
         10474,
+        10474,
         10479
       ]
     },
@@ -587,8 +593,8 @@
       "region": "asia",
       "origin": "TPE",
       "destination": "BKK",
-      "depart_date": "2027-09-25",
-      "return_date": "2027-09-28",
+      "depart_date": "2027-08-13",
+      "return_date": "2027-08-16",
       "trip_days": 4,
       "outbound_route": "TPE-BKK",
       "inbound_route": "BKK-TPE",
@@ -852,7 +858,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2026-12-30T19:51:10+00:00",
+      "checked_at": "2026-12-31T01:16:25+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -894,6 +900,103 @@
       "route_key": "TPE-ICN:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        10406,
+        10089,
+        11113
+      ]
+    },
+    {
+      "checked_at": "2026-12-31T01:16:25+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "asia",
+      "origin": "TPE",
+      "destination": "ICN",
+      "depart_date": "2027-08-07",
+      "return_date": "2027-08-15",
+      "trip_days": 9,
+      "outbound_route": "TPE-ICN",
+      "inbound_route": "ICN-TPE",
+      "cabin": "economy",
+      "price_twd": 11109,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 11109,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-seoul",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-ICN:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        10406,
+        10089,
+        11113
+      ]
+    },
+    {
+      "checked_at": "2026-12-31T01:16:25+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "asia",
+      "origin": "TPE",
+      "destination": "ICN",
+      "depart_date": "2027-10-13",
+      "return_date": "2027-10-17",
+      "trip_days": 5,
+      "outbound_route": "TPE-ICN",
+      "inbound_route": "ICN-TPE",
+      "cabin": "economy",
+      "price_twd": 11109,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 11109,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-seoul",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-ICN:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        10406,
         10089,
         11113
       ]
@@ -955,53 +1058,6 @@
       "depart_date": "2027-07-07",
       "return_date": "2027-07-14",
       "trip_days": 8,
-      "outbound_route": "TPE-ICN",
-      "inbound_route": "ICN-TPE",
-      "cabin": "economy",
-      "price_twd": 11109,
-      "baggage_estimate_twd": 0,
-      "positioning_cost_twd": 0,
-      "effective_price_twd": 11109,
-      "stops": null,
-      "layover_airports": [],
-      "max_layover_minutes": 0,
-      "total_duration_minutes": 0,
-      "airlines": [
-        "China Airlines (中華航空)"
-      ],
-      "airline_codes": [
-        "CI"
-      ],
-      "track": "unknown",
-      "is_chinese_carrier": false,
-      "transits_mainland_china": false,
-      "is_lcc": false,
-      "cn_badge": "",
-      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-seoul",
-      "extra_urls": [],
-      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
-      "warnings": [],
-      "is_deal": false,
-      "is_bug_candidate": false,
-      "anomaly_reason": "",
-      "vs_baseline_savings_twd": null,
-      "route_key": "TPE-ICN:economy:airline_airtrfx",
-      "horizon_window": "window_b_6_11m",
-      "comparable_prices": [
-        10089,
-        11113
-      ]
-    },
-    {
-      "checked_at": "2026-12-30T19:51:10+00:00",
-      "source": "airtrfx",
-      "strategy": "airline_airtrfx",
-      "region": "asia",
-      "origin": "TPE",
-      "destination": "ICN",
-      "depart_date": "2027-08-07",
-      "return_date": "2027-08-15",
-      "trip_days": 9,
       "outbound_route": "TPE-ICN",
       "inbound_route": "ICN-TPE",
       "cabin": "economy",
@@ -1450,15 +1506,63 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2026-12-30T19:51:05+00:00",
+      "checked_at": "2026-12-31T01:16:25+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "asia",
+      "origin": "TPE",
+      "destination": "ICN",
+      "depart_date": "2027-08-20",
+      "return_date": "2027-08-31",
+      "trip_days": 12,
+      "outbound_route": "TPE-ICN",
+      "inbound_route": "ICN-TPE",
+      "cabin": "economy",
+      "price_twd": 11114,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 11114,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-seoul",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-ICN:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        10406,
+        10089,
+        11113
+      ]
+    },
+    {
+      "checked_at": "2026-12-31T01:16:20+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
       "origin": "TPE",
       "destination": "NRT",
-      "depart_date": "2027-07-18",
-      "return_date": "2027-07-30",
-      "trip_days": 13,
+      "depart_date": "2027-10-25",
+      "return_date": "2027-10-30",
+      "trip_days": 6,
       "outbound_route": "TPE-NRT",
       "inbound_route": "NRT-TPE",
       "cabin": "economy",
@@ -1493,6 +1597,7 @@
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
         16091,
+        16091,
         16096
       ]
     },
@@ -1503,9 +1608,9 @@
       "region": "asia",
       "origin": "TPE",
       "destination": "NRT",
-      "depart_date": "2027-10-25",
-      "return_date": "2027-10-30",
-      "trip_days": 6,
+      "depart_date": "2027-07-18",
+      "return_date": "2027-07-30",
+      "trip_days": 13,
       "outbound_route": "TPE-NRT",
       "inbound_route": "NRT-TPE",
       "cabin": "economy",
@@ -1916,7 +2021,55 @@
       ]
     },
     {
-      "checked_at": "2026-12-30T19:51:05+00:00",
+      "checked_at": "2026-12-31T01:16:20+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "asia",
+      "origin": "TPE",
+      "destination": "NRT",
+      "depart_date": "2027-07-14",
+      "return_date": "2027-07-21",
+      "trip_days": 8,
+      "outbound_route": "TPE-NRT",
+      "inbound_route": "NRT-TPE",
+      "cabin": "economy",
+      "price_twd": 16093,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 16093,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-tokyo",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-NRT:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        16091,
+        16091,
+        16096
+      ]
+    },
+    {
+      "checked_at": "2026-12-31T01:16:20+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -1958,6 +2111,103 @@
       "route_key": "TPE-NRT:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        16091,
+        16091,
+        16096
+      ]
+    },
+    {
+      "checked_at": "2026-12-31T01:16:20+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "asia",
+      "origin": "TPE",
+      "destination": "NRT",
+      "depart_date": "2027-08-08",
+      "return_date": "2027-08-12",
+      "trip_days": 5,
+      "outbound_route": "TPE-NRT",
+      "inbound_route": "NRT-TPE",
+      "cabin": "economy",
+      "price_twd": 16093,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 16093,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-tokyo",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-NRT:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        16091,
+        16091,
+        16096
+      ]
+    },
+    {
+      "checked_at": "2026-12-31T01:16:20+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "asia",
+      "origin": "TPE",
+      "destination": "NRT",
+      "depart_date": "2027-10-08",
+      "return_date": "2027-10-18",
+      "trip_days": 11,
+      "outbound_route": "TPE-NRT",
+      "inbound_route": "NRT-TPE",
+      "cabin": "economy",
+      "price_twd": 16093,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 16093,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-tokyo",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-NRT:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        16091,
         16091,
         16096
       ]
@@ -2555,7 +2805,103 @@
       ]
     },
     {
-      "checked_at": "2026-12-30T19:51:08+00:00",
+      "checked_at": "2026-12-31T01:16:23+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "asia",
+      "origin": "TPE",
+      "destination": "KIX",
+      "depart_date": "2027-07-11",
+      "return_date": "2027-07-20",
+      "trip_days": 10,
+      "outbound_route": "TPE-KIX",
+      "inbound_route": "KIX-TPE",
+      "cabin": "economy",
+      "price_twd": 16380,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 16380,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-osaka",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-KIX:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        16379,
+        16379,
+        16385
+      ]
+    },
+    {
+      "checked_at": "2026-12-31T01:16:23+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "asia",
+      "origin": "TPE",
+      "destination": "KIX",
+      "depart_date": "2027-07-17",
+      "return_date": "2027-07-25",
+      "trip_days": 9,
+      "outbound_route": "TPE-KIX",
+      "inbound_route": "KIX-TPE",
+      "cabin": "economy",
+      "price_twd": 16380,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 16380,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-osaka",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-KIX:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        16379,
+        16379,
+        16385
+      ]
+    },
+    {
+      "checked_at": "2026-12-31T01:16:23+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -2597,6 +2943,103 @@
       "route_key": "TPE-KIX:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        16379,
+        16379,
+        16385
+      ]
+    },
+    {
+      "checked_at": "2026-12-31T01:16:23+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "asia",
+      "origin": "TPE",
+      "destination": "KIX",
+      "depart_date": "2027-08-03",
+      "return_date": "2027-08-13",
+      "trip_days": 11,
+      "outbound_route": "TPE-KIX",
+      "inbound_route": "KIX-TPE",
+      "cabin": "economy",
+      "price_twd": 16380,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 16380,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-osaka",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-KIX:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        16379,
+        16379,
+        16385
+      ]
+    },
+    {
+      "checked_at": "2026-12-31T01:16:23+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "asia",
+      "origin": "TPE",
+      "destination": "KIX",
+      "depart_date": "2027-08-14",
+      "return_date": "2027-08-22",
+      "trip_days": 9,
+      "outbound_route": "TPE-KIX",
+      "inbound_route": "KIX-TPE",
+      "cabin": "economy",
+      "price_twd": 16380,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 16380,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-osaka",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-KIX:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        16379,
         16379,
         16385
       ]
@@ -3020,50 +3463,6 @@
       "comparable_prices": [
         16385
       ]
-    },
-    {
-      "checked_at": "2026-12-28T17:09:36+00:00",
-      "source": "airtrfx",
-      "strategy": "airline_airtrfx",
-      "region": "asia",
-      "origin": "TPE",
-      "destination": "KIX",
-      "depart_date": "2027-08-14",
-      "return_date": "2027-08-22",
-      "trip_days": 9,
-      "outbound_route": "TPE-KIX",
-      "inbound_route": "KIX-TPE",
-      "cabin": "economy",
-      "price_twd": 16385,
-      "baggage_estimate_twd": 0,
-      "positioning_cost_twd": 0,
-      "effective_price_twd": 16385,
-      "stops": null,
-      "layover_airports": [],
-      "max_layover_minutes": 0,
-      "total_duration_minutes": 0,
-      "airlines": [
-        "China Airlines (中華航空)"
-      ],
-      "airline_codes": [
-        "CI"
-      ],
-      "track": "unknown",
-      "is_chinese_carrier": false,
-      "transits_mainland_china": false,
-      "is_lcc": false,
-      "cn_badge": "",
-      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-osaka",
-      "extra_urls": [],
-      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
-      "warnings": [],
-      "is_deal": false,
-      "is_bug_candidate": false,
-      "anomaly_reason": "",
-      "vs_baseline_savings_twd": null,
-      "route_key": "TPE-KIX:economy:airline_airtrfx",
-      "horizon_window": "window_b_6_11m",
-      "comparable_prices": []
     },
     {
       "checked_at": "2026-12-28T17:09:36+00:00",
@@ -4476,6 +4875,102 @@
       "comparable_prices": []
     },
     {
+      "checked_at": "2026-12-31T01:16:14+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "europe",
+      "origin": "TPE",
+      "destination": "PRG",
+      "depart_date": "2027-09-02",
+      "return_date": "2027-09-10",
+      "trip_days": 9,
+      "outbound_route": "TPE-PRG",
+      "inbound_route": "PRG-TPE",
+      "cabin": "economy",
+      "price_twd": 35173,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 35173,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-prague",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-PRG:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        35174,
+        35174,
+        35177
+      ]
+    },
+    {
+      "checked_at": "2026-12-31T01:16:14+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "europe",
+      "origin": "TPE",
+      "destination": "PRG",
+      "depart_date": "2027-09-21",
+      "return_date": "2027-09-29",
+      "trip_days": 9,
+      "outbound_route": "TPE-PRG",
+      "inbound_route": "PRG-TPE",
+      "cabin": "economy",
+      "price_twd": 35173,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 35173,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-prague",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-PRG:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        35174,
+        35174,
+        35177
+      ]
+    },
+    {
       "checked_at": "2026-12-30T12:10:30+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
@@ -4937,7 +5432,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2026-12-30T19:51:00+00:00",
+      "checked_at": "2026-12-31T01:16:14+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -4980,11 +5475,12 @@
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
         35174,
+        35174,
         35177
       ]
     },
     {
-      "checked_at": "2026-12-30T19:51:00+00:00",
+      "checked_at": "2026-12-31T01:16:14+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -5027,11 +5523,12 @@
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
         35174,
+        35174,
         35177
       ]
     },
     {
-      "checked_at": "2026-12-30T19:51:00+00:00",
+      "checked_at": "2026-12-31T01:16:14+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -5074,11 +5571,12 @@
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
         35174,
+        35174,
         35177
       ]
     },
     {
-      "checked_at": "2026-12-30T19:50:56+00:00",
+      "checked_at": "2026-12-31T01:16:11+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -5121,11 +5619,12 @@
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
         35238,
+        35238,
         35243
       ]
     },
     {
-      "checked_at": "2026-12-30T19:50:58+00:00",
+      "checked_at": "2026-12-31T01:16:14+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -5167,12 +5666,13 @@
       "route_key": "TPE-VIE:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        35239,
         35242,
         35242
       ]
     },
     {
-      "checked_at": "2026-12-30T19:50:58+00:00",
+      "checked_at": "2026-12-31T01:16:14+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -5214,12 +5714,13 @@
       "route_key": "TPE-VIE:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        35239,
         35242,
         35242
       ]
     },
     {
-      "checked_at": "2026-12-30T19:50:58+00:00",
+      "checked_at": "2026-12-31T01:16:14+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -5261,12 +5762,13 @@
       "route_key": "TPE-VIE:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        35239,
         35242,
         35242
       ]
     },
     {
-      "checked_at": "2026-12-30T19:50:58+00:00",
+      "checked_at": "2026-12-31T01:16:14+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -5308,12 +5810,13 @@
       "route_key": "TPE-VIE:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        35239,
         35242,
         35242
       ]
     },
     {
-      "checked_at": "2026-12-30T19:50:58+00:00",
+      "checked_at": "2026-12-31T01:16:14+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -5355,6 +5858,7 @@
       "route_key": "TPE-VIE:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        35239,
         35242,
         35242
       ]
@@ -6012,7 +6516,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-30T19:50:56+00:00",
+      "checked_at": "2026-12-31T01:16:11+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -6054,6 +6558,7 @@
       "route_key": "TPE-FCO:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        35238,
         35238,
         35243
       ]
@@ -6190,7 +6695,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-30T19:50:56+00:00",
+      "checked_at": "2026-12-31T01:16:13+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -6232,12 +6737,13 @@
       "route_key": "TPE-AMS:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        35825,
         35827,
         35828
       ]
     },
     {
-      "checked_at": "2026-12-30T19:50:56+00:00",
+      "checked_at": "2026-12-31T01:16:13+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -6279,6 +6785,7 @@
       "route_key": "TPE-AMS:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        35825,
         35827,
         35828
       ]
@@ -6649,7 +7156,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2026-12-30T19:50:56+00:00",
+      "checked_at": "2026-12-31T01:16:13+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -6691,12 +7198,13 @@
       "route_key": "TPE-AMS:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        35825,
         35827,
         35828
       ]
     },
     {
-      "checked_at": "2026-12-30T19:50:56+00:00",
+      "checked_at": "2026-12-31T01:16:13+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -6738,6 +7246,7 @@
       "route_key": "TPE-AMS:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        35825,
         35827,
         35828
       ]
@@ -6790,7 +7299,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-30T19:50:56+00:00",
+      "checked_at": "2026-12-31T01:16:11+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -6832,6 +7341,55 @@
       "route_key": "TPE-FCO:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        35238,
+        35238,
+        35243
+      ]
+    },
+    {
+      "checked_at": "2026-12-31T01:16:11+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "europe",
+      "origin": "TPE",
+      "destination": "FCO",
+      "depart_date": "2027-10-09",
+      "return_date": "2027-10-27",
+      "trip_days": 19,
+      "outbound_route": "TPE-FCO",
+      "inbound_route": "FCO-TPE",
+      "cabin": "economy",
+      "price_twd": 36246,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 36246,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-rome",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-FCO:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        35238,
         35238,
         35243
       ]
@@ -7135,54 +7693,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-30T12:10:28+00:00",
-      "source": "airtrfx",
-      "strategy": "airline_airtrfx",
-      "region": "europe",
-      "origin": "TPE",
-      "destination": "FCO",
-      "depart_date": "2027-10-09",
-      "return_date": "2027-10-27",
-      "trip_days": 19,
-      "outbound_route": "TPE-FCO",
-      "inbound_route": "FCO-TPE",
-      "cabin": "economy",
-      "price_twd": 36257,
-      "baggage_estimate_twd": 0,
-      "positioning_cost_twd": 0,
-      "effective_price_twd": 36257,
-      "stops": null,
-      "layover_airports": [],
-      "max_layover_minutes": 0,
-      "total_duration_minutes": 0,
-      "airlines": [
-        "China Airlines (中華航空)"
-      ],
-      "airline_codes": [
-        "CI"
-      ],
-      "track": "unknown",
-      "is_chinese_carrier": false,
-      "transits_mainland_china": false,
-      "is_lcc": false,
-      "cn_badge": "",
-      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-rome",
-      "extra_urls": [],
-      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
-      "warnings": [],
-      "is_deal": false,
-      "is_bug_candidate": false,
-      "anomaly_reason": "",
-      "vs_baseline_savings_twd": null,
-      "route_key": "TPE-FCO:economy:airline_airtrfx",
-      "horizon_window": "window_b_6_11m",
-      "comparable_prices": [
-        35238,
-        35243
-      ]
-    },
-    {
-      "checked_at": "2026-12-30T12:10:28+00:00",
+      "checked_at": "2026-12-31T01:16:11+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -7224,6 +7735,7 @@
       "route_key": "TPE-FCO:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        35238,
         35238,
         35243
       ]
@@ -7407,7 +7919,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2026-12-30T19:50:56+00:00",
+      "checked_at": "2026-12-31T01:16:13+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -7449,6 +7961,7 @@
       "route_key": "TPE-AMS:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        35825,
         35827,
         35828
       ]
@@ -7924,7 +8437,55 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2026-12-30T19:51:01+00:00",
+      "checked_at": "2026-12-31T01:16:16+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "europe",
+      "origin": "TPE",
+      "destination": "FRA",
+      "depart_date": "2027-09-02",
+      "return_date": "2027-09-10",
+      "trip_days": 9,
+      "outbound_route": "TPE-FRA",
+      "inbound_route": "FRA-TPE",
+      "cabin": "economy",
+      "price_twd": 38277,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 38277,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-frankfurt",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-FRA:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        38277,
+        38284,
+        38287
+      ]
+    },
+    {
+      "checked_at": "2026-12-31T01:16:16+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -7966,12 +8527,13 @@
       "route_key": "TPE-FRA:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        38277,
         38284,
         38287
       ]
     },
     {
-      "checked_at": "2026-12-30T19:51:01+00:00",
+      "checked_at": "2026-12-31T01:16:16+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -8013,12 +8575,13 @@
       "route_key": "TPE-FRA:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        38277,
         38284,
         38287
       ]
     },
     {
-      "checked_at": "2026-12-30T19:51:01+00:00",
+      "checked_at": "2026-12-31T01:16:16+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -8060,12 +8623,13 @@
       "route_key": "TPE-FRA:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        38277,
         38284,
         38287
       ]
     },
     {
-      "checked_at": "2026-12-30T19:51:01+00:00",
+      "checked_at": "2026-12-31T01:16:16+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -8107,6 +8671,7 @@
       "route_key": "TPE-FRA:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        38277,
         38284,
         38287
       ]
@@ -8947,7 +9512,55 @@
       ]
     },
     {
-      "checked_at": "2026-12-30T19:51:03+00:00",
+      "checked_at": "2026-12-31T01:16:18+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "europe",
+      "origin": "TPE",
+      "destination": "LHR",
+      "depart_date": "2027-09-22",
+      "return_date": "2027-10-02",
+      "trip_days": 11,
+      "outbound_route": "TPE-LHR",
+      "inbound_route": "LHR-TPE",
+      "cabin": "economy",
+      "price_twd": 38953,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 38953,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-london",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-LHR:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        38953,
+        38955,
+        38955
+      ]
+    },
+    {
+      "checked_at": "2026-12-31T01:16:18+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -8989,59 +9602,13 @@
       "route_key": "TPE-LHR:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        38953,
         38955,
         38955
       ]
     },
     {
-      "checked_at": "2026-12-30T19:51:03+00:00",
-      "source": "airtrfx",
-      "strategy": "airline_airtrfx",
-      "region": "europe",
-      "origin": "TPE",
-      "destination": "LHR",
-      "depart_date": "2027-09-10",
-      "return_date": "2027-09-25",
-      "trip_days": 16,
-      "outbound_route": "TPE-LHR",
-      "inbound_route": "LHR-TPE",
-      "cabin": "economy",
-      "price_twd": 38954,
-      "baggage_estimate_twd": 0,
-      "positioning_cost_twd": 0,
-      "effective_price_twd": 38954,
-      "stops": null,
-      "layover_airports": [],
-      "max_layover_minutes": 0,
-      "total_duration_minutes": 0,
-      "airlines": [
-        "China Airlines (中華航空)"
-      ],
-      "airline_codes": [
-        "CI"
-      ],
-      "track": "unknown",
-      "is_chinese_carrier": false,
-      "transits_mainland_china": false,
-      "is_lcc": false,
-      "cn_badge": "",
-      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-london",
-      "extra_urls": [],
-      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
-      "warnings": [],
-      "is_deal": false,
-      "is_bug_candidate": false,
-      "anomaly_reason": "",
-      "vs_baseline_savings_twd": null,
-      "route_key": "TPE-LHR:economy:airline_airtrfx",
-      "horizon_window": "window_b_6_11m",
-      "comparable_prices": [
-        38955,
-        38955
-      ]
-    },
-    {
-      "checked_at": "2026-12-30T19:51:03+00:00",
+      "checked_at": "2026-12-31T01:16:18+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -9083,6 +9650,55 @@
       "route_key": "TPE-LHR:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        38953,
+        38955,
+        38955
+      ]
+    },
+    {
+      "checked_at": "2026-12-31T01:16:18+00:00",
+      "source": "airtrfx",
+      "strategy": "airline_airtrfx",
+      "region": "europe",
+      "origin": "TPE",
+      "destination": "LHR",
+      "depart_date": "2027-10-08",
+      "return_date": "2027-10-23",
+      "trip_days": 16,
+      "outbound_route": "TPE-LHR",
+      "inbound_route": "LHR-TPE",
+      "cabin": "economy",
+      "price_twd": 38954,
+      "baggage_estimate_twd": 0,
+      "positioning_cost_twd": 0,
+      "effective_price_twd": 38954,
+      "stops": null,
+      "layover_airports": [],
+      "max_layover_minutes": 0,
+      "total_duration_minutes": 0,
+      "airlines": [
+        "China Airlines (中華航空)"
+      ],
+      "airline_codes": [
+        "CI"
+      ],
+      "track": "unknown",
+      "is_chinese_carrier": false,
+      "transits_mainland_china": false,
+      "is_lcc": false,
+      "cn_badge": "",
+      "booking_url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-london",
+      "extra_urls": [],
+      "notes": "China Airlines (中華航空) 官網 airTRFX 參考價（停靠站與即時餘位請點擊官網確認）",
+      "warnings": [],
+      "is_deal": false,
+      "is_bug_candidate": false,
+      "anomaly_reason": "",
+      "vs_baseline_savings_twd": null,
+      "route_key": "TPE-LHR:economy:airline_airtrfx",
+      "horizon_window": "window_b_6_11m",
+      "comparable_prices": [
+        38953,
         38955,
         38955
       ]
@@ -9094,8 +9710,8 @@
       "region": "europe",
       "origin": "TPE",
       "destination": "LHR",
-      "depart_date": "2027-10-08",
-      "return_date": "2027-10-23",
+      "depart_date": "2027-09-10",
+      "return_date": "2027-09-25",
       "trip_days": 16,
       "outbound_route": "TPE-LHR",
       "inbound_route": "LHR-TPE",
@@ -9502,7 +10118,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-30T19:51:03+00:00",
+      "checked_at": "2026-12-31T01:16:18+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -9544,6 +10160,7 @@
       "route_key": "TPE-LHR:economy:airline_airtrfx",
       "horizon_window": "window_b_6_11m",
       "comparable_prices": [
+        38953,
         38955,
         38955
       ]
@@ -14689,6 +15306,106 @@
       "min_price_twd": 35239,
       "avg_price_twd": 35240.0,
       "sample_count": 20
+    },
+    {
+      "checked_day": "2026-12-31",
+      "route": "TPE-AMS",
+      "region": "europe",
+      "cabin": "economy",
+      "strategy": "airline_airtrfx",
+      "min_price_twd": 35825,
+      "avg_price_twd": 36067.0,
+      "sample_count": 5
+    },
+    {
+      "checked_day": "2026-12-31",
+      "route": "TPE-BKK",
+      "region": "asia",
+      "cabin": "economy",
+      "strategy": "airline_airtrfx",
+      "min_price_twd": 10475,
+      "avg_price_twd": 10477.0,
+      "sample_count": 5
+    },
+    {
+      "checked_day": "2026-12-31",
+      "route": "TPE-FCO",
+      "region": "europe",
+      "cabin": "economy",
+      "strategy": "airline_airtrfx",
+      "min_price_twd": 35238,
+      "avg_price_twd": 35847.0,
+      "sample_count": 5
+    },
+    {
+      "checked_day": "2026-12-31",
+      "route": "TPE-FRA",
+      "region": "europe",
+      "cabin": "economy",
+      "strategy": "airline_airtrfx",
+      "min_price_twd": 38277,
+      "avg_price_twd": 38280.0,
+      "sample_count": 5
+    },
+    {
+      "checked_day": "2026-12-31",
+      "route": "TPE-ICN",
+      "region": "asia",
+      "cabin": "economy",
+      "strategy": "airline_airtrfx",
+      "min_price_twd": 10406,
+      "avg_price_twd": 10969.0,
+      "sample_count": 5
+    },
+    {
+      "checked_day": "2026-12-31",
+      "route": "TPE-KIX",
+      "region": "asia",
+      "cabin": "economy",
+      "strategy": "airline_airtrfx",
+      "min_price_twd": 16380,
+      "avg_price_twd": 16380.0,
+      "sample_count": 5
+    },
+    {
+      "checked_day": "2026-12-31",
+      "route": "TPE-LHR",
+      "region": "europe",
+      "cabin": "economy",
+      "strategy": "airline_airtrfx",
+      "min_price_twd": 38953,
+      "avg_price_twd": 38955.0,
+      "sample_count": 5
+    },
+    {
+      "checked_day": "2026-12-31",
+      "route": "TPE-NRT",
+      "region": "asia",
+      "cabin": "economy",
+      "strategy": "airline_airtrfx",
+      "min_price_twd": 16091,
+      "avg_price_twd": 16093.0,
+      "sample_count": 5
+    },
+    {
+      "checked_day": "2026-12-31",
+      "route": "TPE-PRG",
+      "region": "europe",
+      "cabin": "economy",
+      "strategy": "airline_airtrfx",
+      "min_price_twd": 35173,
+      "avg_price_twd": 35178.0,
+      "sample_count": 5
+    },
+    {
+      "checked_day": "2026-12-31",
+      "route": "TPE-VIE",
+      "region": "europe",
+      "cabin": "economy",
+      "strategy": "airline_airtrfx",
+      "min_price_twd": 35239,
+      "avg_price_twd": 35239.0,
+      "sample_count": 5
     }
   ],
   "health": [
@@ -14703,155 +15420,155 @@
       "source": "flyertalk_372",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-30 17:25:36",
+      "checked": "2026-12-30 22:52:46",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
       "source": "flyertalk_740",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-30 17:25:36",
+      "checked": "2026-12-30 22:52:46",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
       "source": "https://flights.evaair.com/zh-tw/flights-from-taipei-to-milan",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-30 19:51:13",
+      "checked": "2026-12-31 01:16:28",
       "last_ok": null
     },
     {
       "source": "https://flights.evaair.com/zh-tw/flights-from-taipei-to-paris",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-30 19:51:13",
+      "checked": "2026-12-31 01:16:28",
       "last_ok": null
     },
     {
       "source": "https://flights.evaair.com/zh-tw/flights-from-taipei-to-vienna",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-30 19:51:13",
+      "checked": "2026-12-31 01:16:28",
       "last_ok": null
     },
     {
       "source": "fly4free",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 17:25:36",
-      "last_ok": "2026-12-30 17:25:36"
+      "checked": "2026-12-30 22:52:46",
+      "last_ok": "2026-12-30 22:52:46"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-amsterdam",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 19:51:13",
-      "last_ok": "2026-12-30 19:51:13"
+      "checked": "2026-12-31 01:16:28",
+      "last_ok": "2026-12-31 01:16:28"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-bangkok",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 19:51:13",
-      "last_ok": "2026-12-30 19:51:13"
+      "checked": "2026-12-31 01:16:28",
+      "last_ok": "2026-12-31 01:16:28"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-frankfurt",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 19:51:13",
-      "last_ok": "2026-12-30 19:51:13"
+      "checked": "2026-12-31 01:16:28",
+      "last_ok": "2026-12-31 01:16:28"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-london",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 19:51:13",
-      "last_ok": "2026-12-30 19:51:13"
+      "checked": "2026-12-31 01:16:28",
+      "last_ok": "2026-12-31 01:16:28"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-osaka",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 19:51:13",
-      "last_ok": "2026-12-30 19:51:13"
+      "checked": "2026-12-31 01:16:28",
+      "last_ok": "2026-12-31 01:16:28"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-prague",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 19:51:13",
-      "last_ok": "2026-12-30 19:51:13"
+      "checked": "2026-12-31 01:16:28",
+      "last_ok": "2026-12-31 01:16:28"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-rome",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 19:51:13",
-      "last_ok": "2026-12-30 19:51:13"
+      "checked": "2026-12-31 01:16:28",
+      "last_ok": "2026-12-31 01:16:28"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-seoul",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 19:51:13",
-      "last_ok": "2026-12-30 19:51:13"
+      "checked": "2026-12-31 01:16:28",
+      "last_ok": "2026-12-31 01:16:28"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-tokyo",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 19:51:13",
-      "last_ok": "2026-12-30 19:51:13"
+      "checked": "2026-12-31 01:16:28",
+      "last_ok": "2026-12-31 01:16:28"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-vienna",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 19:51:13",
-      "last_ok": "2026-12-30 19:51:13"
+      "checked": "2026-12-31 01:16:28",
+      "last_ok": "2026-12-31 01:16:28"
     },
     {
       "source": "ptt_aviation",
       "status": "empty",
       "error": "",
-      "checked": "2026-12-30 17:25:36",
-      "last_ok": "2026-12-30 17:25:36"
+      "checked": "2026-12-30 22:52:46",
+      "last_ok": "2026-12-30 22:52:46"
     },
     {
       "source": "ptt_points",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 17:25:36",
-      "last_ok": "2026-12-30 17:25:36"
+      "checked": "2026-12-30 22:52:46",
+      "last_ok": "2026-12-30 22:52:46"
     },
     {
       "source": "secretflying_error_fares",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 17:25:36",
-      "last_ok": "2026-12-30 17:25:36"
+      "checked": "2026-12-30 22:52:46",
+      "last_ok": "2026-12-30 22:52:46"
     },
     {
       "source": "secretflying_euro",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 17:25:36",
-      "last_ok": "2026-12-30 17:25:36"
+      "checked": "2026-12-30 22:52:46",
+      "last_ok": "2026-12-30 22:52:46"
     },
     {
       "source": "travel_dealz_business",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 17:25:36",
-      "last_ok": "2026-12-30 17:25:36"
+      "checked": "2026-12-30 22:52:46",
+      "last_ok": "2026-12-30 22:52:46"
     },
     {
       "source": "travel_dealz_pe",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-30 17:25:36",
-      "last_ok": "2026-12-30 17:25:36"
+      "checked": "2026-12-30 22:52:46",
+      "last_ok": "2026-12-30 22:52:46"
     }
   ]
 }
