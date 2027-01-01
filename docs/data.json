@@ -1,8 +1,8 @@
 {
   "summary": {
-    "generated_at": "2027-01-01T05:22:55+00:00",
-    "latest_fare_checked_at": "2027-01-01T03:57:44+00:00",
-    "latest_nonlegacy_fare_checked_at": "2027-01-01T03:57:44+00:00",
+    "generated_at": "2027-01-01T08:00:38+00:00",
+    "latest_fare_checked_at": "2027-01-01T08:00:38+00:00",
+    "latest_nonlegacy_fare_checked_at": "2027-01-01T08:00:38+00:00",
     "min_depart_date": "2027-03-01",
     "total_offers": 297,
     "total_deals": 0,
@@ -13,7 +13,7 @@
     "cheapest_eu_economy_twd": 26465,
     "cheapest_eu_premium_twd": null,
     "cheapest_asia_economy_twd": 10401,
-    "total_db_observations": 1041
+    "total_db_observations": 1091
   },
   "quota": {
     "monthly_limit": 250,
@@ -205,7 +205,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:43+00:00",
+      "checked_at": "2027-01-01T08:00:37+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -444,7 +444,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:44+00:00",
+      "checked_at": "2027-01-01T08:00:38+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -493,7 +493,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:44+00:00",
+      "checked_at": "2027-01-01T08:00:38+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -542,7 +542,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:44+00:00",
+      "checked_at": "2027-01-01T08:00:38+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -591,7 +591,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:44+00:00",
+      "checked_at": "2027-01-01T08:00:38+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -640,7 +640,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:44+00:00",
+      "checked_at": "2027-01-01T08:00:38+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -1562,7 +1562,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2027-01-01T03:57:43+00:00",
+      "checked_at": "2027-01-01T08:00:37+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -1611,7 +1611,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:43+00:00",
+      "checked_at": "2027-01-01T08:00:37+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -1660,7 +1660,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:43+00:00",
+      "checked_at": "2027-01-01T08:00:37+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -1709,7 +1709,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:43+00:00",
+      "checked_at": "2027-01-01T08:00:37+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -1806,7 +1806,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:43+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -2230,7 +2230,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:43+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -2279,7 +2279,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:43+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -2328,7 +2328,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:43+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -2377,7 +2377,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:43+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -3405,7 +3405,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2027-01-01T03:57:43+00:00",
+      "checked_at": "2027-01-01T08:00:37+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -3595,7 +3595,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:43+00:00",
+      "checked_at": "2027-01-01T08:00:37+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -3644,7 +3644,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:43+00:00",
+      "checked_at": "2027-01-01T08:00:37+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -3693,7 +3693,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:43+00:00",
+      "checked_at": "2027-01-01T08:00:37+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -3742,7 +3742,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:43+00:00",
+      "checked_at": "2027-01-01T08:00:37+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "asia",
@@ -5557,7 +5557,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -6008,7 +6008,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -6057,7 +6057,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -6106,7 +6106,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -6569,7 +6569,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -6714,7 +6714,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:35+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -7099,7 +7099,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -7148,7 +7148,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -7197,7 +7197,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -7246,7 +7246,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -7295,7 +7295,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -7855,7 +7855,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:35+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -8035,7 +8035,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:35+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -8545,7 +8545,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:35+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -8594,7 +8594,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:35+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -8690,7 +8690,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:35+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -8739,7 +8739,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:35+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -8788,7 +8788,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:35+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -9267,7 +9267,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:35+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -9316,7 +9316,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:35+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -9883,7 +9883,7 @@
       "comparable_prices": []
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -9932,7 +9932,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -9981,7 +9981,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -10030,7 +10030,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -10079,7 +10079,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -11159,7 +11159,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -11208,7 +11208,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -11257,7 +11257,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -11306,7 +11306,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -11355,7 +11355,7 @@
       ]
     },
     {
-      "checked_at": "2027-01-01T03:57:42+00:00",
+      "checked_at": "2027-01-01T08:00:36+00:00",
       "source": "airtrfx",
       "strategy": "airline_airtrfx",
       "region": "europe",
@@ -17580,7 +17580,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 35818,
       "avg_price_twd": 36304.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2027-01-01",
@@ -17590,7 +17590,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 10479,
       "avg_price_twd": 10479.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2027-01-01",
@@ -17600,7 +17600,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 35238,
       "avg_price_twd": 35845.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2027-01-01",
@@ -17610,7 +17610,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 38277,
       "avg_price_twd": 38277.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2027-01-01",
@@ -17620,7 +17620,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 10406,
       "avg_price_twd": 10972.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2027-01-01",
@@ -17630,7 +17630,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 16379,
       "avg_price_twd": 16380.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2027-01-01",
@@ -17640,7 +17640,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 38937,
       "avg_price_twd": 38946.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2027-01-01",
@@ -17650,7 +17650,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 11799,
       "avg_price_twd": 15234.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2027-01-01",
@@ -17660,7 +17660,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 34061,
       "avg_price_twd": 34952.0,
-      "sample_count": 5
+      "sample_count": 10
     },
     {
       "checked_day": "2027-01-01",
@@ -17670,7 +17670,7 @@
       "strategy": "airline_airtrfx",
       "min_price_twd": 35240,
       "avg_price_twd": 35240.0,
-      "sample_count": 5
+      "sample_count": 10
     }
   ],
   "health": [
@@ -17678,7 +17678,7 @@
       "source": "SerpAPI",
       "status": "failed",
       "error": "AccountHTTP401",
-      "checked": "2026-12-31 07:51:02",
+      "checked": "2027-01-01 08:00:38",
       "last_ok": null
     },
     {
@@ -17699,21 +17699,21 @@
       "source": "https://flights.evaair.com/zh-tw/flights-from-taipei-to-milan",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2027-01-01 03:57:44",
+      "checked": "2027-01-01 08:00:38",
       "last_ok": null
     },
     {
       "source": "https://flights.evaair.com/zh-tw/flights-from-taipei-to-paris",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2027-01-01 03:57:44",
+      "checked": "2027-01-01 08:00:38",
       "last_ok": null
     },
     {
       "source": "https://flights.evaair.com/zh-tw/flights-from-taipei-to-vienna",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2027-01-01 03:57:44",
+      "checked": "2027-01-01 08:00:38",
       "last_ok": null
     },
     {
@@ -17741,71 +17741,71 @@
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-amsterdam",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 03:57:44",
-      "last_ok": "2027-01-01 03:57:44"
+      "checked": "2027-01-01 08:00:38",
+      "last_ok": "2027-01-01 08:00:38"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-bangkok",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 03:57:44",
-      "last_ok": "2027-01-01 03:57:44"
+      "checked": "2027-01-01 08:00:38",
+      "last_ok": "2027-01-01 08:00:38"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-frankfurt",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 03:57:44",
-      "last_ok": "2027-01-01 03:57:44"
+      "checked": "2027-01-01 08:00:38",
+      "last_ok": "2027-01-01 08:00:38"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-london",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 03:57:44",
-      "last_ok": "2027-01-01 03:57:44"
+      "checked": "2027-01-01 08:00:38",
+      "last_ok": "2027-01-01 08:00:38"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-osaka",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 03:57:44",
-      "last_ok": "2027-01-01 03:57:44"
+      "checked": "2027-01-01 08:00:38",
+      "last_ok": "2027-01-01 08:00:38"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-prague",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 03:57:44",
-      "last_ok": "2027-01-01 03:57:44"
+      "checked": "2027-01-01 08:00:38",
+      "last_ok": "2027-01-01 08:00:38"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-rome",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 03:57:44",
-      "last_ok": "2027-01-01 03:57:44"
+      "checked": "2027-01-01 08:00:38",
+      "last_ok": "2027-01-01 08:00:38"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-seoul",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 03:57:44",
-      "last_ok": "2027-01-01 03:57:44"
+      "checked": "2027-01-01 08:00:38",
+      "last_ok": "2027-01-01 08:00:38"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-tokyo",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 03:57:44",
-      "last_ok": "2027-01-01 03:57:44"
+      "checked": "2027-01-01 08:00:38",
+      "last_ok": "2027-01-01 08:00:38"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-vienna",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 03:57:44",
-      "last_ok": "2027-01-01 03:57:44"
+      "checked": "2027-01-01 08:00:38",
+      "last_ok": "2027-01-01 08:00:38"
     },
     {
       "source": "secretflying_error_fares",
