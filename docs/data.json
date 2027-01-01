@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2027-01-01T03:57:44+00:00",
+    "generated_at": "2027-01-01T05:22:55+00:00",
     "latest_fare_checked_at": "2027-01-01T03:57:44+00:00",
     "latest_nonlegacy_fare_checked_at": "2027-01-01T03:57:44+00:00",
     "min_depart_date": "2027-03-01",
@@ -17685,14 +17685,14 @@
       "source": "flyertalk_372",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-31 23:55:41",
+      "checked": "2027-01-01 05:22:55",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
       "source": "flyertalk_740",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2026-12-31 23:55:41",
+      "checked": "2027-01-01 05:22:55",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
@@ -17717,11 +17717,25 @@
       "last_ok": null
     },
     {
+      "source": "ptt_aviation",
+      "status": "failed",
+      "error": "ReadTimeout",
+      "checked": "2027-01-01 05:22:55",
+      "last_ok": "2026-12-31 23:55:41"
+    },
+    {
+      "source": "ptt_points",
+      "status": "failed",
+      "error": "ReadTimeout",
+      "checked": "2027-01-01 05:22:55",
+      "last_ok": "2026-12-31 23:55:41"
+    },
+    {
       "source": "fly4free",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 23:55:41",
-      "last_ok": "2026-12-31 23:55:41"
+      "checked": "2027-01-01 05:22:55",
+      "last_ok": "2027-01-01 05:22:55"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-amsterdam",
@@ -17794,46 +17808,32 @@
       "last_ok": "2027-01-01 03:57:44"
     },
     {
-      "source": "ptt_aviation",
-      "status": "empty",
-      "error": "",
-      "checked": "2026-12-31 23:55:41",
-      "last_ok": "2026-12-31 23:55:41"
-    },
-    {
-      "source": "ptt_points",
-      "status": "ok",
-      "error": "",
-      "checked": "2026-12-31 23:55:41",
-      "last_ok": "2026-12-31 23:55:41"
-    },
-    {
       "source": "secretflying_error_fares",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 23:55:41",
-      "last_ok": "2026-12-31 23:55:41"
+      "checked": "2027-01-01 05:22:55",
+      "last_ok": "2027-01-01 05:22:55"
     },
     {
       "source": "secretflying_euro",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 23:55:41",
-      "last_ok": "2026-12-31 23:55:41"
+      "checked": "2027-01-01 05:22:55",
+      "last_ok": "2027-01-01 05:22:55"
     },
     {
       "source": "travel_dealz_business",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 23:55:41",
-      "last_ok": "2026-12-31 23:55:41"
+      "checked": "2027-01-01 05:22:55",
+      "last_ok": "2027-01-01 05:22:55"
     },
     {
       "source": "travel_dealz_pe",
       "status": "ok",
       "error": "",
-      "checked": "2026-12-31 23:55:41",
-      "last_ok": "2026-12-31 23:55:41"
+      "checked": "2027-01-01 05:22:55",
+      "last_ok": "2027-01-01 05:22:55"
     }
   ]
 }
