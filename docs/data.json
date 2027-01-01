@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2027-01-01T20:59:08+00:00",
+    "generated_at": "2027-01-01T21:03:17+00:00",
     "latest_fare_checked_at": "2027-01-01T20:59:07+00:00",
     "latest_nonlegacy_fare_checked_at": "2027-01-01T20:59:07+00:00",
     "min_depart_date": "2027-03-01",
@@ -8,7 +8,7 @@
     "total_deals": 0,
     "total_bug_candidates": 0,
     "total_external_alerts": 120,
-    "total_premium_alerts": 45,
+    "total_premium_alerts": 42,
     "total_cn_tagged": 0,
     "cheapest_eu_economy_twd": 26465,
     "cheapest_eu_premium_twd": null,
@@ -14946,6 +14946,93 @@
   ],
   "bug_alerts": [
     {
+      "alert_id": "238437bc39667bcb1219a2a9",
+      "discovered_at": "2027-01-01T21:03:15+00:00",
+      "source": "fly4free",
+      "title": "💺🌴 Etihad Business Class from Copenhagen to Phuket, Thailand for €1777 with fully flat beds on all flights",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-copenhagen-to-phuket-business-class/",
+      "cabin": "business",
+      "is_bug": false,
+      "is_premium": true,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€1777",
+      "price_twd_estimate": 62195,
+      "relevance_score": 65,
+      "summary": "An excellent premium travel deal from one of the Middle East's leading airlines! Etihad Airways is offering discounted Business Class flights from Copenhagen to Phuket from just €1,777 return, with short connections in Abu Dhabi, generous baggage allowances and fully flat seats throughout the journe",
+      "published_at": "Fri, 01 Jan 2027 15:30:50 +0000"
+    },
+    {
+      "alert_id": "f278ded15e3356504045f6ea",
+      "discovered_at": "2027-01-01T21:03:15+00:00",
+      "source": "fly4free",
+      "title": "🔥CHEAP 🌵 Flights from many European cities to Baja California, Mexico from €390",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-mexico-e390/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€390",
+      "price_twd_estimate": 13650,
+      "relevance_score": 50,
+      "summary": "Condor is offering fantastic return fares to San Jose del Cabo from numerous European cities starting at just €390 for a round trip. Think pristine beaches, dramatic desert landscapes, turquoise waters and incredible whale-watching opportunities!",
+      "published_at": "Fri, 01 Jan 2027 20:30:57 +0000"
+    },
+    {
+      "alert_id": "d0c25613248e3d13ce37b155",
+      "discovered_at": "2027-01-01T21:03:15+00:00",
+      "source": "fly4free",
+      "title": "🇯🇵 A journey into another world! Full-service flights from Frankfurt to Tokyo from €583 return",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-tokyo-e583/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": true,
+      "cn_badge": "🇨🇳 陸籍 (中國南方航空 (China Southern))",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€583",
+      "price_twd_estimate": 20405,
+      "relevance_score": 45,
+      "summary": "From neon-lit streets and centuries-old temples to extraordinary food and peaceful Japanese gardens — Japan is a destination that lives up to the hype. China Southern Airlines is offering discounted full-service flights from Frankfurt to Tokyo from just €583 return, making it a great opportunity to ",
+      "published_at": "Fri, 01 Jan 2027 17:00:17 +0000"
+    },
+    {
+      "alert_id": "104e1b1554b838f1e344958a",
+      "discovered_at": "2027-01-01T21:03:15+00:00",
+      "source": "fly4free",
+      "title": "🇻🇳 Vietnam with one of the world’s best airlines! Qatar Airways flights from Prague to Hanoi from €638",
+      "url": "https://www.fly4free.com/flight-deals/europe/qatar-flights-prague-to-hanoi/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€638",
+      "price_twd_estimate": 22330,
+      "relevance_score": 45,
+      "summary": "Discover one of Southeast Asia's most captivating destinations while enjoying the premium service of Qatar Airways. With return flights from Prague to Hanoi starting at just €638, this is a particularly attractive offer from a multi-award-winning, five-star airline renowned for its excellent hospita",
+      "published_at": "Fri, 01 Jan 2027 18:30:39 +0000"
+    },
+    {
       "alert_id": "b8a821b425e37ddc8573c03a",
       "discovered_at": "2027-01-01T13:50:59+00:00",
       "source": "fly4free",
@@ -17469,93 +17556,6 @@
       "relevance_score": 75,
       "summary": "GOL is offering business class flights from Lisbon to Belo Horizonte from €1,434 including 2x 23 kg of luggage, for travel from November 2026 to September 2027.",
       "published_at": "Thu, 29 Oct 2026 16:54:27 +0000"
-    },
-    {
-      "alert_id": "9fca47d3aabf5adb45ab3887",
-      "discovered_at": "2026-12-27T16:33:24+00:00",
-      "source": "travel_dealz_business",
-      "title": "March / April 2027 - One Ways: €290 Eurowings “Business Class” from Berlin to Dubai in March & April 2027 (With 32 kg Luggage)",
-      "url": "https://travel-dealz.com/ticker/131931/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-      "cabin": "business",
-      "is_bug": true,
-      "is_premium": true,
-      "is_chinese_carrier": false,
-      "cn_badge": "",
-      "matched_airports": [],
-      "matched_regions": [
-        "亞洲/外站"
-      ],
-      "price_hint": "€290",
-      "price_twd_estimate": 10150,
-      "relevance_score": 75,
-      "summary": "Lufthansa subsidiary Eurowings is offering its “Business Class” from Berlin to Dubai (DWC) at a comparatively low price at the end of the season. One-way flights in late March and early April 2027 start at €290 and include 2 × 32 kg of checked luggage. Keep in mind that “business class” is only the ",
-      "published_at": "Fri, 18 Dec 2026 13:33:01 +0000"
-    },
-    {
-      "alert_id": "d2071617fc81d518642c4372",
-      "discovered_at": "2026-12-27T16:33:24+00:00",
-      "source": "travel_dealz_business",
-      "title": "ANA Unveils “The Room FX” Business Class for Its Boeing 787 Fleet – Seats Don’t Recline",
-      "url": "https://travel-dealz.com/news/ana-unveils-the-room-fx/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-      "cabin": "business",
-      "is_bug": false,
-      "is_premium": true,
-      "is_chinese_carrier": false,
-      "cn_badge": "",
-      "matched_airports": [],
-      "matched_regions": [
-        "亞洲/外站",
-        "歐洲"
-      ],
-      "price_hint": "",
-      "price_twd_estimate": null,
-      "relevance_score": 65,
-      "summary": "Star Alliance member All Nippon Airways (ANA) used the big stage of the 2025 Paris Air Show to unveil its newest business class product, called The Room FX. It’s a variation of the airline’s popular THE Room business class, that is deployed on 10 of its 13 Boeing 777-300ER. The new version will be i",
-      "published_at": "Tue, 17 Jun 2025 16:13:54 +0000"
-    },
-    {
-      "alert_id": "201ff25d233672a2d6d28004",
-      "discovered_at": "2026-12-27T16:33:24+00:00",
-      "source": "travel_dealz_business",
-      "title": "This deal also allows a stopover in Mongolia of up to 7 days - Seoul, South Korea: €1,672 MIAT Mongolian Airlines Business Class from Frankfurt",
-      "url": "https://travel-dealz.com/deal/miat-business-class-frankfurt-seoul/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-      "cabin": "business",
-      "is_bug": false,
-      "is_premium": true,
-      "is_chinese_carrier": false,
-      "cn_badge": "",
-      "matched_airports": [],
-      "matched_regions": [
-        "亞洲/外站",
-        "歐洲"
-      ],
-      "price_hint": "€1,672",
-      "price_twd_estimate": 58520,
-      "relevance_score": 65,
-      "summary": "MIAT Mongolian Airlines is once again offering affordable business class tickets to South Korea. Departing from Frankfurt, you can fly to the capital Seoul from €1,672. Availability spans departures from February to March 2027. Outbound and return flights route via Ulaanbaatar, where a stopover of u",
-      "published_at": "Thu, 03 Dec 2026 13:22:52 +0000"
-    },
-    {
-      "alert_id": "8f45e9711f14f369990db8f7",
-      "discovered_at": "2026-12-27T16:33:24+00:00",
-      "source": "travel_dealz_business",
-      "title": "Flying Blue: Business Class São Paulo → Europe for 63,750 Miles + €28 One-Way",
-      "url": "https://travel-dealz.com/ticker/130881/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-      "cabin": "business",
-      "is_bug": false,
-      "is_premium": true,
-      "is_chinese_carrier": false,
-      "cn_badge": "",
-      "matched_airports": [],
-      "matched_regions": [
-        "亞洲/外站",
-        "歐洲"
-      ],
-      "price_hint": "€28",
-      "price_twd_estimate": 980,
-      "relevance_score": 65,
-      "summary": "With its monthly Promo Rewards, Flying Blue offers 25% (sometimes 50%) off selected award flights. At first glance, December’s selection sounds great, with several US destinations for 45,000 miles in business class. However, we couldn’t find the advertised prices on any of the routes we checked from",
-      "published_at": "Mon, 07 Dec 2026 15:47:04 +0000"
     }
   ],
   "history": [
@@ -18522,14 +18522,14 @@
       "source": "flyertalk_372",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2027-01-01 13:51:00",
+      "checked": "2027-01-01 21:03:17",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
       "source": "flyertalk_740",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2027-01-01 13:51:00",
+      "checked": "2027-01-01 21:03:17",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
@@ -18557,8 +18557,8 @@
       "source": "fly4free",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 13:51:00",
-      "last_ok": "2027-01-01 13:51:00"
+      "checked": "2027-01-01 21:03:17",
+      "last_ok": "2027-01-01 21:03:17"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-amsterdam",
@@ -18634,43 +18634,43 @@
       "source": "ptt_aviation",
       "status": "empty",
       "error": "",
-      "checked": "2027-01-01 13:51:00",
-      "last_ok": "2027-01-01 13:51:00"
+      "checked": "2027-01-01 21:03:17",
+      "last_ok": "2027-01-01 21:03:17"
     },
     {
       "source": "ptt_points",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 13:51:00",
-      "last_ok": "2027-01-01 13:51:00"
+      "checked": "2027-01-01 21:03:17",
+      "last_ok": "2027-01-01 21:03:17"
     },
     {
       "source": "secretflying_error_fares",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 13:51:00",
-      "last_ok": "2027-01-01 13:51:00"
+      "checked": "2027-01-01 21:03:17",
+      "last_ok": "2027-01-01 21:03:17"
     },
     {
       "source": "secretflying_euro",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 13:51:00",
-      "last_ok": "2027-01-01 13:51:00"
+      "checked": "2027-01-01 21:03:17",
+      "last_ok": "2027-01-01 21:03:17"
     },
     {
       "source": "travel_dealz_business",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 13:51:00",
-      "last_ok": "2027-01-01 13:51:00"
+      "checked": "2027-01-01 21:03:17",
+      "last_ok": "2027-01-01 21:03:17"
     },
     {
       "source": "travel_dealz_pe",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 13:51:00",
-      "last_ok": "2027-01-01 13:51:00"
+      "checked": "2027-01-01 21:03:17",
+      "last_ok": "2027-01-01 21:03:17"
     }
   ]
 }
