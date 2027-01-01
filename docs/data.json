@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2027-01-01T13:06:36+00:00",
+    "generated_at": "2027-01-01T13:51:00+00:00",
     "latest_fare_checked_at": "2027-01-01T13:06:36+00:00",
     "latest_nonlegacy_fare_checked_at": "2027-01-01T13:06:36+00:00",
     "min_depart_date": "2027-03-01",
@@ -8,7 +8,7 @@
     "total_deals": 0,
     "total_bug_candidates": 0,
     "total_external_alerts": 120,
-    "total_premium_alerts": 49,
+    "total_premium_alerts": 45,
     "total_cn_tagged": 0,
     "cheapest_eu_economy_twd": 26465,
     "cheapest_eu_premium_twd": null,
@@ -14946,6 +14946,92 @@
   ],
   "bug_alerts": [
     {
+      "alert_id": "b8a821b425e37ddc8573c03a",
+      "discovered_at": "2027-01-01T13:50:59+00:00",
+      "source": "fly4free",
+      "title": "🌴 Cheap flights from Athens to the exotic island of Goa, India from €407",
+      "url": "https://www.fly4free.com/flight-deals/europe/cheap-flights-to-goa/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€407",
+      "price_twd_estimate": 14245,
+      "relevance_score": 50,
+      "summary": "Discover a completely different side of India with this attractive offer from IndiGo. Return flights from Athens to Goa start at just €407, opening the door to palm-fringed beaches, colourful Portuguese heritage, lush tropical landscapes and a wonderfully relaxed coastal lifestyle.",
+      "published_at": "Fri, 01 Jan 2027 12:30:33 +0000"
+    },
+    {
+      "alert_id": "41bcb22e9dc7e803a419af29",
+      "discovered_at": "2027-01-01T13:50:59+00:00",
+      "source": "secretflying_euro",
+      "title": "Oslo, Norway to Los Angeles, USA for only €428 roundtrip",
+      "url": "https://www.secretflying.com/posts/oslo-norway-los-angeles-usa-e254-roundtrip/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€428",
+      "price_twd_estimate": 14980,
+      "relevance_score": 50,
+      "summary": "",
+      "published_at": ""
+    },
+    {
+      "alert_id": "26b9f70308ae678b94acfd94",
+      "discovered_at": "2027-01-01T13:50:59+00:00",
+      "source": "fly4free",
+      "title": "Finnair flights from many European cities to Hong Kong from €496",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-hong-kong-e496/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€496",
+      "price_twd_estimate": 17360,
+      "relevance_score": 45,
+      "summary": "Fly farther for less with this exceptional deal: Finnair flights to Hong Kong for just €496 return. If you’ve been dreaming of vibrant energy, world-class cuisine, and unforgettable skyline, this is your chance to make it happen without stretching your budget.",
+      "published_at": "Fri, 01 Jan 2027 09:00:40 +0000"
+    },
+    {
+      "alert_id": "dcb30342fe100a1c7dacd05a",
+      "discovered_at": "2027-01-01T13:50:59+00:00",
+      "source": "fly4free",
+      "title": "Cheap holiday in Phuket, Thailand for €603 p.p. 😎 🍹Flights from Prague + 10-night stay at well-rated 4* hotel",
+      "url": "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e603/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€603",
+      "price_twd_estimate": 21105,
+      "relevance_score": 45,
+      "summary": "Jump at the chance to book a budget-friendly holiday in Thailand! The price includes discounted Air Arabia flights and accommodation at the highly rated 4* hotel for €603 per person (based on 2 people sharing).",
+      "published_at": "Fri, 01 Jan 2027 10:00:22 +0000"
+    },
+    {
       "alert_id": "7142d0f46a9204a248ad9b8b",
       "discovered_at": "2026-12-31T23:55:37+00:00",
       "source": "travel_dealz_business",
@@ -17470,93 +17556,6 @@
       "relevance_score": 65,
       "summary": "With its monthly Promo Rewards, Flying Blue offers 25% (sometimes 50%) off selected award flights. At first glance, December’s selection sounds great, with several US destinations for 45,000 miles in business class. However, we couldn’t find the advertised prices on any of the routes we checked from",
       "published_at": "Mon, 07 Dec 2026 15:47:04 +0000"
-    },
-    {
-      "alert_id": "82cb7d40669ddd54f66c4d96",
-      "discovered_at": "2026-12-27T16:33:24+00:00",
-      "source": "travel_dealz_business",
-      "title": "Kigali, Rwanda: €1,615 Rwandair Business Class from Frankfurt",
-      "url": "https://travel-dealz.com/deal/rwandair-frankfurt-kigali-business/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-      "cabin": "business",
-      "is_bug": false,
-      "is_premium": true,
-      "is_chinese_carrier": false,
-      "cn_badge": "",
-      "matched_airports": [],
-      "matched_regions": [
-        "亞洲/外站",
-        "歐洲"
-      ],
-      "price_hint": "€1,615",
-      "price_twd_estimate": 56525,
-      "relevance_score": 65,
-      "summary": "Rwandair has expanded its network to Germany. Since the end of February 2027, the airline has flown from Frankfurt three times a week and, with a short stopover in Paris, on to Kigali, the capital and largest city of Rwanda. You can read more about the new route in our report on the Frankfurt–Kigali",
-      "published_at": "Wed, 09 Dec 2026 11:31:35 +0000"
-    },
-    {
-      "alert_id": "f0a022cd0eb3745403e7a784",
-      "discovered_at": "2026-12-27T16:33:24+00:00",
-      "source": "travel_dealz_business",
-      "title": "9 destinations - Southeast Asia & Seoul: China Southern Business Class from Frankfurt from €1,697",
-      "url": "https://travel-dealz.com/deal/china-southern-business-frankfurt-asia/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-      "cabin": "business",
-      "is_bug": false,
-      "is_premium": true,
-      "is_chinese_carrier": true,
-      "cn_badge": "🇨🇳 陸籍 (中國南方航空 (China Southern))",
-      "matched_airports": [],
-      "matched_regions": [
-        "亞洲/外站",
-        "歐洲"
-      ],
-      "price_hint": "€1,697",
-      "price_twd_estimate": 59395,
-      "relevance_score": 65,
-      "summary": "With China Southern you can fly business class from Frankfurt to several destinations in Southeast Asia from €1,697. Seoul and Tokyo are also possible (Tokyo only with two long layovers). The long-haul flight from Frankfurt to China is operated in business class with lie-flat seats. The connecting f",
-      "published_at": "Mon, 21 Dec 2026 18:49:00 +0000"
-    },
-    {
-      "alert_id": "bc523efaca2d5141b0c5442e",
-      "discovered_at": "2026-12-27T16:33:24+00:00",
-      "source": "travel_dealz_business",
-      "title": "Dominica: €1,850 British Airways Business Class from London in May, June & September 2027 (With Luggage)",
-      "url": "https://travel-dealz.com/ticker/132299/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-      "cabin": "business",
-      "is_bug": false,
-      "is_premium": true,
-      "is_chinese_carrier": false,
-      "cn_badge": "",
-      "matched_airports": [],
-      "matched_regions": [
-        "亞洲/外站",
-        "歐洲"
-      ],
-      "price_hint": "€1,850",
-      "price_twd_estimate": 64750,
-      "relevance_score": 65,
-      "summary": "Oneworld member British Airways is offering business class flights from London to the Caribbean island of Dominica and back for around €1,850 (~£1,550). You first fly nonstop to Barbados in British Airways business class and continue to Dominica with interCaribbean Airways, partly with a stop. This ",
-      "published_at": "Wed, 23 Dec 2026 15:57:00 +0000"
-    },
-    {
-      "alert_id": "8c5ba317f65ec1977abf61a4",
-      "discovered_at": "2026-12-27T16:33:24+00:00",
-      "source": "travel_dealz_business",
-      "title": "Business Class Newsreel: British Airways Cuts Back Food Service, Avianca Brings Back Continental Business",
-      "url": "https://travel-dealz.com/news/business-class-newsreel-october24/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-      "cabin": "business",
-      "is_bug": false,
-      "is_premium": true,
-      "is_chinese_carrier": false,
-      "cn_badge": "",
-      "matched_airports": [],
-      "matched_regions": [
-        "亞洲/外站"
-      ],
-      "price_hint": "",
-      "price_twd_estimate": null,
-      "relevance_score": 45,
-      "summary": "Both Star Alliance member Avianca and Oneworld stalwart British Airways announced changes to their business class in the past days. The Colombian airline reversed course on its two-year-old decision to stop selling short-haul business class tickets. While this is a positive development, there is wor",
-      "published_at": "Tue, 22 Oct 2024 16:41:58 +0000"
     }
   ],
   "history": [
@@ -18523,14 +18522,14 @@
       "source": "flyertalk_372",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2027-01-01 05:22:55",
+      "checked": "2027-01-01 13:51:00",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
       "source": "flyertalk_740",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2027-01-01 05:22:55",
+      "checked": "2027-01-01 13:51:00",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
@@ -18555,25 +18554,11 @@
       "last_ok": null
     },
     {
-      "source": "ptt_aviation",
-      "status": "failed",
-      "error": "ReadTimeout",
-      "checked": "2027-01-01 05:22:55",
-      "last_ok": "2026-12-31 23:55:41"
-    },
-    {
-      "source": "ptt_points",
-      "status": "failed",
-      "error": "ReadTimeout",
-      "checked": "2027-01-01 05:22:55",
-      "last_ok": "2026-12-31 23:55:41"
-    },
-    {
       "source": "fly4free",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 05:22:55",
-      "last_ok": "2027-01-01 05:22:55"
+      "checked": "2027-01-01 13:51:00",
+      "last_ok": "2027-01-01 13:51:00"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-amsterdam",
@@ -18646,32 +18631,46 @@
       "last_ok": "2027-01-01 13:06:36"
     },
     {
+      "source": "ptt_aviation",
+      "status": "empty",
+      "error": "",
+      "checked": "2027-01-01 13:51:00",
+      "last_ok": "2027-01-01 13:51:00"
+    },
+    {
+      "source": "ptt_points",
+      "status": "ok",
+      "error": "",
+      "checked": "2027-01-01 13:51:00",
+      "last_ok": "2027-01-01 13:51:00"
+    },
+    {
       "source": "secretflying_error_fares",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 05:22:55",
-      "last_ok": "2027-01-01 05:22:55"
+      "checked": "2027-01-01 13:51:00",
+      "last_ok": "2027-01-01 13:51:00"
     },
     {
       "source": "secretflying_euro",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 05:22:55",
-      "last_ok": "2027-01-01 05:22:55"
+      "checked": "2027-01-01 13:51:00",
+      "last_ok": "2027-01-01 13:51:00"
     },
     {
       "source": "travel_dealz_business",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 05:22:55",
-      "last_ok": "2027-01-01 05:22:55"
+      "checked": "2027-01-01 13:51:00",
+      "last_ok": "2027-01-01 13:51:00"
     },
     {
       "source": "travel_dealz_pe",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-01 05:22:55",
-      "last_ok": "2027-01-01 05:22:55"
+      "checked": "2027-01-01 13:51:00",
+      "last_ok": "2027-01-01 13:51:00"
     }
   ]
 }
