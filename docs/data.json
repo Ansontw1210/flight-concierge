@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2027-01-02T09:30:27+00:00",
+    "generated_at": "2027-01-02T15:54:16+00:00",
     "latest_fare_checked_at": "2027-01-02T09:30:26+00:00",
     "latest_nonlegacy_fare_checked_at": "2027-01-02T09:30:26+00:00",
     "min_depart_date": "2027-03-01",
@@ -8,7 +8,7 @@
     "total_deals": 22,
     "total_bug_candidates": 0,
     "total_external_alerts": 120,
-    "total_premium_alerts": 42,
+    "total_premium_alerts": 35,
     "total_cn_tagged": 0,
     "cheapest_eu_economy_twd": 26465,
     "cheapest_eu_premium_twd": null,
@@ -16208,6 +16208,158 @@
   ],
   "bug_alerts": [
     {
+      "alert_id": "f5389ae9b48aef663da7cadd",
+      "discovered_at": "2027-01-02T15:54:14+00:00",
+      "source": "fly4free",
+      "title": "GREAT SALE 🤩 Cheap flights from Athens to many Asian destinations from €448",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-athens-to-asia-e448/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "台灣",
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€448",
+      "price_twd_estimate": 15680,
+      "relevance_score": 85,
+      "summary": "Perfect chance to embark on a budget-friendly trip! Pick one of the numerous destinations including Japan, Taiwan, Indonesia, Thailand, Malaysia, Vietnam, Singapore, and the Philippines starting at only €448 for a round trip.",
+      "published_at": "Sat, 02 Jan 2027 11:00:57 +0000"
+    },
+    {
+      "alert_id": "f2214e5993aa7f4f197c9b29",
+      "discovered_at": "2027-01-02T15:54:14+00:00",
+      "source": "fly4free",
+      "title": "Cheap full-service flights from Amsterdam to Melbourne & Sydney, Australia 🐨 from €655. Open-jaw for €667",
+      "url": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-australia-e655/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": true,
+      "cn_badge": "🇨🇳 陸籍 (廈門航空 (XiamenAir))",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€655",
+      "price_twd_estimate": 22925,
+      "relevance_score": 45,
+      "summary": "This amazing deal makes it more affordable than ever to explore the land Down Under! Xiamen Airlines are offering discounted flights starting at €655 for a round trip.",
+      "published_at": "Sat, 02 Jan 2027 10:00:10 +0000"
+    },
+    {
+      "alert_id": "3d5f3e39a008932c2624a5e9",
+      "discovered_at": "2027-01-02T15:54:14+00:00",
+      "source": "fly4free",
+      "title": "Going to Madagascar this year? Your visa now costs more than twice as much",
+      "url": "https://www.fly4free.com/news/holidays-in-madagascar-are-getting-more-expensive-tourist-e-visas-now-start-at-e70/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "",
+      "price_twd_estimate": null,
+      "relevance_score": 45,
+      "summary": "Planning to spend a week or two in Madagascar in 2027? You’ll need to set aside a little more money for your trip. From 1 January, the country has significantly increased its visa fees, with the steepest percentage rise affecting visitors planning the shortest stays.",
+      "published_at": "Sat, 02 Jan 2027 15:26:38 +0000"
+    },
+    {
+      "alert_id": "5c1a818d06df8f972c5b00e4",
+      "discovered_at": "2027-01-02T15:54:13+00:00",
+      "source": "secretflying_euro",
+      "title": "Prague, Czech Republic to San Jose del Cabo, Mexico for only €395 roundtrip",
+      "url": "https://www.secretflying.com/posts/prague-czech-republic-to-san-jose-del-cabo-mexico-for-only-e295-roundtrip/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€395",
+      "price_twd_estimate": 13825,
+      "relevance_score": 50,
+      "summary": "",
+      "published_at": ""
+    },
+    {
+      "alert_id": "340aabc0cbc8ad26092388f9",
+      "discovered_at": "2027-01-02T15:54:13+00:00",
+      "source": "secretflying_euro",
+      "title": "Prague, Czech Republic to New York, USA for only €318 roundtrip",
+      "url": "https://www.secretflying.com/posts/prague-czech-republic-new-york-usa-e364-roundtrip/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€318",
+      "price_twd_estimate": 11130,
+      "relevance_score": 50,
+      "summary": "",
+      "published_at": ""
+    },
+    {
+      "alert_id": "daec03f68fb1f4dfc8ff834f",
+      "discovered_at": "2027-01-02T15:54:13+00:00",
+      "source": "secretflying_euro",
+      "title": "European cities to San Jose del Cabo, Mexico from only €408 roundtrip",
+      "url": "https://www.secretflying.com/posts/european-cities-to-san-jose-del-cabo-mexico-from-only-e318-roundtrip/",
+      "cabin": "economy",
+      "is_bug": true,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "歐洲"
+      ],
+      "price_hint": "€408",
+      "price_twd_estimate": 14280,
+      "relevance_score": 50,
+      "summary": "",
+      "published_at": ""
+    },
+    {
+      "alert_id": "5e7ad0c3f18ff7f76f71a2ec",
+      "discovered_at": "2027-01-02T15:54:13+00:00",
+      "source": "secretflying_euro",
+      "title": "Rome, Italy to Hong Kong for only €460 roundtrip",
+      "url": "https://www.secretflying.com/posts/rome-italy-hong-kong-e371-roundtrip/",
+      "cabin": "economy",
+      "is_bug": false,
+      "is_premium": false,
+      "is_chinese_carrier": false,
+      "cn_badge": "",
+      "matched_airports": [],
+      "matched_regions": [
+        "亞洲/外站",
+        "歐洲"
+      ],
+      "price_hint": "€460",
+      "price_twd_estimate": 16100,
+      "relevance_score": 45,
+      "summary": "",
+      "published_at": ""
+    },
+    {
       "alert_id": "238437bc39667bcb1219a2a9",
       "discovered_at": "2027-01-01T21:03:15+00:00",
       "source": "fly4free",
@@ -18665,159 +18817,6 @@
       "relevance_score": 95,
       "summary": "One-way tickets to or from Australia in economy class are regularly available starting around €400. Finding deals in business class, however, is much more challenging. Award tickets are usually your best option—provided you have enough miles and can actually find award availability. Alternatively, H",
       "published_at": "Wed, 15 Jul 2026 11:24:06 +0000"
-    },
-    {
-      "alert_id": "22be1b6721bf3c9695a77542",
-      "discovered_at": "2026-12-27T16:33:24+00:00",
-      "source": "travel_dealz_business",
-      "title": "Turkmenistan Airlines: €642 Business Class One-Ways Frankfurt ↔︎ Asia",
-      "url": "https://travel-dealz.com/deal/turkmenistan-airlines-business-oneways/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-      "cabin": "business",
-      "is_bug": true,
-      "is_premium": true,
-      "is_chinese_carrier": false,
-      "cn_badge": "",
-      "matched_airports": [],
-      "matched_regions": [
-        "亞洲/外站",
-        "歐洲"
-      ],
-      "price_hint": "€642",
-      "price_twd_estimate": 22470,
-      "relevance_score": 95,
-      "summary": "A few weeks ago, we highlighted a business class offer from Turkmenistan Airlines: with a layover in Ashgabat, you can fly in a lie-flat seat from Frankfurt to Bangkok and Kuala Lumpur for less than €1,300. The airline is also selling one-way tickets at good prices, starting from €642 from Beijing t",
-      "published_at": "Mon, 07 Dec 2026 17:31:52 +0000"
-    },
-    {
-      "alert_id": "d835c58bcf6fbaa9a616e83d",
-      "discovered_at": "2026-12-27T16:33:24+00:00",
-      "source": "travel_dealz_business",
-      "title": "Departures from January to April 2027 - Shanghai: €1,481 EgyptAir Business Class from Venice, Rome & Milan (2×32 Kg Luggage)",
-      "url": "https://travel-dealz.com/deal/egyptair-business-shanghai/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-      "cabin": "business",
-      "is_bug": true,
-      "is_premium": true,
-      "is_chinese_carrier": false,
-      "cn_badge": "",
-      "matched_airports": [],
-      "matched_regions": [
-        "亞洲/外站",
-        "歐洲"
-      ],
-      "price_hint": "€1,481",
-      "price_twd_estimate": 51835,
-      "relevance_score": 95,
-      "summary": "Star Alliance member EgyptAir is offering business class flights from Venice, Rome and Milan to Shanghai in China, starting at just €1,481. This offer includes two pieces of 32 kg checked luggage and two 8 kg carry-on bags. Departures are available from January to April 2027. You can fly from the fo",
-      "published_at": "Tue, 15 Dec 2026 16:48:18 +0000"
-    },
-    {
-      "alert_id": "3f31317aeb85bf4dab9535b8",
-      "discovered_at": "2026-12-27T16:33:24+00:00",
-      "source": "travel_dealz_business",
-      "title": "One-way from €701 - Kuala Lumpur: €1,198 Turkmenistan Airlines Business Class from Frankfurt (With 46 Kg Luggage)",
-      "url": "https://travel-dealz.com/deal/turkmenistan-airlines-business-asia/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-      "cabin": "business",
-      "is_bug": true,
-      "is_premium": true,
-      "is_chinese_carrier": false,
-      "cn_badge": "",
-      "matched_airports": [],
-      "matched_regions": [
-        "亞洲/外站",
-        "歐洲"
-      ],
-      "price_hint": "€701",
-      "price_twd_estimate": 24535,
-      "relevance_score": 95,
-      "summary": "In addition to the deal to Bangkok, you can also fly cheaply to Malaysia in Turkmenistan Airlines business class. Round-trip flights from Frankfurt to the capital Kuala Lumpur can be booked starting at €1,198. The flights include a stopover in Ashgabat. Lie-flat seats are used on all segments, and a",
-      "published_at": "Fri, 18 Dec 2026 12:34:00 +0000"
-    },
-    {
-      "alert_id": "7f8e21f1f6881606de928ecd",
-      "discovered_at": "2026-12-27T16:33:24+00:00",
-      "source": "travel_dealz_business",
-      "title": "May to July 2027 - New York: €1,221 Aer Lingus Business Class from London",
-      "url": "https://travel-dealz.com/deal/aer-lingus-business-london-nyc/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-      "cabin": "business",
-      "is_bug": true,
-      "is_premium": true,
-      "is_chinese_carrier": false,
-      "cn_badge": "",
-      "matched_airports": [],
-      "matched_regions": [
-        "亞洲/外站",
-        "歐洲"
-      ],
-      "price_hint": "€1,221",
-      "price_twd_estimate": 42735,
-      "relevance_score": 95,
-      "summary": "Aer Lingus business class is currently available from €1,221 (~£1,023) round-trip from London via Dublin to New York. You can book the tickets directly with Iberia if you search from London City Airport. There is availability from late May to mid-July 2027. Two checked bags of 23 kg each are include",
-      "published_at": "Tue, 22 Dec 2026 12:39:37 +0000"
-    },
-    {
-      "alert_id": "f23cdd2c9c2750998e8a2d54",
-      "discovered_at": "2026-12-27T16:33:24+00:00",
-      "source": "travel_dealz_business",
-      "title": "Until March 2027 - Bangkok: €1,244 Turkmenistan Airlines Business Class from Frankfurt (With 46 Kg Luggage)",
-      "url": "https://travel-dealz.com/deal/turkmenistan-business-bangkok/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-      "cabin": "business",
-      "is_bug": true,
-      "is_premium": true,
-      "is_chinese_carrier": false,
-      "cn_badge": "",
-      "matched_airports": [],
-      "matched_regions": [
-        "亞洲/外站",
-        "歐洲"
-      ],
-      "price_hint": "€1,244",
-      "price_twd_estimate": 43540,
-      "relevance_score": 95,
-      "summary": "Turkmenistan Airlines is once again selling cheap round-trip business class tickets from Frankfurt to Bangkok. If you do not mind the layover at Ashgabat Airport, you can currently book tickets on this route starting from €1,244. Availability is limited to selected dates until the end of March 2027.",
-      "published_at": "Wed, 23 Dec 2026 18:25:34 +0000"
-    },
-    {
-      "alert_id": "8d90557cdbae37e7a2217b8a",
-      "discovered_at": "2026-12-27T16:33:24+00:00",
-      "source": "travel_dealz_business",
-      "title": "Colombo, Sri Lanka: €1,514 Gulf Air Business Class from Munich & Frankfurt",
-      "url": "https://travel-dealz.com/deal/gulf-air-business-colombo/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-      "cabin": "business",
-      "is_bug": true,
-      "is_premium": true,
-      "is_chinese_carrier": false,
-      "cn_badge": "",
-      "matched_airports": [],
-      "matched_regions": [
-        "亞洲/外站",
-        "歐洲"
-      ],
-      "price_hint": "€1,514",
-      "price_twd_estimate": 52990,
-      "relevance_score": 95,
-      "summary": "Gulf Air is currently selling cheap round-trip business class tickets from Munich and Frankfurt to Colombo, Sri Lanka, starting at €1,514. Availability runs from late March to August 2027. The tickets are issued in the Falcon Gold Smart fare, which includes a total of 40 kg of checked luggage and lo",
-      "published_at": "Thu, 24 Dec 2026 13:11:30 +0000"
-    },
-    {
-      "alert_id": "2b6c3dd453772970a9fcf47f",
-      "discovered_at": "2026-12-27T16:33:24+00:00",
-      "source": "travel_dealz_business",
-      "title": "Belo Horizonte: €1,434 GOL Business Class from Lisbon (With 2×23 Kg Luggage)",
-      "url": "https://travel-dealz.com/deal/gol-business-lisbon-belo-horizonte/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-      "cabin": "business",
-      "is_bug": true,
-      "is_premium": true,
-      "is_chinese_carrier": false,
-      "cn_badge": "",
-      "matched_airports": [],
-      "matched_regions": [
-        "亞洲/外站"
-      ],
-      "price_hint": "€1,434",
-      "price_twd_estimate": 50190,
-      "relevance_score": 75,
-      "summary": "GOL is offering business class flights from Lisbon to Belo Horizonte from €1,434 including 2x 23 kg of luggage, for travel from November 2026 to September 2027.",
-      "published_at": "Thu, 29 Oct 2026 16:54:27 +0000"
     }
   ],
   "history": [
@@ -19884,14 +19883,14 @@
       "source": "flyertalk_372",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2027-01-02 08:49:59",
+      "checked": "2027-01-02 15:54:16",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
       "source": "flyertalk_740",
       "status": "failed",
       "error": "HTTPError",
-      "checked": "2027-01-02 08:49:59",
+      "checked": "2027-01-02 15:54:16",
       "last_ok": "2026-12-29 00:53:53"
     },
     {
@@ -19919,8 +19918,8 @@
       "source": "fly4free",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-02 08:49:59",
-      "last_ok": "2027-01-02 08:49:59"
+      "checked": "2027-01-02 15:54:16",
+      "last_ok": "2027-01-02 15:54:16"
     },
     {
       "source": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-amsterdam",
@@ -19996,43 +19995,43 @@
       "source": "ptt_aviation",
       "status": "empty",
       "error": "",
-      "checked": "2027-01-02 08:49:59",
-      "last_ok": "2027-01-02 08:49:59"
+      "checked": "2027-01-02 15:54:16",
+      "last_ok": "2027-01-02 15:54:16"
     },
     {
       "source": "ptt_points",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-02 08:49:59",
-      "last_ok": "2027-01-02 08:49:59"
+      "checked": "2027-01-02 15:54:16",
+      "last_ok": "2027-01-02 15:54:16"
     },
     {
       "source": "secretflying_error_fares",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-02 08:49:59",
-      "last_ok": "2027-01-02 08:49:59"
+      "checked": "2027-01-02 15:54:16",
+      "last_ok": "2027-01-02 15:54:16"
     },
     {
       "source": "secretflying_euro",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-02 08:49:59",
-      "last_ok": "2027-01-02 08:49:59"
+      "checked": "2027-01-02 15:54:16",
+      "last_ok": "2027-01-02 15:54:16"
     },
     {
       "source": "travel_dealz_business",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-02 08:49:59",
-      "last_ok": "2027-01-02 08:49:59"
+      "checked": "2027-01-02 15:54:16",
+      "last_ok": "2027-01-02 15:54:16"
     },
     {
       "source": "travel_dealz_pe",
       "status": "ok",
       "error": "",
-      "checked": "2027-01-02 08:49:59",
-      "last_ok": "2027-01-02 08:49:59"
+      "checked": "2027-01-02 15:54:16",
+      "last_ok": "2027-01-02 15:54:16"
     }
   ]
 }
